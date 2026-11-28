@@ -97,16 +97,102 @@ candidates:
         type: organizer_announcement
         accessed: "2026-11-21"
 
-  - name: "TECHOMFEST"
-    possible_id: techomfest
+  - name: "GEMASTIK Keamanan Siber 2026"
+    possible_id: gemastik-ctf-2026
     status: needs_scope_review
     reason: >
-      Confirm whether this is a distinct event or a spelling/name
-      variation of TechnoFair or Techcomfest.
+      A 2026 qualification round appears to have run. A participant
+      repository publishes a reference solver and writeup for an
+      "overshare" forensics challenge attributed to GEMASTIK 2026
+      quals. No organizer challenge repository for 2026 exists in the
+      ctf-gemastik GitHub organization, so the round is not imported:
+      the edition has no organizer-published challenge set and no
+      official guidebook confirming the dates or round format.
     next_steps:
-      - Identify the official event name.
-      - Confirm organizer and year.
-      - Check for duplicate event records.
+      - Find the official GEMASTIK 2026 guidebook and confirm the Cyber Security round dates.
+      - Check whether the ctf-gemastik organization publishes a 2026 challenge repository.
+      - Confirm the edition number (XIX) and host from an official source.
+    references:
+      - title: "marcoalfans/overshare-solver (GEMASTIK 2026 quals forensics)"
+        url: "https://github.com/marcoalfans/overshare-solver"
+        type: writeup
+        accessed: "2026-11-25"
+
+  - name: "GEMASTIK XIV Keamanan Siber 2021"
+    possible_id: gemastik-ctf-2021
+    status: needs_scope_review
+    reason: >
+      The Cyber Security division ran a Capture the Flag qualification on
+      7 August 2021 (18:00-23:00 WIB) before an attack-defense final on
+      6 October 2021, as described by a participant account and a
+      university announcement. No organizer-published challenge set is
+      known, so no edition record or challenge import is possible yet.
+      Edition number (XIV) and the 2021 dates need an official guidebook
+      citation.
+    next_steps:
+      - Obtain the official Pedoman GEMASTIK 2021 and cite the Keamanan Siber dates.
+      - Check whether BPTI or a host university published the 2021 challenge set.
+      - Confirm whether redistribution of any 2021 material is permitted.
+    references:
+      - title: "Pengalaman mengikuti kompetisi Keamanan Siber GEMASTIK XIV"
+        url: "https://rafipriatna.id/notes/pengalaman-mengikuti-kompetisi-gemastik-xiv/"
+        type: writeup
+        accessed: "2026-11-25"
+      - title: "Pagelaran Mahasiswa Bidang TIK (Gemastik) — Universitas Medan Area"
+        url: "https://bpika.uma.ac.id/2022/01/28/pagelaran-mahasiswa-bidang-tik-gemastik/"
+        type: other
+        accessed: "2026-11-25"
+
+  - name: "GEMASTIK XV Keamanan Siber 2022"
+    possible_id: gemastik-ctf-2022
+    status: needs_scope_review
+    reason: >
+      The Cyber Security division ran a Capture the Flag qualification on
+      23 October 2022, preceded by a non-scoring warm-up on 16 October 2022,
+      with an attack-defense final on 15-18 November 2022. These dates come
+      from the official GEMASTIK 2022 guidebook and an ITB information site.
+      Only participant writeups (cryptography: doublesteg, Relation) are
+      currently known; no organizer-published challenge set was found, so no
+      edition record or challenge import is possible yet.
+    next_steps:
+      - Check whether BPTI or the 2022 host published the qualification challenge set.
+      - Confirm redistribution permission before importing any 2022 material.
+      - Decide whether participation-only evidence is enough to create the edition record.
+    references:
+      - title: "Pedoman GEMASTIK 2022 (XV)"
+        url: "https://tk.ilkom.unsri.ac.id/wp-content/uploads/2022/09/Pedoman-GEMASTIK-2022.pdf"
+        type: official_website
+        accessed: "2026-11-25"
+      - title: "gemastik.hmif.tech — Informasi Lomba GEMASTIK 15"
+        url: "https://github.com/hmif-itb/gemastik.hmif.tech"
+        type: other
+        accessed: "2026-11-25"
+      - title: "CTF writeup: Gemastik XV Cryptography Challenges"
+        url: "https://patarisac.github.io/gemastik15-crypto-writeup/"
+        type: writeup
+        accessed: "2026-11-25"
+
+  - name: "TECHOMFEST"
+    possible_id: techomfest
+    status: excluded_pending_evidence
+    reason: >
+      Resolved on 2026-11-27: this is not a distinct event. It is a recurring
+      misspelling of Techcomfest, the event of UKM Polytechnic Computer Club,
+      Politeknik Negeri Semarang. The official Techcomfest 2025 site renders its
+      own title as "Techomfest 2025 Digital Horizons", a TECHOMFEST UI/UX Design
+      Competition 2025 certificate is attributed to UKM Polytechnic Computer Club,
+      and Polines' sipera room-booking agenda lists "TECHOCOMFEST 2026" and
+      "Techomfest". Records therefore live under competitions/techcomfest-ctf/.
+      Not to be confused with TechnoFair, which remains a separate lead.
+    next_steps:
+      - No separate record is needed; keep the spelling variants documented in
+        competitions/techcomfest-ctf/competition.yaml notes.
+      - Re-check only if a TECHOMFEST event with a different organizer surfaces.
+    references:
+      - title: "Techcomfest 2025 official site (self-titled 'Techomfest 2025')"
+        url: "https://techcomfest.ukmpcc.org/"
+        type: official_website
+        accessed: "2026-11-27"
 
   - name: "ITechnoCup Cyber Security"
     possible_id: itechnocup-cyber-security
@@ -169,46 +255,4 @@ candidates:
       - title: "Satsiber TNI results for Rise The Ranger 2025"
         url: "https://satsiber-tni.mil.id/hasil-akhir-final-attack-defence-rise-the-ranger-202509281295"
         type: organizer_announcement
-        accessed: "2026-11-21"
-
-  - name: "TSA Cyber Champion"
-    possible_id: tsa-cyber-champion
-    status: needs_scope_review
-    reason: >
-      Pusat Pengembangan Profesi dan Sertifikasi reported TSA
-      Cyber Champion Award 2024, run with Talent Scouting Academy,
-      as a national Capture the Flag. The report names 759
-      participants in 267 teams. Confirm the organizing body for
-      other years before creating a competition record.
-    next_steps:
-      - Find editions other than 2024.
-      - Record Talent Scouting Academy, STMM, and Cyberkarta roles.
-      - Confirm the competition format from the rules.
-    references:
-      - title: "BPSDM Komdigi on TSA Cyber Champion Award 2024"
-        url: "https://bpsdm.komdigi.go.id/berita-tsa-cyber-champion-award-2024-membangun-talenta-keamanan-siber-masa-depan-19-2143"
-        type: organizer_announcement
-        accessed: "2026-11-21"
-
-  - name: "IT Del CTF"
-    possible_id: it-del-ctf
-    status: needs_scope_review
-    reason: >
-      Institut Teknologi Del's September 2024 news describes an
-      internal Capture the Flag workshop for the IT Del community
-      with Poltek SSN and Huawei. A challenge repository describes
-      the 2024 event as a national jeopardy competition. Resolve
-      that difference before promotion.
-    next_steps:
-      - Determine whether the internal workshop and the national CTF are the same event.
-      - Confirm who organized the national field, if it was public.
-      - Find editions other than 2024.
-    references:
-      - title: "IT Del news, September 2024"
-        url: "https://www.del.ac.id/?m=202409"
-        type: organizer_announcement
-        accessed: "2026-11-21"
-      - title: "IT Del CTF challenge repository"
-        url: "https://github.com/jonscafe/itdel-ctf"
-        type: other
         accessed: "2026-11-21"

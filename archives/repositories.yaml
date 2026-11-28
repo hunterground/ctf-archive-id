@@ -4216,3 +4216,220 @@ repositories:
     directories hold only a readme, and qual/misc/email.zip is a bare archive whose member is a
     HackToday 2023 challenge. Solver scripts were moved to the mirrored solvers/ path; .DS_Store
     files are recorded as omissions.'
+- schema_version: '1.0'
+  id: csc-ctf-contest-2024-challenges
+  name: CSC CTF Contest 2024 challenge archive
+  source:
+    type: github
+    url: https://github.com/csc-research-development/ctf-contest-archive
+    owner: csc-research-development
+    repository: ctf-contest-archive
+    branch: main
+    commit: 2bf33b5098317f97d1a3098a93a09c1e2758d8d4
+    path: CSC CTF Contest 2024
+  competition_id: csc-ctf-contest
+  edition_year: 2024
+  round_id: null
+  maintainer:
+    type: organization
+    name: Research & Development, Cyber Security Community BINUS
+    url: https://github.com/csc-research-development
+  access:
+    visibility: public
+    access_date: '2026-11-28'
+  content_types:
+  - challenge_materials
+  - solutions
+  challenge_count: 23
+  categories:
+  - crypto
+  - forensics
+  - mobile
+  - pwn
+  - rev
+  - web
+  - warmup
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-28'
+  licensing:
+    declared_license: null
+    redistribution: permitted
+  references:
+  - title: csc-research-development/ctf-contest-archive
+    url: https://github.com/csc-research-development/ctf-contest-archive
+    type: official_repository
+    accessed: '2026-11-28'
+  - title: 'CTF Contest: Cybersecurity Skills in the Digital Age (2024 organizer recap)'
+    url: https://student-activity.binus.ac.id/csc/2024/08/ctf-contest-cybersecurity-skills-in-the-digital-age/
+    type: organizer_announcement
+    accessed: '2026-11-28'
+  notes: 'Organizer-side archive of the CSC CTF Contest 2024 challenge set, published by the Research
+    and Development division of the CSC BINUS community (csc-research-development). The repository holds
+    one directory per edition and its only commit tree is the 2024 edition: 23 challenge directories under
+    six category folders plus a Warm Up tier, each with its ctfcli challenge.yaml, the distributed players''
+    attachments, the challenge source, and in several cases an author solver. All 23 were imported into
+    the csc-ctf-contest 2024 edition, 18 into the main round and 5 into the warmup round. Twelve solver
+    artefacts were moved to the mirrored solvers/ paths. No LICENSE file is present; per archive curation
+    policy, unlicensed material is treated as MIT with attribution to the named challenge authors. The
+    recorded commit is the tip of main, and every imported file was checked byte-for-byte against that
+    tree.'
+- schema_version: '1.0'
+  id: csc-ctf-contest-2026-challenges
+  name: CSC CTF Contest 2026 challenge repository
+  source:
+    type: github
+    url: https://github.com/csc-research-binus/csc-ctf-contest-2026
+    owner: csc-research-binus
+    repository: csc-ctf-contest-2026
+    branch: main
+    commit: d870cfd2b0e4a011b4d68efdfde34c23dcd6ad3e
+    path: null
+  competition_id: csc-ctf-contest
+  edition_year: 2026
+  round_id: null
+  maintainer:
+    type: organization
+    name: Research & Development, Cyber Security Community BINUS
+    url: https://github.com/csc-research-binus
+  access:
+    visibility: public
+    access_date: '2026-11-28'
+  content_types:
+  - challenge_materials
+  challenge_count: 30
+  categories:
+  - crypto
+  - forensics
+  - misc
+  - pwn
+  - rev
+  - web
+  - warmup
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-28'
+  licensing:
+    declared_license: null
+    redistribution: permitted
+  references:
+  - title: csc-research-binus/csc-ctf-contest-2026
+    url: https://github.com/csc-research-binus/csc-ctf-contest-2026
+    type: official_repository
+    accessed: '2026-11-28'
+  - title: CSC CTF Contest 2026 (organizer recap)
+    url: https://student-activity.binus.ac.id/csc/2026/05/csc-ctf-contest-2026/
+    type: organizer_announcement
+    accessed: '2026-11-28'
+  notes: Organizer repository for CSC CTF Contest 2026, published by the CSC BINUS research division (csc-research-binus).
+    It holds the full challenge set in six category folders plus a separate warmup tree, each challenge
+    with its ctfcli challenge.yml, distributed attachments under dist/ or in the challenge root, and service
+    sources with Dockerfiles and compose files. All 30 were imported into the csc-ctf-contest 2026 edition,
+    24 into the main round and 6 into the warmup round. No solver material is committed. The repository
+    carries no LICENSE file; per archive curation policy, unlicensed material is treated as MIT with attribution
+    to the named challenge authors. Repository CI and deployment automation (GitHub Actions workflows,
+    docker helper scripts, root challenge.yml.example templates) is not challenge distribution and was
+    not copied. The recorded commit is the tip of main at import time.
+- schema_version: '1.0'
+  id: interfest-2024-event-website
+  name: Interfest 2024 official event website (source)
+  source:
+    type: github
+    url: https://github.com/wisnusat/interfest2024
+    owner: Wisnusat
+    repository: interfest2024
+    branch: master
+    commit: 8b5e4f2fb9565e5ee8eed76b8f13deb8aca1efb1
+    path: null
+  competition_id: interfest-ctf
+  edition_year: 2024
+  round_id: null
+  maintainer:
+    type: organization
+    name: Telkom University
+    url: null
+  access:
+    visibility: public
+    access_date: '2026-11-28'
+  content_types:
+  - infrastructure
+  challenge_count: 0
+  categories: []
+  verification:
+    status: verified
+    last_checked: '2026-11-28'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: wisnusat/interfest2024 (Interfest 2024 registration site)
+    url: https://github.com/wisnusat/interfest2024
+    type: official_website
+    accessed: '2026-11-28'
+  notes: >-
+    The Next.js registration/site source for Interfest 2024, confirmed by its package name
+    interfest2024, page titles, and the registration form that tags "@ Interfest & HIMAIF".
+    It confirms the event identity (Telkom University), the CTF's jeopardy format and streams
+    (Binary Exploitation, Web Exploit, Reverse Engineering, Forensics), and the registration
+    batches. It holds no challenge material and was not copied. It is the primary organizer-side
+    source for this edition; the exact organizer unit inside Telkom University is still unstated.
+- schema_version: '1.0'
+  id: jonscafe-interfest-2024-writeup
+  name: jonscafe ctfs-write-ups - Interfest 2024 qualification and final
+  source:
+    type: github
+    url: https://github.com/jonscafe/ctfs-write-ups
+    owner: jonscafe
+    repository: ctfs-write-ups
+    branch: main
+    commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+    path: interfest-2024-quals
+  competition_id: interfest-ctf
+  edition_year: 2024
+  round_id: qualification
+  maintainer:
+    type: person
+    name: jonscafe (keii)
+    url: https://github.com/jonscafe
+  access:
+    visibility: public
+    access_date: '2026-11-28'
+  content_types:
+  - challenge_materials
+  - writeups
+  challenge_count: 20
+  categories:
+  - crypto
+  - forensics
+  - osint
+  - pwn
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-28'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: jonscafe/ctfs-write-ups - Interfest 2024 quals
+    url: https://github.com/jonscafe/ctfs-write-ups/tree/56e338da88bb38b618e80af6c8ab445bb4ff9c11/interfest-2024-quals
+    type: writeup
+    accessed: '2026-11-28'
+  - title: jonscafe/ctfs-write-ups - Interfest 2024 final
+    url: https://github.com/jonscafe/ctfs-write-ups/tree/56e338da88bb38b618e80af6c8ab445bb4ff9c11/interfest-2024-final
+    type: writeup
+    accessed: '2026-11-28'
+  notes: >-
+    The Interfest 2024 branch of the jonscafe (keii) write-up repository, which preserves the
+    CTF platform challenge export (challs.json) alongside per-challenge READMEs and the distributed
+    attachments, plus a per-stage PDF writeup by team FLAKEITO. This is the source used for the
+    archive's original/ files and for the organizer-supplied challenge descriptions, points, and
+    author signatures. keii is the participant behind both writeup checkouts and is credited as the
+    author of the Interfest forensics and several web challenges, so this tree is treated as an
+    author-side source with participant writeup content. Secondary source: the participant tree
+    https://github.com/SandWithCheese/ctf-writeups reconstructs the same set and holds solver
+    scripts plus byte-identical copies of the shared attachments (verified by sha256 for Baby PWN,
+    Warmup, Unspoken Words, and METADATA EXTRACTION); those solvers were copied to solvers/.
+    The repository carries no LICENSE file; per archive curation policy, unlicensed material is
+    treated as MIT with attribution. The recorded commit is the tip of main at import time.

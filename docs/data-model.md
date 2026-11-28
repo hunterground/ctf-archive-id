@@ -67,6 +67,14 @@ A registry entry is not proof that its contents may be redistributed. Its `verif
 
 An unresolved event lead in `research/candidates.yaml`, validated by `schemas/candidate.schema.json`. Candidate `status` is `needs_scope_review` or `excluded_pending_evidence`. That vocabulary is not competition `verification`.
 
+## Attachment
+
+A challenge attachment hosted outside the git tree (Google Drive, MEGA, SharePoint, iCloud, and similar). Recorded in `archives/attachments.yaml`, validated by `schemas/attachments.schema.json`.
+
+Each record carries a binary `status`: `available` (the link is live) or `missing` (dead, expired, or no download link exists). `challenges` is a list of `{path}` references to the canonical archive path, so one attachment shared across editions or divisions appears once. `host` is the hosting service, `urls` are the external locations, `size` is `{value, unit}`, and `note` preserves author-published details (including archive passwords).
+
+This file was built once from the personal `missing.txt` notes; it is the canonical attachment record going forward and is edited directly.
+
 ## References
 
 `references` entries are objects: `title`, `url`, `type`, and `accessed`. `type` is `official_website`, `organizer_announcement`, `official_repository`, `third_party_archive`, `writeup`, or `other`.

@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hunterground.io/ctf-archive/schemas/attachments.schema.json",
+  "title": "Challenge attachment registry",
+  "description": "Canonical, committed record of challenge attachments hosted outside the git tree.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "attachments"],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "attachments": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/attachment" }
+    }
+  },
+  "$defs": {
+    "attachment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "challenges", "status", "host", "urls"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "challenges": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/challengeRef" }
+        },
+        "status": {
+          "enum": ["available", "missing"]
+        },
+        "host": {
+          "enum": [
+            "google_drive",
+            "mega",
+            "sharepoint",
+            "icloud",
+            "filetransfer",
+            "discord",
+            "other"
+          ]
+        },
+        "urls": {
+          "type": "array",
+          "items": { "type": "string", "format": "uri" }
+        },
+        "size": {
+          "anyOf": [
+            { "$ref": "#/$defs/size" },
+            { "type": "null" }
+          ]
+        },
+        "note": { "type": ["string", "null"] }
+      }
+    },
+    "challengeRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1 }
+      }
+    },
+    "size": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "unit"],
+      "properties": {
+        "value": { "type": "number" },
+        "unit": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}
