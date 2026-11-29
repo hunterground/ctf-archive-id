@@ -32,3 +32,9 @@ A GitHub Action (`.github/workflows/index.yml`) regenerates and commits the inde
 ## Consumers
 
 `tools/fetch.py` reads `index/index.json` to discover competitions and challenges, instead of walking the tree.
+
+## Public feed
+
+`index/feed.json` is a separate generated file: one public feed for this archive (`id`, `name`, `country`, `events`). `tools/feed.py` writes it from competition and edition metadata. It is not part of the navigation index.
+
+The Public CTF Tracker does not read this file. A tracker keeps its own copy under `sources/`. Each edition has a `slug` of `competitions/<directory>/<year>` and `archived`, true when a `challenge.yaml` is present. Writeups are edition references of type `writeup`. The feed omits winners, because this archive does not record them.
