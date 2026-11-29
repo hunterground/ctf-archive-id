@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: cybreak-2026
+competition_id: cybreak
+year: 2026
+name: CYBREAK 2026
+status: completed
+verification: corroborated
+dates:
+  start: '2026-09-12'
+  end: '2026-09-12'
+statistics:
+  participant_count: null
+  challenge_count: 15
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+- title: CyBreak CTF platform
+  url: https://ctf.cybreak.org/
+  type: official_website
+  accessed: '2026-11-29'
+- title: ITS Gandeng BSSN Jawab Tantangan Keamanan Siber Era Kuantum (Cybreak 2026)
+  url: https://www.its.ac.id/news/its-gandeng-bssn-jawab-tantangan-keamanan-siber-era-kuantum/
+  type: organizer_announcement
+  accessed: '2026-11-29'
+- title: SMK Negeri 7 Semarang - Murid SIJA Berprestasi Pada Ajang Cybersecurity Breakthrough (Cybreak) 2026
+  url: https://smkn7semarang.blogspot.com/2026/09/murid-sija-berprestasi-pada-ajang_0478931278.html
+  type: organizer_announcement
+  accessed: '2026-11-29'
+challenge_materials_imported: true
+notes: >-
+  CYBREAK 2026 is recorded from the organizer's public challenge repository,
+  whose README states the CYB26{...} flag prefix and lists 15 challenges across
+  crypto, forensics, pwn, reverse, and web (three each). The repository commit
+  dacb4c982f6489e60e3150fbcbec49ed20db9aa7 dated 2026-09-12 is the newest. The
+  ITS News report and a participating school's report both confirm the event ran
+  onsite at ITS Sukolilo, Surabaya on 2026-09-12, so the edition date is recorded
+  from those organizer/secondary announcements. The repo is a probset-tracking
+  checkout (release, source, poc per challenge) used to sync to the rCTF
+  platform; challenge files were copied into original/ and six solver scripts
+  were moved to solvers/.

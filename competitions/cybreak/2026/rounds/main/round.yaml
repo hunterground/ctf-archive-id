@@ -1,0 +1,41 @@
+schema_version: '1.0'
+id: main
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+name: Main
+original_name: null
+sequence: 1
+type: other
+delivery: onsite
+description: >-
+  The CYBREAK 2026 competition is a single-stage event with no separate
+  qualification or final round. It was run as a Jeopardy CTF held onsite at ITS
+  Sukolilo, Surabaya; challenges are organized directly by category on the rCTF
+  platform.
+dates:
+  start: '2026-09-12'
+  end: '2026-09-12'
+statistics:
+  challenge_count: 15
+  participant_count: null
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+- title: CyBreak CTF platform
+  url: https://ctf.cybreak.org/
+  type: official_website
+  accessed: '2026-11-29'
+- title: ITS Gandeng BSSN Jawab Tantangan Keamanan Siber Era Kuantum (Cybreak 2026)
+  url: https://www.its.ac.id/news/its-gandeng-bssn-jawab-tantangan-keamanan-siber-era-kuantum/
+  type: organizer_announcement
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  CYBREAK 2026 is a single-stage CTF with no source evidence of a qualifier or
+  final stage, so a single round id main with type other is used. The event was
+  held onsite (luring) at ITS Sukolilo, Surabaya on 2026-09-12, so delivery is
+  recorded as onsite. Service challenges were deployed as instanced Docker
+  containers reached over the network within the venue.

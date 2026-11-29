@@ -1,0 +1,8 @@
+name: impossible-web
+services:
+  app:
+    image: cybreak/impossible-web:latest
+    build: .
+    ports:
+      - "1696:5000"
+    restart: on-failure

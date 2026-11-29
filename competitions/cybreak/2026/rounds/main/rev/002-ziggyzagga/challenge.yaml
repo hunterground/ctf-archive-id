@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: cybreak-2026-main-rev-002
+name: Ziggy Zagga
+slug: 002-ziggyzagga
+original_name: ZiggyZagga
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: rev
+original_category: reverse
+description: >-
+  The sea changes its mind, but the shell remembers. A reverse challenge with a
+  release APK archive and a live HTTP endpoint (167.172.72.157:5001).
+difficulty:
+  value: Medium
+  source: organizer
+tags:
+- reverse
+- medium
+authors:
+- name: DJumanto
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: reverse/ZiggyZagga
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The release ships a ZiggyZagga.zip APK archive; the
+  source tree also embeds a web instance and an MIT license file that names
+  TCP1P as copyright holder (Copyright (c) 2024 TCP1P). The embedded TCP1P
+  license is a nested redistribution concern preserved as part of the original
+  source; the archive treats the challenge as MIT per maintainer instruction.
+  The poc folder holds only a README and stays under original/.

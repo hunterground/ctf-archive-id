@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: cybreak-2026-main-forensics-003
+name: dont be like that crazy
+slug: 003-dont-be-like-that-crazy
+original_name: dont be like that crazy
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: >-
+  gaboleh gitu gilak, laki harus macho. A memory dump (memory.core) and ciphertext
+  are provided; the solution involves proc_dump on macOS per the author writeup.
+difficulty:
+  value: Hard
+  source: organizer
+tags:
+- forensics
+- hard
+authors:
+- name: pujow
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: forensics/dont-be-like-that-crazy
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The solver script poc/solver.py was moved to
+  solvers/. The source folder only holds a .gitkeep marker.

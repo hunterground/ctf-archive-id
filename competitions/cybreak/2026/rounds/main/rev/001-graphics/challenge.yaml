@@ -1,0 +1,64 @@
+schema_version: '1.0'
+id: cybreak-2026-main-rev-001
+name: graphics
+slug: 001-graphics
+original_name: graphics
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: rev
+original_category: reverse
+description: >-
+  A Linux binary was recovered from a graphics workstation. It only prints a
+  harmless message. Analyze the executable to recover the flag.
+difficulty:
+  value: Easy
+  source: organizer
+tags:
+- reverse
+- easy
+authors:
+- name: UrSourceCode
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: reverse/graphics
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The README.md flag and the kona.yaml flag disagree;
+  the flag is not recorded in this metadata per archive policy. The release
+  ships a challenge.zip attachment; the poc folder holds only a README and
+  asset images and stays under original/. The source folder holds only a
+  .gitkeep marker.

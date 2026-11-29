@@ -1,0 +1,62 @@
+schema_version: '1.0'
+id: cybreak-2026-main-pwn-002
+name: intoretlib
+slug: 002-intoretlib
+original_name: intoretlib
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: >-
+  Let's play with int, shall we? A pwn challenge deployed as a Docker service;
+  a ret2libc-style binary with glibc 2.41 shipped in the release archive.
+difficulty:
+  value: Medium
+  source: organizer
+tags:
+- pwn
+- medium
+authors:
+- name: lylera_
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: pwn/intoretlib
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The solver script poc/solver.py was moved to
+  solvers/; the poc/ld-2.41.so and poc/libc.so.6 helper libraries and README.md
+  remain under original/.

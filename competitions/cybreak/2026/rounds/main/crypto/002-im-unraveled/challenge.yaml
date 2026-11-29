@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: cybreak-2026-main-crypto-002
+name: im-unraveled
+slug: 002-im-unraveled
+original_name: im unraveled
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: >-
+  'Cause, baby, I'm unraveled (I'm unraveled). A network service challenge
+  reached at ctf.cybreak.org:3001.
+difficulty:
+  value: Medium
+  source: organizer
+tags:
+- crypto
+- medium
+authors:
+- name: dailycisea
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: crypto/im-unraveled
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md in the organizer repository. The solver script
+  poc/solve.py was moved to solvers/.

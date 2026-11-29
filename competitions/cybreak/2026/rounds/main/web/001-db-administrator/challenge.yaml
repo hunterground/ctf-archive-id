@@ -1,0 +1,64 @@
+schema_version: '1.0'
+id: cybreak-2026-main-web-001
+name: DB Administrator
+slug: 001-db-administrator
+original_name: db-administrator
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: >-
+  Our DBA insists that the admin panel is "fully patched and totally secure".
+  We beg to differ. Credentials: player@ctf.dev / player123. A web challenge
+  deployed at ctf.cybreak.org:1002.
+difficulty:
+  value: Easy
+  source: organizer
+tags:
+- web
+- easy
+authors:
+- name: Nabil Irawan
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: web/db-administrator
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author and description are taken from the challenge's own kona.yaml and
+  README.md. Difficulty is reported as Easy in kona.yaml (tags) and in the
+  GitHub README table, while the challenge's README.md front-matter says Medium;
+  Easy is used here from the kona.yaml tags. The poc folder holds a README and
+  pickle.py; pickle.py is not named as a solver script and stays under original/.

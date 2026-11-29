@@ -1,0 +1,53 @@
+challenges:
+  - category: pwn
+    name: useless
+    author: elysia
+    description: |
+      mirai told me to create this chall since someone says they don't want him to create challenges. so here we are (˶˃ ᵕ ˂˶)♡
+
+      <img src="https://static2.klipy.com/ii/4e7bea9f7a3371424e6c16ebc93252fe/4a/0e/7MvucYGN9KVXJV9p.gif" width="25%">
+
+    tags:
+      - Hard
+    attachments:
+      files:
+        - release/
+      strip_components: 1
+    flags:
+      rctf:
+        - provider: flags/dynamic
+          config:
+            base: 'CYB26{ya_saya_kehabisan_ide_jadi_buat_soal_yang_gini_ajalah_capek_saya_huhuhuhu_(TT_TT)}'
+            mode: tail
+    instancerConfig:
+      instancer: docker-useless
+      challengeIntegrationId: useless
+      timeoutMilliseconds: 600000
+      extendable: true
+      config:
+        services:
+          challenge:
+            image: cybreak/useless:latest
+            environment:
+              RCTF_FLAG: ${RCTF_FLAG}
+            networks:
+            - egress
+            read_only: true
+            mem_limit: 128m
+            cpus: 0.5
+            pids_limit: 64
+            cap_add:
+            - SETUID
+            - SETGID
+            tmpfs:
+              /run/ctf: size=1m,mode=0755
+              /tmp: size=16m,mode=1777
+        networks:
+          egress:
+            internal: false
+      expose:
+      - kind: tcp-ssl
+        hostPrefix: useless
+        containerName: challenge
+        containerPort: 1337
+        title: useless

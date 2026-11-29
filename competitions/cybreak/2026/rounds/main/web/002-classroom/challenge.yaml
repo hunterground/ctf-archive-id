@@ -1,0 +1,63 @@
+schema_version: '1.0'
+id: cybreak-2026-main-web-002
+name: classroom
+slug: 002-classroom
+original_name: classroom
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: web
+original_category: web
+description: >-
+  A classroom is far more than just four walls and a set of desks, it is a
+  dynamic, living ecosystem where structured learning, spontaneous curiosity,
+  and social development converge. The task may reference a rockyou.txt wordlist.
+difficulty:
+  value: Medium
+  source: organizer
+tags:
+- web
+- medium
+authors:
+- name: abdiery
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: web/classroom
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The release ships a classroom_dist.zip attachment;
+  the source is a full Node/Express application with Docker deployment. The poc
+  folder holds only a README and stays under original/.

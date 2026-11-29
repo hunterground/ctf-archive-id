@@ -1,0 +1,61 @@
+schema_version: '1.0'
+id: cybreak-2026-main-pwn-001
+name: i LINK summon!
+slug: 001-i-link-summon
+original_name: i LINK summon!
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: >-
+  I LINK SUMMON MONSTER, LET'S GO LINK 2 TRICKSTAR BLACK CATBAT! A pwn challenge
+  deployed as a Docker service reached at a containerized TCP endpoint.
+difficulty:
+  value: Easy
+  source: organizer
+tags:
+- pwn
+- easy
+authors:
+- name: lylera_
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: pwn/i LINK summon!
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The solver script poc/solver.py was moved to
+  solvers/; the poc README.md remains under original/.

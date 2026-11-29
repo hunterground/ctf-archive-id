@@ -1,0 +1,63 @@
+schema_version: '1.0'
+id: cybreak-2026-main-crypto-001
+name: I CAST ARCANE LOCK... TWICE!
+slug: 001-i-cast-arcane-lock-twice
+original_name: I CAST ARCANE LOCK... TWICE!
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: crypto
+original_category: crypto
+description: >-
+  Double Arcane Lock is a cooperative abjuration spell used to protect a secret
+  scroll. Rudy locks the scroll first, then Seria locks the result. Each wizard
+  chooses a secret numerical incantation from a small spellbook. The starting
+  runes are different for every casting, but the two incantations stay the same.
+difficulty:
+  value: Easy
+  source: organizer
+tags:
+- crypto
+- easy
+authors:
+- name: TSakuyaiba
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: crypto/I-CAST-ARCANE-LOCK-TWICE
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md in the organizer repository. The solver script
+  poc/solve.py was moved to solvers/.

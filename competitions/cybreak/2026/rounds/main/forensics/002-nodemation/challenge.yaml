@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: cybreak-2026-main-forensics-002
+name: nodemation
+slug: 002-nodemation
+original_name: nodemation
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: forensics
+original_category: forensics
+description: >-
+  An n8n automation host was isolated after suspicious workflow executions and
+  local outbound traffic were observed. Analyze the supplied incident archive,
+  then answer the forensic quiz service to recover the flag. Archive SHA-256
+  f635cd1a1dc34d8c96428ed992dc5612824b6ef8172ec569ffa10523dfdd900c. Quiz server
+  nc <host> 4002.
+difficulty:
+  value: Medium
+  source: organizer
+tags:
+- forensics
+- medium
+authors:
+- name: UrSourceCode
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: forensics/nodemation
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The release ships a nodemation.zip archive and the
+  challenge is quiz-service based. The poc folder holds only a writeup README
+  and image assets, so it stays under original/.

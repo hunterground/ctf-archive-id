@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: cybreak-2026-main-pwn-003
+name: useless
+slug: 003-useless
+original_name: useless
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: pwn
+original_category: pwn
+description: >-
+  mirai told me to create this chall since someone says they don't want him to
+  create challenges. So here we are. A pwn challenge deployed as a Docker
+  service; release and source ship the same binary and C source.
+difficulty:
+  value: Hard
+  source: organizer
+tags:
+- pwn
+- hard
+authors:
+- name: elysia
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: pwn/useless
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author and difficulty are taken from kona.yaml, which names elysia. The GitHub
+  README table lists the author as miraichery; the kona.yaml author is used here
+  because the challenge description (kona.yaml) is first-person ("mirai told me to
+  create this chall"). The release/ folder is itself the distributed attachment,
+  so release files ship under original/release/. No solver script is present; the
+  poc folder only holds a .gitkeep marker.

@@ -1,0 +1,62 @@
+schema_version: '1.0'
+id: cybreak-2026-main-rev-003
+name: stop, wait a minute
+slug: 003-stop-wait-a-minute
+original_name: stop, wait a minute
+competition_id: cybreak
+edition_year: 2026
+division_id: null
+round_id: main
+category: rev
+original_category: reverse
+description: >-
+  halt right there! A reverse challenge with a halt binary as the release
+  attachment; the source includes halt.c and shellcode.h.
+difficulty:
+  value: Hard
+  source: organizer
+tags:
+- reverse
+- hard
+authors:
+- name: 0xhonque
+  team: null
+organization: null
+provenance:
+  archive_id: cybreak-2026-challenges
+  source_type: git
+  repository: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+  original_path: reverse/stop, wait a minute
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: CyBreak 2026 CTF Challenge Repository
+  url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+  type: official_repository
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Author, difficulty, and description are taken from the challenge's own
+  kona.yaml and README.md. The GitHub README table lists the author as
+  __honque while kona.yaml lists 0xhonque; the kona.yaml author is used here.
+  The poc folder holds only a README and image assets and stays under original/.
