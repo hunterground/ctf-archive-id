@@ -36,14 +36,15 @@ preservation:
   original_structure: true
   modified: false
   modifications: []
-  omissions:
-  - path: https://drive.google.com/file/d/1aqZuvMQUKltFcEbi7WLUz2_yTS_6wrG8/view?usp=sharing
-    reason: Attachment is hosted on Google Drive instead of the repository. It is a roughly 263 MB zip holding a single 2 GiB chall/chall.raw memory image. A probe download on 2026-11-27 was incomplete (2,025,127,936 of 2,147,483,648 bytes extracted, so the archive is truncated), it was therefore not added, and the full attachment remains to be downloaded and verified.
+  omissions: []
   checksum_verified: true
   checksums:
   - path: README.md
     algorithm: sha256
     value: 593c5c251f18098b65742ab4534c01c76b821accdae4cd183762509aacc132ff
+  - path: chall.zip
+    algorithm: sha256
+    value: ff1379774d4165ab5c73def18d4158f8f2a394ac63c82c9ad9c1b11165b371f7
 environment:
   type: null
   services: []
@@ -57,4 +58,4 @@ verification: corroborated
 notes: 'Authorship is recovered from git commit authorship for this challenge (bunyamin88 <118448925+bunyamin88@users.noreply.github.com>); the source provides no challenge.yml author field and no README author line.
 
 
-  The attachment was never in the repository; the directory holds only this README. The Google Drive package is a roughly 263 MB zip containing a 2 GiB chall/chall.raw memory image, so the challenge is a memory-forensics task. A probe download on 2026-11-27 did not complete, so the file is not included.'
+  The organizer repository ships only a README at this path; the attachment is a Google Drive link in that README. The linked package was retrieved during import and is now preserved at original/chall.zip. It is a 262,900,810-byte zip holding one member, chall/chall.raw, a 2,147,483,648-byte memory image (stored as a deflate stream, CRC32 d7472809, filename date 2024-11-15), so the challenge is a memory-forensics task. The full member was streamed through zlib during import and its CRC32 and length both matched the zip headers, so the archive is intact. The image was not extracted into the archive: the local disk had only about 3 GB free against a 2 GiB member, and extracting a single 2 GiB file would not have fit comfortably. The distributed zip is preserved byte for byte and is the artefact to work from.'
