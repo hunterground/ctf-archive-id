@@ -1,0 +1,113 @@
+schema_version: '1.0'
+id: healthkathon-2025-main-web-002
+name: Poi
+slug: 002-poi
+original_name: Poi
+competition_id: healthkathon
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: Web Exploitation
+description: 'Chunkie junkie lemon squeezy. A multi-service web app exploitable via HTTP
+  request desynchronization and cache poisoning to reach an XSS that hijacks a session.'
+difficulty:
+  value: hard
+  source: organizer
+tags:
+- HTTP Desync Attack
+- Cache Poisoning
+- Cross-Site Scripting
+- Session Hijacking
+authors:
+- name: xchopath
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 733163fbfaba45887d6eb558a585f8d02380c916793a10cab100763ca8b84c6d
+  - path: deploy/app/Dockerfile
+    algorithm: sha256
+    value: f2607248ac5b6f3e2cf1b17c327bc36c56816cb95ddfe67524209f47b8d7b639
+  - path: deploy/app/requirements.txt
+    algorithm: sha256
+    value: b2511be36bbf44365fc7d930d885f82a56f5f900fd6a9fbd9ac97aac6fb13917
+  - path: deploy/app/src/app.py
+    algorithm: sha256
+    value: fa38f075c90eb1e81b5fad500c3ff6bc6d7f5d5275b4d82a83f26f632a7101eb
+  - path: deploy/app/src/templates/base.html
+    algorithm: sha256
+    value: e505d5f9751cdb52551a6f43b8dcead126065e1172359ac65a11366a7ceaea6d
+  - path: deploy/app/src/templates/dashboard.html
+    algorithm: sha256
+    value: 40cdab511d98f1a8bdc8b9eeda19ceaa20eeb1b94ebc2d68015a41f1c9d3ac71
+  - path: deploy/app/src/templates/index.html
+    algorithm: sha256
+    value: ed0c60df8f92a16732deb3efc495e8dafc978295cc5d4600fd91c3c232fe19a1
+  - path: deploy/app/src/templates/login.html
+    algorithm: sha256
+    value: 501ee7ac451d947d278f4ea2123f5a842b94467c946dce80c5adc086e371be08
+  - path: deploy/docker-compose.yml
+    algorithm: sha256
+    value: c10fb8e178668c9d712a3bba0355c8fb5e05721d640d8db8f7aba2a9a0160221
+  - path: deploy/nginx/Dockerfile
+    algorithm: sha256
+    value: 72bed1e5726ae0a2b8f483a16f6b2bdd85d4063586bfcf1eae5b153b88348720
+  - path: deploy/nginx/nginx.conf
+    algorithm: sha256
+    value: 1a1e730c5c1fa13249fbd6c48db0d25e8cc9032a80b1730e6c822f9c23ae4ffd
+  - path: deploy/qatest/Dockerfile
+    algorithm: sha256
+    value: 3fdabc589b5f7814ab02d0e56a857afe521ab1a20d72efd676f95e9e55f75129
+  - path: deploy/qatest/package.json
+    algorithm: sha256
+    value: 9fbdee26ea31e39ac978f6bab7007a5aa0b39100742f18c4e8c98baba278ae5b
+  - path: deploy/qatest/uat.js
+    algorithm: sha256
+    value: a65e0b25cabbc0d934d85fa046a227b4fac5dd7baaaabdb344d6738089405824
+  - path: deploy/smallcache/Dockerfile
+    algorithm: sha256
+    value: d8f5ce3d0d0e9da3aa505576e494f3e166113568070837efff8aad2f5c61e207
+  - path: deploy/smallcache/config.json
+    algorithm: sha256
+    value: cd539b118c9404c0219fd654e86b82dafa7ca36cd50fbdf130d49b85cbb312f1
+  - path: deploy/smallcache/main.go
+    algorithm: sha256
+    value: afe531e07dcb8e9aa9ef36e682f156fba6acfe35e75475d5193e2a14e0ca947e
+  - path: public/dist.zip
+    algorithm: sha256
+    value: c5afaa486e57af269264cd0617ffd7789446acee3b2d9e21900b6a3c77d5b817
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by xchopath, Healthkathon 2025.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: docker
+  services: []
+  requirements:
+  - docker
+  - docker-compose
+references: []
+verification: needs_scope_review
+notes: 'Healthkathon 2025 (also referred to as BPJS CTF) challenge imported on 2026-12-01
+  from the private untracked checkout checkouts/0bytectf/2025.
+  No upstream repository URL or commit SHA is recorded for this private copy. writeup/exploit.py
+  is a solver script and was moved to solvers/ at the mirrored challenge path. No flag appears
+  in this metadata.'

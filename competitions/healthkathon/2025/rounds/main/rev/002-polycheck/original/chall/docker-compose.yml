@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  polycheck:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: polycheck-challenge
+    ports:
+      - "10037:10037"
+    restart: unless-stopped

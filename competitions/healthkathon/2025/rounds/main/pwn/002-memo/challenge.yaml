@@ -1,0 +1,103 @@
+schema_version: '1.0'
+id: healthkathon-2025-main-pwn-002
+name: Memo
+slug: 002-memo
+original_name: Memo
+competition_id: healthkathon
+edition_year: 2025
+division_id: null
+round_id: main
+category: pwn
+original_category: Pwn
+description: 'Yet another memo application. `nc <ip> 20058`. Off-by-null on a realloc-based
+  heap service leading to FSOP.'
+difficulty:
+  value: hard
+  source: organizer
+tags:
+- Heap Feng Shui
+- Off-By-Null
+- Tcache Poisoning
+- FSOP
+authors:
+- name: Lychnobyte
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 19a908c6f8062ab897e2726e006abcb0dc75fef552a0821d80de9e1bdb42c6bc
+  - path: README.md
+    algorithm: sha256
+    value: 14ff55ade8b49777a543e84e112124144e82261b9f0d2a93754100b90213a29d
+  - path: compose.yml
+    algorithm: sha256
+    value: fca374ecbaca6380a1ec9a1a31d5377566c7d3bf4282efa054c3b8f13f65a328
+  - path: dist/chall
+    algorithm: sha256
+    value: 6f5114e1a34132d7ce746e9895bd4bf850533d98dfcd1365bb035f3b514d3cbd
+  - path: dist/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 4f961aefd1ecbc91b6de5980623aa389ca56e8bfb5f2a1d2a0b94b54b0fde894
+  - path: dist/libc.so.6
+    algorithm: sha256
+    value: 331c688ea37e0deab0f9de409bbcfc7c69bfc88ef84907009e6426d6ca5128b6
+  - path: dist/release.zip
+    algorithm: sha256
+    value: 59f0b9205f3ae66ca35475169c6db7f56a110be3f37e1fa53ac92c26b2bc065b
+  - path: src/Makefile
+    algorithm: sha256
+    value: 60711640f9a7c7b0368e111d7789936151e291dd421628279b780551d84e50b3
+  - path: src/chall
+    algorithm: sha256
+    value: 6f5114e1a34132d7ce746e9895bd4bf850533d98dfcd1365bb035f3b514d3cbd
+  - path: src/chall.c
+    algorithm: sha256
+    value: 9e17e9526983d01619f2be51332e9932a4c7eaa513aab43ce337a776562d5911
+  - path: src/flag-4a8d947013aa14abd68fb42b06f656b2.txt
+    algorithm: sha256
+    value: a795f6c3951dbe8a647dad34b02e401a047a2829ec74f40b721be1e5a937297f
+  - path: src/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 4f961aefd1ecbc91b6de5980623aa389ca56e8bfb5f2a1d2a0b94b54b0fde894
+  - path: src/libc.so.6
+    algorithm: sha256
+    value: 331c688ea37e0deab0f9de409bbcfc7c69bfc88ef84907009e6426d6ca5128b6
+  - path: writeup/README.md
+    algorithm: sha256
+    value: 1633819641ffcde2d2196bdbd46034464dee7a43ed4b5be1ee86e4d34df4511c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by Lychnobyte, Healthkathon 2025.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: docker
+  services: []
+  requirements:
+  - docker
+  - docker-compose
+references: []
+verification: needs_scope_review
+notes: 'Healthkathon 2025 (also referred to as BPJS CTF) challenge imported on 2026-12-01
+  from the private untracked checkout checkouts/0bytectf/2025.
+  No upstream repository URL or commit SHA is recorded for this private copy. Ships its
+  own GLIBC 2.39 runtime under src/ and dist/. writeup/exploit.py is a solver script and
+  was moved to solvers/ at the mirrored challenge path; writeup/README.md is retained in
+  original/. src/flag-4a8d947013aa14abd68fb42b06f656b2.txt is part of the shipped distribution
+  and was copied unchanged; no flag appears in this metadata. Service listens on port 20058.'

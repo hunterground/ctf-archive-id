@@ -1,0 +1,128 @@
+schema_version: '1.0'
+id: healthkathon-2025-main-web-001
+name: Deez
+slug: 001-deez
+original_name: Deez
+competition_id: healthkathon
+edition_year: 2025
+division_id: null
+round_id: main
+category: web
+original_category: Web Exploitation
+description: 'Source code supremacy, go read it. Tatakae! A Java docx-share service
+  vulnerable to insecure deserialization.'
+difficulty:
+  value: medium
+  source: organizer
+tags:
+- Web Hacking
+- Source Code Review
+- Insecure Deserialization
+authors:
+- name: xchopath
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: c7a78aac216e4b33b94087811fff5794e121487e9931c8babf43fec0a9f5815a
+  - path: deploy/docker-compose.yaml
+    algorithm: sha256
+    value: 1e6807085a9c553ce3ac64aa49de58ed2d974562be44d70c642db02b686a2144
+  - path: deploy/docxshare/Dockerfile
+    algorithm: sha256
+    value: 59d46bfe4a59e0828e3d8761991b5b0b55dd66bcdab7ccbe96017d345b8d71b8
+  - path: deploy/docxshare/pom.xml
+    algorithm: sha256
+    value: 2762fc384ce72f17359c2a8e059616af3d6d948ba64d11b07b8c3d9043b879a6
+  - path: deploy/docxshare/src/main/java/com/docxshare/Application.java
+    algorithm: sha256
+    value: 3d7a34421ec4b52dc82353a3d28aaceca5f07ee52bf59fb42c85214842c39c5b
+  - path: deploy/docxshare/src/main/java/com/docxshare/controller/ApiController.java
+    algorithm: sha256
+    value: 24c1c3a80d720ed4e39f86e39592f32ea25ab0a6c22b6b251be8e072f172af17
+  - path: deploy/docxshare/src/main/java/com/docxshare/controller/DocController.java
+    algorithm: sha256
+    value: 2dc154bff0174ed3d6fe01bdb8482ad20a46e5178857aeb8e4bf0c392494d3a6
+  - path: deploy/docxshare/src/main/java/com/docxshare/controller/HomeController.java
+    algorithm: sha256
+    value: 992c534b97e35d7b2234266f1fa3aea98d5b23daeb52dc776e25947c50a1c8a8
+  - path: deploy/docxshare/src/main/java/com/docxshare/model/DocumentWrapper.java
+    algorithm: sha256
+    value: 4386c0100f681df6f3ea67ee8930737e07b91d60cc418275db6ddfce19fb3e93
+  - path: deploy/docxshare/src/main/java/com/docxshare/model/MetaBundle.java
+    algorithm: sha256
+    value: 17a4e0f5a52d07f7169f800a4e9c1590eddc3740c619f255c1399c4af7551e3f
+  - path: deploy/docxshare/src/main/java/com/docxshare/model/StoredDoc.java
+    algorithm: sha256
+    value: 2f63148f170f8e1057665b45a7cde5445309ffac336d8c4e64d7b63e01ac03a8
+  - path: deploy/docxshare/src/main/java/com/docxshare/security/WAF.java
+    algorithm: sha256
+    value: 6904319b146d23cbb93701c222442b4596a9a552012c580cb919247084aedcd1
+  - path: deploy/docxshare/src/main/java/com/docxshare/util/AppConfig.java
+    algorithm: sha256
+    value: 7fda609c5a288ff3d9cf1a32bd5adf6e74c1a035de9c4ccb27232c33f42d332a
+  - path: deploy/docxshare/src/main/java/com/docxshare/util/AuditLogger.java
+    algorithm: sha256
+    value: 0438db88cb3ce4ad1dafa5fa3274408aa8ab8b9731a3dee7c393aa72b04ac358
+  - path: deploy/docxshare/src/main/java/com/docxshare/util/Base64Utils.java
+    algorithm: sha256
+    value: 46e7d8598e54b7b2fda1b562cef72f8e34868015c28eac7442125c2f08db1ebe
+  - path: deploy/docxshare/src/main/java/com/docxshare/util/CookieUtils.java
+    algorithm: sha256
+    value: 1e83f00755ab3799d3ab5e41557e9408b2c4ad972aeefb03ecc3ef21c787022e
+  - path: deploy/docxshare/src/main/java/com/docxshare/util/DocumentReader.java
+    algorithm: sha256
+    value: 9981d7d715fcdeede98d075e3f235945bc54e28677d363a8cab07debba706596
+  - path: deploy/docxshare/src/main/java/com/docxshare/util/HashUtils.java
+    algorithm: sha256
+    value: a2656308edbb224615eef6b58e57a1ad909bdd9d3f46c3ac1907b5070c6193d9
+  - path: deploy/docxshare/src/main/resources/templates/doc.html
+    algorithm: sha256
+    value: 330986409c028acba19271f12dc8d7788169f1154864d90a24400b11835928b3
+  - path: deploy/docxshare/src/main/resources/templates/home.html
+    algorithm: sha256
+    value: a970d4e40318964a8c8b3a60e9504c0f69ad4ca3e34fba4a9ae7e7adb7bb5e85
+  - path: deploy/secret/flag.txt
+    algorithm: sha256
+    value: 57dfcbdcce1621fca1b78509f4d010c5a878025aca1421429827e53ea2853fcb
+  - path: public/dist.zip
+    algorithm: sha256
+    value: 17ba27cce24280ddfdc0b70cd9b00c2c0407d83ff10accf8341fe14581895a77
+  - path: writeup/README.md
+    algorithm: sha256
+    value: 7ba0dcc28e1c624f627270752b3eb3574ea31338718de542f3c87f137c444dd5
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by xchopath, Healthkathon 2025.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: docker
+  services: []
+  requirements:
+  - docker
+  - docker-compose
+references: []
+verification: needs_scope_review
+notes: 'Healthkathon 2025 (also referred to as BPJS CTF) challenge imported on 2026-12-01
+  from the private untracked checkout checkouts/0bytectf/2025.
+  No upstream repository URL or commit SHA is recorded for this private copy. writeup/Solver.java
+  is a solver script and was moved to solvers/ at the mirrored challenge path; writeup/README.md
+  is retained in original/. deploy/secret/flag.txt is part of the shipped distribution and
+  was copied unchanged; no flag appears in this metadata.'

@@ -1,0 +1,65 @@
+        <!doctype html>
+        <html>
+          <head>
+            <meta charset="utf-8">
+            <title>My Notes - Dashboard</title>
+            <style>
+              body{font-family:Arial;margin:24px;}
+              .note{border:1px solid #ddd;padding:8px;margin:8px 0;}
+              .nav{margin-bottom:12px;}
+              input[type=text]{width:60%;padding:6px;}
+              button{padding:6px 10px;}
+              #results{margin-top:12px;}
+            </style>
+          </head>
+          <body>
+            <div class="nav">
+              <a href="/logout">Logout</a>
+            </div>
+            <h2>My Notes</h2>
+
+            <div>
+              <label>Notes Search:</label>
+              <input type="text" id="q" placeholder="search title or body" value="{{ q or '' }}">
+              <button id="searchBtn">Search</button>
+            </div>
+
+            <div id="results"></div>
+
+            <h3>All notes</h3>
+            {% for n in notes %}
+              <div class="note">
+                <strong>{{ n[1] }}</strong>
+                <pre>{{ n[2] }}</pre>
+              </div>
+            {% else %}
+              <p>No notes.</p>
+            {% endfor %}
+
+            <script>
+            document.getElementById('searchBtn').addEventListener('click', function(){
+                const term = document.getElementById('q').value || '';
+                const xml = `<!DOCTYPE search [ ]>
+<search>
+  <term>${term.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')}</term>
+</search>`;
+                fetch('/search', {
+                  method: 'POST',
+                  headers: {'Content-Type': 'application/xml'},
+                  body: xml
+                }).then(res => res.json())
+                .then(data => {
+                  const r = document.getElementById('results');
+                  if(data.results && data.results.length){
+                    r.innerHTML = '<h4>Search results</h4>' + data.results.map(it => `<div class="note"><strong>${it.title}</strong><pre>${it.body}</pre></div>`).join('');
+                  } else {
+                    r.innerHTML = '<p>No results</p>';
+                  }
+                }).catch(e => {
+                  const r = document.getElementById('results');
+                  r.innerHTML = '<pre>Error: '+ e +'</pre>';
+                });
+            });
+            </script>
+          </body>
+        </html>

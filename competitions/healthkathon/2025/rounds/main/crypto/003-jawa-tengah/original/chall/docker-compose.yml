@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  jwt-confusion:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: jwt-confusion:latest
+    container_name: jwt-confusion
+    ports:
+      - "5005:5005"
+    restart: unless-stopped
+    volumes:
+      - ./public.pem:/app/public.pem:ro

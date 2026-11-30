@@ -1,0 +1,10 @@
+services:
+  boku-no-keki:
+    build: .
+    image: boku-no-keki:crypto
+    environment:
+      - FLAG=BPJS{ad2034676a96870a25733c5136855a00}
+      - APP_KEY_B64=ISRCUEpTLUNURjIwMjUkIQ==
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

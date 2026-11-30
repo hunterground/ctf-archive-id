@@ -1,0 +1,8 @@
+services:
+  app:
+    build:
+      context: .
+    container_name: crypto-cerdascermath
+    restart: always
+    ports:
+      - "10091:10091"
