@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: interfest-ctf-2024-final-rev-002
+name: Ring HI
+slug: 002-ring-hi
+original_name: Ring HI
+competition_id: interfest-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: rev
+original_category: reverse engineering
+description: "The mystical forest's guardian has encrypted a secret phrase to protect its treasures. Your\
+  \ task is to reverse engineer the binary, decode the encrypted magic phrase from the provided binary\
+  \ file, and input the correct phrase to unlock the flag. The phrase must be alphanumeric with optional\
+  \ underscores. \n\n**Beware** *tampering with the binary or brute-forcing will fail due to checksum\
+  \ validation*. \n\nCan you uncover the secret?"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: interfest-2024-final/reverse engineering/Ring HI
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: README.md
+    reason: The source tree keeps only an exporter-generated writeup stub (README.md with empty Solution/Flag
+      sections), which is not challenge distribution and was not copied.
+  checksum_verified: true
+  checksums:
+  - path: magic
+    algorithm: sha256
+    value: c52420f01036db6acfb9f4de02f8df20c34ec44a85bde1fdc7278d79f8662524
+  - path: magic_phrase.bin
+    algorithm: sha256
+    value: aac0459c3f56edc97112e284ba430e1bb92b4835483870a01d4869953ac46df2
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Ring HI - Interfest CTF 2024 (Telkom University), challenge material recorded from the
+    challenge author's repository https://github.com/jonscafe/ctfs-write-ups.
+  permission_reference: The source repository declares no license file. Archive maintainer instruction
+    on 2026-11-28 records a source with no license file as MIT for this import.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe/ctfs-write-ups - Interfest 2024 final
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/56e338da88bb38b618e80af6c8ab445bb4ff9c11/interfest-2024-final
+  type: writeup
+  accessed: '2026-11-28'
+verification: corroborated
+notes: Recorded from the challenge author's (keii / jonscafe) writeup repository, which preserves the
+  CTF platform's challenge export (challs.json). The description, point value and author signature are
+  the organizer-supplied text carried by that export; they are kept verbatim and the author line inside
+  the description is left as written. The platform export lists this challenge at 988 points; the organizer
+  states no difficulty, so difficulty is unknown. The distribution files were copied from that tree.

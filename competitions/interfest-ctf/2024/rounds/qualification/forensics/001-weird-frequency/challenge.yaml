@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: interfest-ctf-2024-qualification-forensics-001
+name: Weird Frequency
+slug: 001-weird-frequency
+original_name: Weird Frequency
+competition_id: interfest-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: forensics
+original_category: forensics
+description: 'You have found a message from nowhere, but it sounds like some weird frequency
+
+
+  ~ keith'
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: keith
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: interfest-2024-quals/forensics/Weird Frequency
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: README.md
+    reason: The source tree keeps only an exporter-generated writeup stub (README.md with empty Solution/Flag
+      sections), which is not challenge distribution and was not copied.
+  checksum_verified: true
+  checksums:
+  - path: data.zip
+    algorithm: sha256
+    value: d8d8706cad62e56833add55b02c808b0a4a3ed9a52d4206c237c0eece94d0d24
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Weird Frequency - Interfest CTF 2024 (Telkom University), challenge material recorded from
+    the challenge author's repository https://github.com/jonscafe/ctfs-write-ups.
+  permission_reference: The source repository declares no license file. Archive maintainer instruction
+    on 2026-11-28 records a source with no license file as MIT for this import.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe/ctfs-write-ups - Interfest 2024 qualification
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/56e338da88bb38b618e80af6c8ab445bb4ff9c11/interfest-2024-quals
+  type: writeup
+  accessed: '2026-11-28'
+verification: corroborated
+notes: Recorded from the challenge author's (keii / jonscafe) writeup repository, which preserves the
+  CTF platform's challenge export (challs.json). The description, point value and author signature are
+  the organizer-supplied text carried by that export; they are kept verbatim and the author line inside
+  the description is left as written. The platform export lists this challenge at 179 points; the organizer
+  states no difficulty, so difficulty is unknown. The distribution files were copied from that tree. The
+  author signature '~ keith' is from the organizer export; the archive records keith as the author on
+  that basis.

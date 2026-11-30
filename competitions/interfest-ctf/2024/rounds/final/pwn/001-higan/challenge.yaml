@@ -1,0 +1,76 @@
+schema_version: '1.0'
+id: interfest-ctf-2024-final-pwn-001
+name: Higan
+slug: 001-higan
+original_name: Higan
+competition_id: interfest-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: pwn
+original_category: binary
+description: 'Under the cloak of night, Higan, the unmatched ninja, had silenced the council’s defenses
+  with ruthless efficiency. Now, in the heart of the fortress, two ancient doors loomed before him, etched
+  with eerie symbols that flickered with a dark energy.
+
+
+  Author: **owankanobae & scorch**'
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: owankanobae
+  team: null
+- name: scorch
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: interfest-2024-final/binary/Higan
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: README.md
+    reason: The source tree keeps only an exporter-generated writeup stub (README.md with empty Solution/Flag
+      sections), which is not challenge distribution and was not copied.
+  checksum_verified: true
+  checksums:
+  - path: higanv2
+    algorithm: sha256
+    value: b2c5c00f8b89447b5e72dc4894d6fc421c6047f0d1cf9915fead48955c436c31
+  - path: libc.so.6
+    algorithm: sha256
+    value: 88024463c275711c29f6ac2920a5d3174349d8802720e2df1656637c18d8efba
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Higan - Interfest CTF 2024 (Telkom University), challenge material recorded from the challenge
+    author's repository https://github.com/jonscafe/ctfs-write-ups.
+  permission_reference: The source repository declares no license file. Archive maintainer instruction
+    on 2026-11-28 records a source with no license file as MIT for this import.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe/ctfs-write-ups - Interfest 2024 final
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/56e338da88bb38b618e80af6c8ab445bb4ff9c11/interfest-2024-final
+  type: writeup
+  accessed: '2026-11-28'
+verification: corroborated
+notes: Recorded from the challenge author's (keii / jonscafe) writeup repository, which preserves the
+  CTF platform's challenge export (challs.json). The description, point value and author signature are
+  the organizer-supplied text carried by that export; they are kept verbatim and the author line inside
+  the description is left as written. The platform export lists this challenge at 988 points; the organizer
+  states no difficulty, so difficulty is unknown. The distribution files were copied from that tree. owankanobae
+  and scorch are named as authors inside the organizer-written description. The organizer description
+  was wrapped in HTML (<br>/<p>); the markup was removed for readability, the wording is unchanged.
