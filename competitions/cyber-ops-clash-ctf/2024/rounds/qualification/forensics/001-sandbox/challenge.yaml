@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: cyber-ops-clash-ctf-2024-qualification-forensics-001
+name: sandbox
+slug: 001-sandbox
+original_name: sandbox
+competition_id: cyber-ops-clash-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: forensics
+original_category: Forensic
+description: Qualification-round forensics/DFIR challenge. A Windows Sandbox memory
+  capture in which the player must inspect notepad activity and the WDAGUtilityAccount
+  user profile to recover a base64-encoded flag.
+difficulty:
+  value: null
+  source: archive_curator
+tags: []
+authors:
+- name: k.eii
+  team: Meta4Sec
+provenance:
+  archive_id: jonscafe-ctfs-writeups-cyber-ops-clash-2024
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: cyber-ops-clash-2024
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: dist (Windows Sandbox memory-capture attachment)
+    reason: >-
+      Not archived. The author README lists the challenge file but its MEGA link is
+      incomplete in the source (written only as "http"), so no working external link
+      exists to restore the attachment. The intended solve path and flag are documented
+      only in the author's solver PDF, which is preserved under solvers/.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from the challenge author's writeup repository https://github.com/jonscafe/ctfs-write-ups
+  permission_reference: https://github.com/jonscafe/ctfs-write-ups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe ctfs-write-ups - Cyber Ops Clash 2024 (challenge author k.eii)
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/main/cyber-ops-clash-2024
+  type: writeup
+  accessed: '2026-11-28'
+- title: Sandbox PoC-2.pdf (author proof of concept)
+  url: https://github.com/jonscafe/ctfs-write-ups/blob/main/cyber-ops-clash-2024/Sandbox%20PoC-2.pdf
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: Recorded from the challenge author's (k.eii / jonscafe) own writeup repository,
+  which is a primary source for this forensic challenge. The author lists difficulty
+  Easy; no numeric point value is stated, so difficulty.value is null with source
+  archive_curator. The source repository carries no LICENSE file, so licensing is
+  treated as MIT per archive curation policy for unlicensed material. The competition
+  metadata (organizer Meta4sec / CYBER SPECTERS) is corroborated by the organizer
+  announcement. Other categories of this round are not recorded because no source was
+  found for them in this pass.

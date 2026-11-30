@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: cyber-ops-clash-ctf-2024-final-forensics-002
+name: Foe
+slug: 002-foe
+original_name: Foe
+competition_id: cyber-ops-clash-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: forensics
+original_category: Forensic
+description: Final-round forensics challenge. The author scrambled an ELF file by
+  swapping the position of the ELF file header to the EOF and moving the 16-byte EOF
+  marker chunk after it. The player must reorder the ELF to recover it, run the
+  recovered binary, then decode the octal-encoded flag.
+difficulty:
+  value: null
+  source: archive_curator
+tags: []
+authors:
+- name: k.eii
+  team: Meta4Sec
+provenance:
+  archive_id: jonscafe-ctfs-writeups-cyber-ops-clash-2024
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: cyber-ops-clash-2024
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: dist (the scrambled ELF)
+    reason: >-
+      Not archived. The author README points to a MEGA link for the attachment, which
+      has not been downloaded into original/.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from the challenge author's writeup repository https://github.com/jonscafe/ctfs-write-ups
+  permission_reference: https://github.com/jonscafe/ctfs-write-ups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe ctfs-write-ups - Cyber Ops Clash 2024 (challenge author k.eii)
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/main/cyber-ops-clash-2024
+  type: writeup
+  accessed: '2026-11-28'
+- title: MEGA attachment link for Foe (needs download)
+  url: https://mega.nz/file/Ai5mDbBR#1Aj4QHHn27lvUEm5JIiDtZWYpPhj5GZmEt8UsYaGxBo
+  type: other
+  accessed: '2026-11-28'
+verification: unverified
+notes: Recorded from the challenge author's (k.eii / jonscafe) own writeup repository,
+  which is a primary source for this forensic challenge. The author lists difficulty
+  Hard; no numeric point value is stated, so difficulty.value is null. The author's
+  forensics writeup PDF refers to this challenge internally as "FLE" while the README
+  titles it "Foe"; the README display name is kept. The MEGA attachment link is live
+  (HTTP 200) but has not been downloaded; see missing.txt.

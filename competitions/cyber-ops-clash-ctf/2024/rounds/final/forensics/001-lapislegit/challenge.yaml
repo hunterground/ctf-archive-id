@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: cyber-ops-clash-ctf-2024-final-forensics-001
+name: lapislegit
+slug: 001-lapislegit
+original_name: lapislegit
+competition_id: cyber-ops-clash-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: forensics
+original_category: Forensic
+description: Final-round forensics/DFIR challenge. A memory capture with notepad and
+  MS Paint processes running; the player must dump a notepad buffer referencing a
+  dockerfile, locate the 'MyProject' data folder, decrypt disk.enc (AES-256-CBC with
+  key.bin) after stripping null-byte padding, then carve the recovered flag PNG from
+  a .dd image.
+difficulty:
+  value: null
+  source: archive_curator
+tags: []
+authors:
+- name: k.eii
+  team: Meta4Sec
+provenance:
+  archive_id: jonscafe-ctfs-writeups-cyber-ops-clash-2024
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: cyber-ops-clash-2024
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: dist (challenge attachment)
+    reason: >-
+      Not archived. The author README points to a MEGA link for the attachment, which
+      has not been downloaded into original/.
+  - path: dist (archive password)
+    reason: >-
+      The source author README records an attachment archive password
+      ('k.eii-waz-h3re'), preserved in this record only for provenance.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from the challenge author's writeup repository https://github.com/jonscafe/ctfs-write-ups
+  permission_reference: https://github.com/jonscafe/ctfs-write-ups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe ctfs-write-ups - Cyber Ops Clash 2024 (challenge author k.eii)
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/main/cyber-ops-clash-2024
+  type: writeup
+  accessed: '2026-11-28'
+- title: MEGA attachment link for lapislegit (needs download)
+  url: https://mega.nz/file/4iYQgJhZ#wd6Pn1WOZNh_c8-__DCQgdrB9_L3BwLvxon3ZT_3C6o
+  type: other
+  accessed: '2026-11-28'
+verification: unverified
+notes: Recorded from the challenge author's (k.eii / jonscafe) own writeup repository,
+  which is a primary source for this forensic challenge. The author lists difficulty
+  Hard; no numeric point value is stated, so difficulty.value is null. The MEGA
+  attachment link is live (HTTP 200) but has not been downloaded; see missing.txt.
+  The author's forensics writeup PDF covers this challenge and is preserved under solvers/.

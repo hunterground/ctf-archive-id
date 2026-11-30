@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: cyber-ops-clash-ctf-2024-qualification-forensics-002
+name: trashbag
+slug: 002-trashbag
+original_name: trashbag
+competition_id: cyber-ops-clash-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: forensics
+original_category: Forensic
+description: Qualification-round forensics challenge. The distribution is a RAR
+  (trashbag-dist.rar) holding roughly twenty thousand small 128-byte fragment files.
+  The player greps for PNG markers and recombines the hex fragments to recover the
+  flag image.
+difficulty:
+  value: null
+  source: archive_curator
+tags: []
+authors:
+- name: k.eii
+  team: Meta4Sec
+provenance:
+  archive_id: jonscafe-ctfs-writeups-cyber-ops-clash-2024
+  source_type: git
+  repository: https://github.com/jonscafe/ctfs-write-ups
+  commit: 56e338da88bb38b618e80af6c8ab445bb4ff9c11
+  original_path: cyber-ops-clash-2024
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: trashbag-dist.rar
+    algorithm: sha256
+    value: 14688bff1cff9e0aaa67d0dcc0072f3a397039f5d5794a04143b790dc7d2d5fb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from the challenge author's writeup repository https://github.com/jonscafe/ctfs-write-ups
+  permission_reference: https://github.com/jonscafe/ctfs-write-ups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: jonscafe ctfs-write-ups - Cyber Ops Clash 2024 (challenge author k.eii)
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/main/cyber-ops-clash-2024
+  type: writeup
+  accessed: '2026-11-28'
+- title: MEGA attachment link for trashbag (downloaded; archived under original/)
+  url: https://mega.nz/file/djYx3QYB#nUe-DLyXYYCxBiudlXCMp-JWm9yXY3RN1ZD7ovpRvsA
+  type: other
+  accessed: '2026-11-28'
+verification: unverified
+notes: Recorded from the challenge author's (k.eii / jonscafe) own writeup repository,
+  which is a primary source for this forensic challenge. The author lists difficulty
+  Medium; no numeric point value is stated, so difficulty.value is null. The MEGA
+  attachment (trashbag-dist.rar) has been downloaded and is archived under original/
+  with a verified sha256; no preservation omission applies.
