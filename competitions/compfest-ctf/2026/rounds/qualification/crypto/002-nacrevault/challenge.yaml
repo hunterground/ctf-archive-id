@@ -1,0 +1,88 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-crypto-002
+name: NACREVAULT
+slug: 002-nacrevault
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Cryptography
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: racoonhunter
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Cryptography/nacrevault
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gitignore
+    algorithm: sha256
+    value: 00256b4fddd74373bd31f7726469936deee31f171515a2e0e1b2364a5c543223
+  - path: README.md
+    algorithm: sha256
+    value: 34157e7f69d433fb9811c934abee427526d3d513488a98fc86b8c48be7c1acef
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 4cec805c1dd4802f014ddd22cc1bed38eacbb283f9efd474ac8b18a3d10a5eba
+  - path: challenge.yml
+    algorithm: sha256
+    value: dd020b75a8d03573a205a49d199a433c123812800ec6b31d1ae1c71225b209c9
+  - path: public/nacrevault.zip
+    algorithm: sha256
+    value: 4d3918549aa39da4eaf6c499a78eaace9df297792e14fad4d23703c169c273b6
+  - path: requirements.txt
+    algorithm: sha256
+    value: 23bf63c77db7c14b9e04f686f9cb9c319c5067d5e6935299b6dcb1ca521f4a7d
+  - path: src/chall.py
+    algorithm: sha256
+    value: 1c6d37c6c39c264abf2cb01ec28858c5732fcedcf44aefbb9ce05acefb16fa4a
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 1b1a665192469f540c4076c94865757aa3c2ced25b770721da751e8ee177cf7d
+  - path: src/generate.py
+    algorithm: sha256
+    value: 297ce6ca70973edf1ccee43f173bbc3091c1f7a85645053b7825440a444ee5d3
+  - path: src/sample.hex
+    algorithm: sha256
+    value: b1ed172548597e5b26a3e3d0199ebe230a16622a66d4525316abe0c937f202c0
+  - path: src/secret.json
+    algorithm: sha256
+    value: eeb6ce965b01c3d23c32772dd43b32fa1f51179ce3128876624459f7ed2b5e14
+  - path: src/transcript.json
+    algorithm: sha256
+    value: 89a7bf9ea49fd1b2d2453b5e7f85bf8b196f9e01d8b415387492df55ec6ce1d9
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

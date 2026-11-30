@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-rev-001
+name: Secret Lab POK
+slug: 001-secret-lab-pok
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: rev
+original_category: Reverse Engineering
+description: I managed to find a secret hidden lab for POK. I wonder what they're trying to hide?
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Zanark
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Reverse-Engineering/secret-lab-pok
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 346c690a0f4a6122119a0a3ba4f1ccd596371b15d8465112918f366a44dd6f3f
+  - path: challenge.yml
+    algorithm: sha256
+    value: 8d2093a67690a295de7485ebb17cbbee9c5f2b842984df6b6d8346b22c4bf8a8
+  - path: public/chall
+    algorithm: sha256
+    value: 5dbf9a568678322688161397b69af60e53901cf200b4df0a3f7ceec6fcc9ccc2
+  - path: src/alg.py
+    algorithm: sha256
+    value: 8e8ffebd038761476b634d8c18b04401c90013eb984954bdd9a395f03ac430dd
+  - path: src/chall.asm
+    algorithm: sha256
+    value: 9b28c78a6f3a5142c117163005638303cb9d9bb52aba789042299e77c7610799
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

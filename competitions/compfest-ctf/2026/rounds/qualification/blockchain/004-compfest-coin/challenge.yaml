@@ -1,0 +1,709 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-blockchain-004
+name: Compfest Coin
+slug: 004-compfest-coin
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: blockchain
+original_category: Blockchain
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: XymboL
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Blockchain/compfest-coin
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 9e509dad7c3980a36252b9bcba7dd21beb09e7eb01ca2fe69abd27279efd925c
+  - path: Dockerfile
+    algorithm: sha256
+    value: 3c96a094ee5eb1ea24168eb47e5cc2b187d20dc47209c3444f4d79819d409cea
+  - path: README.md
+    algorithm: sha256
+    value: 88a39ecdfc90791fe647db7f539722cad94047c10354a1e2b61df510ecee6d40
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 6f78ddf360425aa30ec6b88fee642ba32d2e29fccf696f2a4f811a12e36bb2cd
+  - path: challenge.yml
+    algorithm: sha256
+    value: 4e060b55cbed4d17958454776e6ff78b0c066c25ca2baba9ffc598611206b49f
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 969795d6e33750dba752236db097e677df8ecd69a2c442419bf3cc71d9d7549f
+  - path: public/Move.toml
+    algorithm: sha256
+    value: 216f8ffd95f13b5ac386c05ca2eea315f3890a14b502d49e0deb4d3fbdd0dc0c
+  - path: public/sources/assets.move
+    algorithm: sha256
+    value: fad726eab47f267cb1c57c61148e07c1aba8107bed16e6e6d0bc93d14741937e
+  - path: public/sources/config.move
+    algorithm: sha256
+    value: 54d62c8498fb561616764100e72a04075ff37df86f8ceabf36c8d5a230c9ed07
+  - path: public/sources/math.move
+    algorithm: sha256
+    value: 782d4977c11781c41338d431fdb86184dd95fef556e60e404dd2ed7d3ec931bb
+  - path: public/sources/oracle.move
+    algorithm: sha256
+    value: 35c8153cb6e0b159449b085a6c4428eef54c8d178fb1997590b2979cb153a44c
+  - path: public/sources/pool.move
+    algorithm: sha256
+    value: 0e2eed809b3c6544662085a8583801e576a28d2c99a43048079ccfcf848c5df6
+  - path: public/sources/registry.move
+    algorithm: sha256
+    value: 8b77f40acf94d40ba1240bef1461e411951066b20eef0e3befe4a8629b72b749
+  - path: public/sources/setup.move
+    algorithm: sha256
+    value: f7e06ea1349c321a159a226295d723446bd3a03879ba06965d8696c6dbc1a818
+  - path: public/sources/vault.move
+    algorithm: sha256
+    value: 47cd20ac9897d37a17fa99813d9b35d119a91fb75b10fdd2fa3c078579c9078d
+  - path: src/LICENSE
+    algorithm: sha256
+    value: 43e8198becae836b6226cb4849cba1a4544f7c075931aaf506837cb6e04a3f53
+  - path: src/README.md
+    algorithm: sha256
+    value: 5b4dc000931f21d5b9b85a5ef71c12dc76e9887091e2a277763037a3dc69ed99
+  - path: src/challenge-sui/.dockerignore
+    algorithm: sha256
+    value: 435d9b5c61fbc007322922ae5807a4fa77dda3d213c9d8f79d9f7b81c90f9e87
+  - path: src/challenge-sui/.env
+    algorithm: sha256
+    value: d8a051c0464951f479b9db8d8a850216b4936416daa410367486b3bfd1335b24
+  - path: src/challenge-sui/.gitignore
+    algorithm: sha256
+    value: bd27a4f65388c5835c4852406563a0392041274ea7c9bdca00f7a160bd833359
+  - path: src/challenge-sui/Dockerfile
+    algorithm: sha256
+    value: 5a783dae380056387ec25c0a42a575b8efbc1c76a4542dcd9883fde4e02e562b
+  - path: src/challenge-sui/deploy/chal.py
+    algorithm: sha256
+    value: 24d781b4c6af1cbdd72ecc37074861a54b9bc1e0c5bd54d34898f1e82072fe13
+  - path: src/challenge-sui/deploy/requirements.txt
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/challenge-sui/docker-compose.override.yml.example
+    algorithm: sha256
+    value: 2cecd1782b0ff1eba614be7df99e21345afbe0ef49ed0cab1a26629ee479c322
+  - path: src/challenge-sui/docker-compose.yml
+    algorithm: sha256
+    value: 73bf29e8261cf541229f46830f76956a493199f5e90371fff038075ba1897066
+  - path: src/challenge-sui/setup/Move.toml
+    algorithm: sha256
+    value: 216f8ffd95f13b5ac386c05ca2eea315f3890a14b502d49e0deb4d3fbdd0dc0c
+  - path: src/challenge-sui/setup/sources/assets.move
+    algorithm: sha256
+    value: fad726eab47f267cb1c57c61148e07c1aba8107bed16e6e6d0bc93d14741937e
+  - path: src/challenge-sui/setup/sources/challenge_tests.move
+    algorithm: sha256
+    value: eb8502f6fc8560d8bdc630e131a3f88028687b0d231feb86c9ffd83cda265e27
+  - path: src/challenge-sui/setup/sources/config.move
+    algorithm: sha256
+    value: 54d62c8498fb561616764100e72a04075ff37df86f8ceabf36c8d5a230c9ed07
+  - path: src/challenge-sui/setup/sources/math.move
+    algorithm: sha256
+    value: 782d4977c11781c41338d431fdb86184dd95fef556e60e404dd2ed7d3ec931bb
+  - path: src/challenge-sui/setup/sources/oracle.move
+    algorithm: sha256
+    value: 35c8153cb6e0b159449b085a6c4428eef54c8d178fb1997590b2979cb153a44c
+  - path: src/challenge-sui/setup/sources/pool.move
+    algorithm: sha256
+    value: 0e2eed809b3c6544662085a8583801e576a28d2c99a43048079ccfcf848c5df6
+  - path: src/challenge-sui/setup/sources/registry.move
+    algorithm: sha256
+    value: 8b77f40acf94d40ba1240bef1461e411951066b20eef0e3befe4a8629b72b749
+  - path: src/challenge-sui/setup/sources/setup.move
+    algorithm: sha256
+    value: f7e06ea1349c321a159a226295d723446bd3a03879ba06965d8696c6dbc1a818
+  - path: src/challenge-sui/setup/sources/vault.move
+    algorithm: sha256
+    value: 47cd20ac9897d37a17fa99813d9b35d119a91fb75b10fdd2fa3c078579c9078d
+  - path: src/image.png
+    algorithm: sha256
+    value: 48766e9788a0900d7ae60b653fe2efcd4f09a43e098db10e498fffc13ea41b5d
+  - path: src/images/build.sh
+    algorithm: sha256
+    value: 685848b7812ddc9c67ce82110399442256f5295d3c7958f8e66a60c5b8fd4bb4
+  - path: src/images/challenge/95-start-sui-shared
+    algorithm: sha256
+    value: 0e31d0e32a2c2f77441c1afbc8566ea478894db54163ee417cae7257a3c592c6
+  - path: src/images/challenge/96-start-launcher
+    algorithm: sha256
+    value: efa30830920c12016a1da763e26b7730f60f3e102e5f99f3434fe7671c3f9b92
+  - path: src/images/challenge/Dockerfile.cairo
+    algorithm: sha256
+    value: fafcf6681d64f7165d68bf603515a4b64e58ac684ad531d2a90460c5f557c4f2
+  - path: src/images/challenge/Dockerfile.eth
+    algorithm: sha256
+    value: 9f9ebfbfd1b8cbc59a13000e50e93e4161135226f20d94203e8e6d092e119230
+  - path: src/images/challenge/Dockerfile.solana
+    algorithm: sha256
+    value: aa7e584e03a2f1f3d7228ac63ba1f46018399340ee896a6ece2a271fbdba1067
+  - path: src/images/challenge/Dockerfile.sui
+    algorithm: sha256
+    value: 1da870580e1075246f7944fc1dc3f2c0d2329d9b67e4b601581de60ad3d925e7
+  - path: src/images/challenge/Dockerfile.sui.amd64
+    algorithm: sha256
+    value: eab90d4177d5b2926aaf9c2a07cd25be35b928b5e3e40e72bc108c414ddfa56b
+  - path: src/images/challenge/README.md
+    algorithm: sha256
+    value: f68698683d11890436fe3cc5932118eec50dedec7ab3a2ad3fe00cc048f9c6e5
+  - path: src/images/challenge/entrypoint.sh
+    algorithm: sha256
+    value: fccdf3b64984ee9c4fbfc24cb970be34765b488479b5749b7f885f3c6a6a6e7b
+  - path: src/images/challenge/exploit/migrations/deploy.ts
+    algorithm: sha256
+    value: 8484b6acd1cd6c4e5aef44b4058279e6e290a43015f9cf04ec4b4e7dac70df49
+  - path: src/images/challenge/pyproject.toml
+    algorithm: sha256
+    value: 076d986fd78323c0780d20c4aab88620ee538f41e971b4734d77d7f09e22c828
+  - path: src/images/challenge/requirements.txt
+    algorithm: sha256
+    value: 02ada8d83ccb32798bec4d06b1b93829d2354ad1b74006959646e458d826c9a2
+  - path: src/images/challenge/solana-deps/.gitignore
+    algorithm: sha256
+    value: ad6f8bcd7c643a248b957522637f49ff03366d1eb0b11d84619dcfe08245dc2e
+  - path: src/images/challenge/solana-deps/.prettierignore
+    algorithm: sha256
+    value: 5e0368022141f5120d220f47ae5134cd3153b13ca523ed0f61915bc312ec7db9
+  - path: src/images/challenge/solana-deps/Anchor.toml
+    algorithm: sha256
+    value: fe2d82b09a4c6bb3fe421fb33f7676de503cc5ba5f8291b24d8e6eb27fe28139
+  - path: src/images/challenge/solana-deps/Cargo.toml
+    algorithm: sha256
+    value: dbd714c64166d92c8550badcd0964293191a945a0de4a756d1d69486e772c57f
+  - path: src/images/challenge/solana-deps/package.json
+    algorithm: sha256
+    value: 51aa4935f4eca5cc345d93a50816a9f0f3c0fd3d73683653ea2c75f0035759a3
+  - path: src/images/challenge/solana-deps/programs/exploit/Cargo.toml
+    algorithm: sha256
+    value: ea5077b601098bc1e7ac90d2231c539750b43fc3e708514dd06247627f6a19df
+  - path: src/images/challenge/solana-deps/programs/exploit/Xargo.toml
+    algorithm: sha256
+    value: 815f2dfb6197712a703a8e1f75b03c6991721e9eb7c40dfaec8b0b49da4aa629
+  - path: src/images/challenge/solana-deps/programs/exploit/src/lib.rs
+    algorithm: sha256
+    value: d593f62b0fbb3200b47c0076fa30d3681c66de5a6192f61b02bd559d1e5d7393
+  - path: src/images/challenge/solana-deps/tsconfig.json
+    algorithm: sha256
+    value: bd0f2c29bd00ea49b24b102057d2dda078f9dea09ef193ac0335af99df5149f4
+  - path: src/images/challenge/solana-deps/yarn.lock
+    algorithm: sha256
+    value: beae9b7bf3fab9003d335e81bcf24e2d6db91203b3062f3d212b1ed0ab4f77ee
+  - path: src/images/challenge/src/sandbox/__init__.py
+    algorithm: sha256
+    value: 1daa4cd42115cd22f3df14c13ba2853a1f719d285aec24325132ba5a409c3d07
+  - path: src/images/challenge/src/sandbox/__pycache__/__init__.cpython-310.pyc
+    algorithm: sha256
+    value: f82f22adb5d8e43de8ba8a7c1ab71e2c15d6fbfda18fbe0554e41619bdde2e2f
+  - path: src/images/challenge/src/sandbox/__pycache__/__init__.cpython-312.pyc
+    algorithm: sha256
+    value: 1d87479ace81b91792cb46a91d6937889c1675322f5d83ec512fd61ce3324f3a
+  - path: src/images/challenge/src/sandbox/__pycache__/blockchain_manager.cpython-312.pyc
+    algorithm: sha256
+    value: 49a8dacfbb86cac3a065dbbae70b5f6ca81f056c672dfc6a87b81add43eec3cd
+  - path: src/images/challenge/src/sandbox/__pycache__/env.cpython-312.pyc
+    algorithm: sha256
+    value: bbc3914bbc4f3600b9a9663bdefa9d52403891f41adc704aaf54ff46bb4e2132
+  - path: src/images/challenge/src/sandbox/__pycache__/helper.cpython-312.pyc
+    algorithm: sha256
+    value: 5aa386c029c2a8de1a6edacf01f81400c3c9780549e6848fd5d0621f5b5f17ad
+  - path: src/images/challenge/src/sandbox/__pycache__/launcher.cpython-310.pyc
+    algorithm: sha256
+    value: 5244c0d6db3a442bef51bfc8cf45191694c43cc831474e97fe3c83833d6b5b24
+  - path: src/images/challenge/src/sandbox/__pycache__/launcher.cpython-312.pyc
+    algorithm: sha256
+    value: f38e8fdceed6cebdc3cf7cce2ccb29b6d3f3ed57fe791d84c84a28ef4581687c
+  - path: src/images/challenge/src/sandbox/__pycache__/lifecycle.cpython-310.pyc
+    algorithm: sha256
+    value: fc1c1181eb1a5494e4e76ed66cfdedede270af72ad3bfee03a9483c017e92c37
+  - path: src/images/challenge/src/sandbox/__pycache__/lifecycle.cpython-312.pyc
+    algorithm: sha256
+    value: 9c24fde6b4ce4a42753541e541442d2deef856a85d9c8b056ca9dca9ea7ea6ea
+  - path: src/images/challenge/src/sandbox/__pycache__/metrics.cpython-310.pyc
+    algorithm: sha256
+    value: d2f67202094b2a24b020426b818bfdae589901d0bf4b80b4cf195917cea97ec1
+  - path: src/images/challenge/src/sandbox/__pycache__/metrics.cpython-312.pyc
+    algorithm: sha256
+    value: df061a5a4ae146d0a5e0a1068d9e9ba80c165dd15285f7ec08341adadb5d1ba4
+  - path: src/images/challenge/src/sandbox/__pycache__/ppow.cpython-312.pyc
+    algorithm: sha256
+    value: 796b2d088f6bf24c417b41c23cc37833c5ff79000725a70ef030aca0b05fee28
+  - path: src/images/challenge/src/sandbox/__pycache__/sui_helper.cpython-312.pyc
+    algorithm: sha256
+    value: 0e6922c7f51de29fcfbd9d82a25b181340f8bdf2319df2a585503f645a239f9b
+  - path: src/images/challenge/src/sandbox/__pycache__/sui_shared.cpython-312.pyc
+    algorithm: sha256
+    value: bb3bb63b96ec33404b7d34a1461ea02f1ee94f64de3a358cb7d9aeaa4b1608b5
+  - path: src/images/challenge/src/sandbox/__pycache__/type.cpython-310.pyc
+    algorithm: sha256
+    value: a05ecee7f4365b01cb242b40cda143dd58e22071aeab7e53b3c3459a6031ec3a
+  - path: src/images/challenge/src/sandbox/__pycache__/type.cpython-312.pyc
+    algorithm: sha256
+    value: 30a058788cae55f60d95644e6fd6ab886b98fa9f386b1b66521fe7b42cb3c7f4
+  - path: src/images/challenge/src/sandbox/blockchain_manager.py
+    algorithm: sha256
+    value: 726129d417349cfe13cb2f1ed64ea1e76748766e494ae1a2ce2a5697cbf63652
+  - path: src/images/challenge/src/sandbox/env.py
+    algorithm: sha256
+    value: a19d653f5509e217b57e66134f08f8249e11cbf60cf5a2fbb54875773a48d633
+  - path: src/images/challenge/src/sandbox/frontend/404.html
+    algorithm: sha256
+    value: 18768afd84c8c31b042dec8694ecf6481b7512cb8e6d67b3f042965c2b335d71
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/Xq10Gm43mEdgSYKgpJhAt/_buildManifest.js
+    algorithm: sha256
+    value: 3dd08c591eb61e9e22a41fd14593ab64fd199ed1a87804a7fdbaa317cd10a6b8
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/Xq10Gm43mEdgSYKgpJhAt/_ssgManifest.js
+    algorithm: sha256
+    value: 678f6ce2cb80b1fe72fc67e7412be6e2ab6ada083111b64f7c40d35e3cba5e00
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/4bd1b696-4b0f7518a463c96c.js
+    algorithm: sha256
+    value: edc79350569ca04b7c9fbf98dd224f0c4e734280222744466e32fc54d413a5e6
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/615-043dfbf5da4c5486.js
+    algorithm: sha256
+    value: 37552b9d8c681d9d311b8e983c7f08a283b87e7d76f5241dc839ff4d5b9180ac
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/684-9f376c0e2a3ae45e.js
+    algorithm: sha256
+    value: d6c53ef8e509da108e29ba8ce78c81160f1f74c74c400f8e1cf1e7a8e967b37e
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/app/_not-found/page-b63df5a8d3225455.js
+    algorithm: sha256
+    value: d990a17ab3bfed797a42a14c0b73889ab5af3a19f2d267f2f9109dc0a465f631
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/app/layout-d1a55de5f9a8a2b4.js
+    algorithm: sha256
+    value: a91f029aa7645fcba009a8e94687ab3fdd0233db86f758c97404bf024f243311
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/app/page-8419db4b143ac490.js
+    algorithm: sha256
+    value: b146cad07c3f4bfeace366dd3479d3d9428ee1d6b72274e9448e3157bbdb8aad
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/framework-f593a28cde54158e.js
+    algorithm: sha256
+    value: 6d2cff735f96450aeb3cae0a15c99404335fc008a4e3fb71e50fecb00a488be9
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/main-app-630d94b1236b1ce6.js
+    algorithm: sha256
+    value: 344723466e6fcef22750efe873379da551ab3ce16977bc496e498d3f3aa60b49
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/main-db0e8fa5ad50d0ca.js
+    algorithm: sha256
+    value: 1ba2171e201490ed7bcf4e21d7966f227c5a8b28d33aacfddf9770fd65b2f018
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/pages/_app-da15c11dea942c36.js
+    algorithm: sha256
+    value: e36997faa106b742cd1400148ce85c33bd701ea6473bfc5014ce771b958f8927
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/pages/_error-cc3f077a18ea1793.js
+    algorithm: sha256
+    value: 0ce82c72cd58b795e7234d4d54becd129445f94dcce3d996aee603fe06f3c8d3
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/polyfills-42372ed130431b0a.js
+    algorithm: sha256
+    value: 0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/chunks/webpack-5417328a50983c10.js
+    algorithm: sha256
+    value: 564478de7ff262fa797d887a090f674a3142b766857ef0f395dd4d74b5fc7a2a
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/css/06148172322f68f7.css
+    algorithm: sha256
+    value: b1f5557618610a78fb39fd85f511f3b8c884221c55fc20b49df9c0173f99f21e
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/26a46d62cd723877-s.woff2
+    algorithm: sha256
+    value: 94e5c823e72e71cc20f4bfa29b0434f2260040965d9d066c0e7cb5dc99ffd6c3
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/55c55f0601d81cf3-s.woff2
+    algorithm: sha256
+    value: ce129476f4299b215b55b1eed2fc4324b46bdb2641e11d59e2481b744a47d114
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/581909926a08bbc8-s.woff2
+    algorithm: sha256
+    value: eac5cbaf2fd167d707e1ecf2e68e2af232be9cfc952574164417f32a594c5efc
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/8e9860b6e62d6359-s.woff2
+    algorithm: sha256
+    value: a28eb6d3ccb534ae0c94ca999371df024aab60b08c3c8a5720ee9e32fa0faaa2
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/97e0cb1ae144a2a9-s.woff2
+    algorithm: sha256
+    value: 3d2330061b4d9a5a521789331ece51a755fda6535edb26d7409b710528b3cd0d
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/df0a9ae256c0569c-s.woff2
+    algorithm: sha256
+    value: 8db00ff46c67b22cda8bed865acf7077651cac8d2841d5b40980556b48961931
+  - path: src/images/challenge/src/sandbox/frontend/_next/static/media/e4af272ccee01ff0-s.p.woff2
+    algorithm: sha256
+    value: c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4
+  - path: src/images/challenge/src/sandbox/frontend/index.html
+    algorithm: sha256
+    value: de596e4f93933f5f87e03d403e7dabdf494f71b048885aa97476ed00e99fb89d
+  - path: src/images/challenge/src/sandbox/frontend/index.txt
+    algorithm: sha256
+    value: bf87286ce1dae26dfead8782772c9387e1a46b338d11f324688bbe5080d60d04
+  - path: src/images/challenge/src/sandbox/frontend/placeholder-logo.png
+    algorithm: sha256
+    value: f69904843a317ebf9606f73ffeff29753bdffe9796706308ecd1966a4b8b1fcf
+  - path: src/images/challenge/src/sandbox/frontend/placeholder-logo.svg
+    algorithm: sha256
+    value: 19a9e968f4656d52a4c249b4056117ad109370ba9da51cdc630ddded74cec73b
+  - path: src/images/challenge/src/sandbox/frontend/placeholder-user.jpg
+    algorithm: sha256
+    value: f31f308b3361e89c50c9572e877e6c763f85f35e325b5c6a571e9903d779b5dc
+  - path: src/images/challenge/src/sandbox/frontend/placeholder.jpg
+    algorithm: sha256
+    value: 02f2628ee3e0413d4c848784810bd36592a33984572c91623a0ae6bdbc8d85e9
+  - path: src/images/challenge/src/sandbox/frontend/placeholder.svg
+    algorithm: sha256
+    value: 64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b
+  - path: src/images/challenge/src/sandbox/helper.py
+    algorithm: sha256
+    value: 0b528d1336c85f3bb4b0ce8eed400e9952818e0a53f5bfcf0322a6e03198c211
+  - path: src/images/challenge/src/sandbox/launcher.py
+    algorithm: sha256
+    value: c0cdfa6a16cd88bc61d0813d5962f86262cb16a92a54b260c2c6a600422e1f88
+  - path: src/images/challenge/src/sandbox/lifecycle.py
+    algorithm: sha256
+    value: 4e755c6e60c4600dae814dd8d81daaf76cc61ffeb9f4c09196a4314dea114258
+  - path: src/images/challenge/src/sandbox/metrics.py
+    algorithm: sha256
+    value: 796f4af886dec0dadb40362a4b06e047aef4420e2d9be4cc42d3814b9534c2b2
+  - path: src/images/challenge/src/sandbox/ppow.py
+    algorithm: sha256
+    value: 4237972fcfc1e67ff770dee1b2d8aae43027451530ab7200fc9fcc32c3640f90
+  - path: src/images/challenge/src/sandbox/requirements.txt
+    algorithm: sha256
+    value: e22d528c6f7935606cdd94a77a8972bc33fea0accc0a54a0cc8af8e068a8e818
+  - path: src/images/challenge/src/sandbox/sui_helper.py
+    algorithm: sha256
+    value: 4510dcacbb03dc176a2ab6079289037012128636a25fd724951b40fabbb75ee4
+  - path: src/images/challenge/src/sandbox/sui_shared.py
+    algorithm: sha256
+    value: 4ee21b4537c388e8f025795a672875cb4bc2559c94de1bffba9d29ad19dbc3f6
+  - path: src/images/challenge/src/sandbox/tests/__init__.py
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/__init__.cpython-312.pyc
+    algorithm: sha256
+    value: 9c5e8ae128f341a73287e21bd1104620cad1f8f4e6ab0b2a345c014e2ad5f1c8
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_contract_addr_encoding.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 598af5f1c3ef5005405d53473c51adf83216460afd8bd7633895d903a161ce1e
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_lifecycle_metrics.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: ac222f9e6086363590548b3e3190594654753fb7a062c3d08810b5c69210424b
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_lifecycle_metrics.cpython-312.pyc
+    algorithm: sha256
+    value: 130eeb445fb29e26d029c77023bca3ca8582a5a78b7ee026158ac5aae87a1df7
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_metrics.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 727cae79da5abc5bb7f9c3f3e3d0375a5b320d3892eb79b4e116603f9ff21d6a
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_node_info.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 41192be04d7f40165778a58d9a1d001393623b0fcaa46573fd2044196f76803f
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_reaper.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 80434555e2a695caaed7344026679405a37c4a4ac3ee29f162bf408586657655
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_session_payload.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 6bfdd40cae92b84d19636156c3229f684727681c39bf984110d7ba00066dd4e7
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_sui_bootstrap_caps.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 49aacd9578d3efc827b84cf82e709ab3188e8234d1d52e8d45c89e100b4c8e81
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_sui_deploy_wiring.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: 414dfd310f3beaef35ad4b3bb7ecb063db7e2e1e5bf36b66d672506905c8457d
+  - path: src/images/challenge/src/sandbox/tests/__pycache__/test_sui_objects.cpython-312-pytest-9.0.2.pyc
+    algorithm: sha256
+    value: ceaf1a2023dba156c98b6b8e2fedcb6085db75942bc63b40e80dd63139fa2d53
+  - path: src/images/challenge/src/sandbox/tests/test_contract_addr_encoding.py
+    algorithm: sha256
+    value: dddec801c1397d54a6946d22c4d6c4a22de03b4ca5f7f476a5c8049464bd8756
+  - path: src/images/challenge/src/sandbox/tests/test_lifecycle_metrics.py
+    algorithm: sha256
+    value: c070d7789b097cd69ed30bd39b8419de2d447fb1abc9cd1c2d8217b6334ad0ea
+  - path: src/images/challenge/src/sandbox/tests/test_metrics.py
+    algorithm: sha256
+    value: 7a8cfa5abf53dd265ab8472537a4f0dcae57eb499250073b211f2323ad577803
+  - path: src/images/challenge/src/sandbox/tests/test_node_info.py
+    algorithm: sha256
+    value: 195ee1b5b6f3ddc170efaeae9575cbf57948e5a4bee334627403163c8a75f3e8
+  - path: src/images/challenge/src/sandbox/tests/test_ppow.py
+    algorithm: sha256
+    value: 2df99d7f255f584bcc6fd27e0fe97ff63f3fba94c73aaa9d237e997d3156ff65
+  - path: src/images/challenge/src/sandbox/tests/test_reaper.py
+    algorithm: sha256
+    value: 6e9b664b429ab52d453504a0f070b993664e3962102bb2e95710b36b27f3f4da
+  - path: src/images/challenge/src/sandbox/tests/test_session_payload.py
+    algorithm: sha256
+    value: 28e4645da50210bb69271f87ba4ae5575918fd0bda56d4059a4d641301e8916d
+  - path: src/images/challenge/src/sandbox/tests/test_sui_bootstrap_caps.py
+    algorithm: sha256
+    value: a379108697b633bb88e7c2a7e177ae363b34981d66a1adbd7bc64e55199a5f01
+  - path: src/images/challenge/src/sandbox/tests/test_sui_deploy_wiring.py
+    algorithm: sha256
+    value: ed32084f618902abc73c8fd059519fdb4b0b3df3f12fce0e9c6e4025a38598d1
+  - path: src/images/challenge/src/sandbox/tests/test_sui_objects.py
+    algorithm: sha256
+    value: 7735eafb29cbd8b398cfe446d6f4df0ab11f34fbb6114027dae5527900aa8d2b
+  - path: src/images/challenge/src/sandbox/tests/test_sui_shared_pay.py
+    algorithm: sha256
+    value: 2c0c3dc76c9bd8715be4b825dee5c89b7ec503636a7e4072ce10377bb00d6528
+  - path: src/images/challenge/src/sandbox/type.py
+    algorithm: sha256
+    value: 36eb1cdf1bc9b03952f91e3c498569f4c7585fbd79d1728e568d98dd0d3b5e79
+  - path: src/images/challenge/src/ui/.gitignore
+    algorithm: sha256
+    value: b2cc815c63108dd2667ca97838e46b138886ddaa8564b3a143c7e60f48d8580a
+  - path: src/images/challenge/src/ui/app/globals.css
+    algorithm: sha256
+    value: 2e37710a792ef63a2d2283e2ea2bac81a64d766bc91cb53d98dbf133462b6627
+  - path: src/images/challenge/src/ui/app/layout.tsx
+    algorithm: sha256
+    value: 36501a1700b522380ff9df1f787a0be9705ad09c3b77aea71155a298b8ab3b10
+  - path: src/images/challenge/src/ui/app/page.tsx
+    algorithm: sha256
+    value: 65918b76a03da5b440bf30ff84523a382c6f379a417fab883716de4b74840fe5
+  - path: src/images/challenge/src/ui/components/theme-provider.tsx
+    algorithm: sha256
+    value: 7c1edcfa7a0614bfc279aeb8ce3e60e0642b1c24a6ff3d4d03d3e256efc95b20
+  - path: src/images/challenge/src/ui/components/theme-toggle.tsx
+    algorithm: sha256
+    value: 7f44c9f4a32eafca0e47d11b8e4955518130d78a13eb25f1828e7abcdce27e07
+  - path: src/images/challenge/src/ui/components/ui/accordion.tsx
+    algorithm: sha256
+    value: 1cc98c2ab5106d8d476f1da4aa8dd535198a8113513b2c918938ea76d90bbbc9
+  - path: src/images/challenge/src/ui/components/ui/alert-dialog.tsx
+    algorithm: sha256
+    value: 2ede53a17b342a8265b924563f08d352dc7358a91585b0332b3d4a055b692407
+  - path: src/images/challenge/src/ui/components/ui/alert.tsx
+    algorithm: sha256
+    value: ed78a053a9db783f48d5dfab7398b630f87c17ed2e237b6f30a3eb153675960c
+  - path: src/images/challenge/src/ui/components/ui/aspect-ratio.tsx
+    algorithm: sha256
+    value: 589c299c27e2ad99c2e96c9a90e6ad49051cf99fc88f0c42a13465177379186f
+  - path: src/images/challenge/src/ui/components/ui/avatar.tsx
+    algorithm: sha256
+    value: e78b35ed76c67d8ff50603fbe0dfa4fe600097bd860d89e65beea3e16683dad8
+  - path: src/images/challenge/src/ui/components/ui/badge.tsx
+    algorithm: sha256
+    value: db977d821af56ae3fb7952182d9c0a076a10c75c38bc2d2b000827e720423d32
+  - path: src/images/challenge/src/ui/components/ui/breadcrumb.tsx
+    algorithm: sha256
+    value: c3d3dcb0d82fc5e91d8830bac7fead905686fe876f1f42c3ed872bb0a6b6584e
+  - path: src/images/challenge/src/ui/components/ui/button.tsx
+    algorithm: sha256
+    value: 415ccc47cf69a2a87db699cc6da7f1fdcb799a1f40dab3a6220d91ac8da8abbe
+  - path: src/images/challenge/src/ui/components/ui/calendar.tsx
+    algorithm: sha256
+    value: 7626e43c40fbf82f96292c1ca8d8cb9ced31f257d83c9b0fe48694ec04d127b6
+  - path: src/images/challenge/src/ui/components/ui/card.tsx
+    algorithm: sha256
+    value: 69afcf9c8e58ca6c3acf43c5b1ec9186bb6c88952f0ff49345dd2666f93d5480
+  - path: src/images/challenge/src/ui/components/ui/carousel.tsx
+    algorithm: sha256
+    value: 69686986376cbc02a5f907b1ca8a7a759808c4e8df1200517c57ec749e8484cd
+  - path: src/images/challenge/src/ui/components/ui/chart.tsx
+    algorithm: sha256
+    value: 62ebd887366a84fc1c5f05fe1a2cb539db1869a73c9008e2cd74e1462075a4a3
+  - path: src/images/challenge/src/ui/components/ui/checkbox.tsx
+    algorithm: sha256
+    value: 870e9819040c04fe40dd869b1076f908c63661fae5c627d657d759e4532c2334
+  - path: src/images/challenge/src/ui/components/ui/collapsible.tsx
+    algorithm: sha256
+    value: f4cdd104de29928bfcd40b865c7d08eed9157a537fbb8b5e6d0921f02b63cc04
+  - path: src/images/challenge/src/ui/components/ui/command.tsx
+    algorithm: sha256
+    value: a19d8fdb1d4a6c02c071e1f35afab99b2e759c5cd04ded8c2bfd6ad84dfb8962
+  - path: src/images/challenge/src/ui/components/ui/context-menu.tsx
+    algorithm: sha256
+    value: 42db115335540179d04c5ef013399c4ef09789ffc87e340b8a9ad0a6d1c08ca9
+  - path: src/images/challenge/src/ui/components/ui/dialog.tsx
+    algorithm: sha256
+    value: bb67c322bfde96ee051ae32c0760c65a1dea25146472d3bcaba5c21040ddeb7b
+  - path: src/images/challenge/src/ui/components/ui/drawer.tsx
+    algorithm: sha256
+    value: 774316527ddc577fc54012a0c898ebcf7cf8f11152126e550828b53004a5b70c
+  - path: src/images/challenge/src/ui/components/ui/dropdown-menu.tsx
+    algorithm: sha256
+    value: ca0802c2e73d06aaca91242e6c2edb5451168c37770d2675bf98245d6f7f2517
+  - path: src/images/challenge/src/ui/components/ui/form.tsx
+    algorithm: sha256
+    value: 9a0acdbdf33f9ed3c450bba8e52ddd6e379f4c8b9881b95839bb62b2d0a83879
+  - path: src/images/challenge/src/ui/components/ui/hover-card.tsx
+    algorithm: sha256
+    value: c6d7e532ba61870b182feffa9bcf468c385c99784123dbb50ae13d2282bd58ea
+  - path: src/images/challenge/src/ui/components/ui/input-otp.tsx
+    algorithm: sha256
+    value: 6bd87d79f93679b469b00eda027a7a37d841ad76ca40fa45d5b4639805e50aca
+  - path: src/images/challenge/src/ui/components/ui/input.tsx
+    algorithm: sha256
+    value: b326e2af874b14aa2ac18096ddbec512c6258f3fafc20ba6c8262818d48e6a5b
+  - path: src/images/challenge/src/ui/components/ui/label.tsx
+    algorithm: sha256
+    value: 2eac8fbb04002c42b0fbc4062d20d131e421796eaf65c37d2049e29e42ecbc5a
+  - path: src/images/challenge/src/ui/components/ui/menubar.tsx
+    algorithm: sha256
+    value: 2e9ff10dead52ac74fe7863932edd31edcfeb7c637c7da4b82886ce73ec4b078
+  - path: src/images/challenge/src/ui/components/ui/navigation-menu.tsx
+    algorithm: sha256
+    value: c07f503f41162b190bef100ba0ad31a8eaa9c790f3f782ba7df220e26f23b93a
+  - path: src/images/challenge/src/ui/components/ui/pagination.tsx
+    algorithm: sha256
+    value: 6d66283fc04f3901772f15f3108bda732efc75ce878e0d8ecf8f9fc3b0c63c26
+  - path: src/images/challenge/src/ui/components/ui/popover.tsx
+    algorithm: sha256
+    value: 8a10fdf10a500f709581fb49690c3a86c82d07db969266ee47bcad6f0c2782e5
+  - path: src/images/challenge/src/ui/components/ui/progress.tsx
+    algorithm: sha256
+    value: 8c036da4baed076de68d27719929dc98151a81b51456bfa6a2488d835303b1d7
+  - path: src/images/challenge/src/ui/components/ui/radio-group.tsx
+    algorithm: sha256
+    value: 4e0515412cad83083f8b13e0f8f6bbdd4dd74d4156601f969a353a822de66a50
+  - path: src/images/challenge/src/ui/components/ui/resizable.tsx
+    algorithm: sha256
+    value: 70d1e35a5fb0897af7063cdd841d8ed636e1c332ef7ea6469f0f175a5a93dddf
+  - path: src/images/challenge/src/ui/components/ui/scroll-area.tsx
+    algorithm: sha256
+    value: edbaecbc4f5cb6e16ecb39d3678d81b26e1a968dfc273dbb77821de3c8626377
+  - path: src/images/challenge/src/ui/components/ui/select.tsx
+    algorithm: sha256
+    value: 1aba9cfb792bfa02b0fc8764dfd524d23e2191367863545963940034f61526ee
+  - path: src/images/challenge/src/ui/components/ui/separator.tsx
+    algorithm: sha256
+    value: 995c54f1c5c688f712a675fe35d55bcada2b31dba561dcc71553a1ad601e59ec
+  - path: src/images/challenge/src/ui/components/ui/sheet.tsx
+    algorithm: sha256
+    value: 9051eb9d885a18c0521c63c945480effcfca29282d2a342cb3ce7f9d080c6d38
+  - path: src/images/challenge/src/ui/components/ui/sidebar.tsx
+    algorithm: sha256
+    value: 72aeae5c68c361fce30abd8926dd056e2a7351b16b9223347e1fa68610be3a69
+  - path: src/images/challenge/src/ui/components/ui/skeleton.tsx
+    algorithm: sha256
+    value: a72a9d8fc1c1999b5411a33391c5e70048863c5865629077280e943ca85689a8
+  - path: src/images/challenge/src/ui/components/ui/slider.tsx
+    algorithm: sha256
+    value: 48bd0ba32cc7f341ecca995374be73111da2f761694cfcf91dbf8d4d9e632c06
+  - path: src/images/challenge/src/ui/components/ui/sonner.tsx
+    algorithm: sha256
+    value: 771ab8637d27384c3ed030ba3be01a07b90c791c294eae06646250f8e81bc49e
+  - path: src/images/challenge/src/ui/components/ui/switch.tsx
+    algorithm: sha256
+    value: 2cb63bb07b23867e89b026d82bd7817448511d4c547ec1f251d80f9edb4f4dfc
+  - path: src/images/challenge/src/ui/components/ui/table.tsx
+    algorithm: sha256
+    value: 1da243956282c040db49d5718d2f0093a705fbbdfa3a25f51c1a31a069c45093
+  - path: src/images/challenge/src/ui/components/ui/tabs.tsx
+    algorithm: sha256
+    value: 0a16955983c96c27e2a315ac3c930f624ff28f41a2815aa17151aa3bc574ebba
+  - path: src/images/challenge/src/ui/components/ui/textarea.tsx
+    algorithm: sha256
+    value: aaf46918c590c2bf59e2afb7904dfd8e69317e12ee34ff93ed2746dd06cc994a
+  - path: src/images/challenge/src/ui/components/ui/toast.tsx
+    algorithm: sha256
+    value: 45f9af4bf527ecf86501fedcf1559b8338f9ad923e7ec817ba590a006a4a610d
+  - path: src/images/challenge/src/ui/components/ui/toaster.tsx
+    algorithm: sha256
+    value: 05e5b3eb44dce90b44e42ca3b4bdc582c5f4bf1652e38237ff7276aa6bd66d8f
+  - path: src/images/challenge/src/ui/components/ui/toggle-group.tsx
+    algorithm: sha256
+    value: dba95ead40d163af6959198ded9853a2cc9282b2cb534980f99937a65edf4e2d
+  - path: src/images/challenge/src/ui/components/ui/toggle.tsx
+    algorithm: sha256
+    value: 10783ad8d10a3405551a84e13d86dc2cb8f7b87005508e07445eab8b34d77032
+  - path: src/images/challenge/src/ui/components/ui/tooltip.tsx
+    algorithm: sha256
+    value: e4c39a17833122e02fbe896914e466bf101ea7173dc3d8f18a0201414c74fffc
+  - path: src/images/challenge/src/ui/components/ui/use-mobile.tsx
+    algorithm: sha256
+    value: ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b
+  - path: src/images/challenge/src/ui/components/ui/use-toast.ts
+    algorithm: sha256
+    value: 03e892344ad170438ccfc156b4ee7ff0be4e535a2939e038f64556ce03b934ed
+  - path: src/images/challenge/src/ui/components.json
+    algorithm: sha256
+    value: 1fe240f38a947a22d79d8b8afd880a3e1938eb34b905ccba2602aa269f16d388
+  - path: src/images/challenge/src/ui/hooks/use-mobile.tsx
+    algorithm: sha256
+    value: c3e7481e53c583a28a5c68f962e6cd87f53c4f3b8ffbe9de88806e0374e075f1
+  - path: src/images/challenge/src/ui/hooks/use-toast.ts
+    algorithm: sha256
+    value: 03e892344ad170438ccfc156b4ee7ff0be4e535a2939e038f64556ce03b934ed
+  - path: src/images/challenge/src/ui/lib/utils.ts
+    algorithm: sha256
+    value: 7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d
+  - path: src/images/challenge/src/ui/next.config.mjs
+    algorithm: sha256
+    value: ec68a2ea91e51be92457fe93a7c395e22aef398e0bbae6801d9afb8243c738c3
+  - path: src/images/challenge/src/ui/package-lock.json
+    algorithm: sha256
+    value: cf53606717dff2365b3e8e6e206b3e5e0afcbb2286f7adcec1e3a6a010fad5da
+  - path: src/images/challenge/src/ui/package.json
+    algorithm: sha256
+    value: ca860d133938dd42086663d6aec1930f6590b1e5f35595f88333ad64e6e35d4b
+  - path: src/images/challenge/src/ui/pnpm-lock.yaml
+    algorithm: sha256
+    value: 82ec0ef5f42a03e9ec68bb84a85223e87c046ffc3efb38ff34a96228e02f5199
+  - path: src/images/challenge/src/ui/postcss.config.mjs
+    algorithm: sha256
+    value: ac31e2a95ef64fe27ceb4124e101675273107aae2e33bc490b01d919e7f03646
+  - path: src/images/challenge/src/ui/public/placeholder-logo.png
+    algorithm: sha256
+    value: f69904843a317ebf9606f73ffeff29753bdffe9796706308ecd1966a4b8b1fcf
+  - path: src/images/challenge/src/ui/public/placeholder-logo.svg
+    algorithm: sha256
+    value: 19a9e968f4656d52a4c249b4056117ad109370ba9da51cdc630ddded74cec73b
+  - path: src/images/challenge/src/ui/public/placeholder-user.jpg
+    algorithm: sha256
+    value: f31f308b3361e89c50c9572e877e6c763f85f35e325b5c6a571e9903d779b5dc
+  - path: src/images/challenge/src/ui/public/placeholder.jpg
+    algorithm: sha256
+    value: 02f2628ee3e0413d4c848784810bd36592a33984572c91623a0ae6bdbc8d85e9
+  - path: src/images/challenge/src/ui/public/placeholder.svg
+    algorithm: sha256
+    value: 64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b
+  - path: src/images/challenge/src/ui/styles/globals.css
+    algorithm: sha256
+    value: 65b5fa2721b8289af3a68bfc0101218dda6403c4bf6de522e3ec528bb47de6d2
+  - path: src/images/challenge/src/ui/tailwind.config.ts
+    algorithm: sha256
+    value: 58c78ffd25a3691a3a24f05a91a7f07b734e1e36068f743c81d630987a91250c
+  - path: src/images/challenge/src/ui/tsconfig.json
+    algorithm: sha256
+    value: 50522e3b10d408c6ee79fe48de9918459ac5a9693dab2b97ee88e37cb070bb63
+  - path: src/images/challenge/suiconfig.minimal.yaml
+    algorithm: sha256
+    value: 38274f6920a2504f404830e3811993b96126a9ec901a67a5220013ab2dea9991
+  - path: src/images/challenge-base/Dockerfile
+    algorithm: sha256
+    value: f01ab9d7179efc6dfd275bcabe2b42560de936c4bc21faf8e394ae54fc45fd40
+  - path: src/images/challenge-base/entrypoint.sh
+    algorithm: sha256
+    value: fccdf3b64984ee9c4fbfc24cb970be34765b488479b5749b7f885f3c6a6a6e7b
+  - path: src/images/challenge-base/requirements.txt
+    algorithm: sha256
+    value: 02ada8d83ccb32798bec4d06b1b93829d2354ad1b74006959646e458d826c9a2
+  - path: src/images/push.sh
+    algorithm: sha256
+    value: 5f8f2e8f022fc9255a578351e287f43646520c780b306663e0e5341a604af529
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

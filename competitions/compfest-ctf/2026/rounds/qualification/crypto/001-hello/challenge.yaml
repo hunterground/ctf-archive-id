@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-crypto-001
+name: hello
+slug: 001-hello
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Cryptography
+description: hello! can you help me to recover the message?
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: fele
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Cryptography/hello
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: .gitignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Dockerfile
+    algorithm: sha256
+    value: 768509678e203846a9c59cfa03f353a5b2b498b58c431aa40a73540908332e9f
+  - path: README.md
+    algorithm: sha256
+    value: fcfb2cb57fc9ab53d24b647e555257cad576ce1e00178f999435928163b17d0c
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 432d5d5167295ba2a3e4c1e9b14debd7cd89ce386601e0eb366f295f7ae76c9c
+  - path: challenge.yml
+    algorithm: sha256
+    value: c74280679443d76f39ee02816903a3db177c18a995a729c8d473b0adfac8e8df
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 0274bdf3a5c33548dd4265d42d5b1714c5204011f7aa2db321a32386a16ad5a9
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/chall.sage
+    algorithm: sha256
+    value: 1ce040b9b711903d392cc200f1ccf1aeb43eccd84516e3e4833bd0370805e04f
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/src.sage
+    algorithm: sha256
+    value: a86dfaef7bb8af4eb0b32d2f8466a0447e59864ae7379bde587d4ab579992ccb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: compfest-2026-final-forensics-007
+name: (not really) hidden password
+slug: 007-not-really-hidden-password
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: forensics
+original_category: foren
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: foren/tiebreaker/(not really) hidden password
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 3f076462e9c1c90bc827c70d59bf451845ae3bbe253269278f681d68c3c5865c
+  - path: public/README.md
+    algorithm: sha256
+    value: 69a53608a34a6d23138a6e25fbad586e8242443621deabc15128658e20274bee
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 9e18b9d50c774aff8aa1c0f503419ce286b4e6b800dff6da63370db58f62407e
+  - path: src/capture.pcap
+    algorithm: sha256
+    value: 270ac545a8814c5f99264596444ecba583fe88a88414b85c57a82f9ef9248053
+  - path: src/generate_pcap.py
+    algorithm: sha256
+    value: d7a2b3ddd7e45ab3c48a6fe882e810fbeff08a8e6d00a382268b6b2c432eee6c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

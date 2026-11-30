@@ -1,0 +1,100 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-pwn-003
+name: reduce reuse recycle
+slug: 003-reduce-reuse-recycle
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: pwn
+original_category: Binary Exploitation
+description: reduce reuse recycling is good
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Binary-Exploitation/reduce-reuse-recycle
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: fb9deb6d255994a7ebf22c7c812c9910d93805877b046fb8c66848b8a8386aff
+  - path: Dockerfile
+    algorithm: sha256
+    value: f8952ffe59a5a6a4f6f9fcb6492f2d61c000285a08b8e5f9928dec5142fbd21c
+  - path: README.md
+    algorithm: sha256
+    value: b285458a7fb07778bd0164483632d05bf7aead065182e7a3b39d7a9bbc0413a5
+  - path: challenge.yml
+    algorithm: sha256
+    value: 8f11adec1833be10e0c8f26a1bcc539b2848aaadf9bc635aae564db89c5a6958
+  - path: entrypoint.sh
+    algorithm: sha256
+    value: d0458d81bb2995fb0f9f644c8b4a23d3838d7b7e1be8334727ed7b44bb33d611
+  - path: public/3r-dist.zip
+    algorithm: sha256
+    value: a79f2729041a6d405e41a0ed7bdeabb85b316d8c2f8559fb8384ef5235e9f877
+  - path: src/.dlibs-manifest
+    algorithm: sha256
+    value: 99eb7190b75556f8b562039c754bfb20eba5242def108a956b8c19842fb1b308
+  - path: src/Makefile
+    algorithm: sha256
+    value: b225c3882ae00dcfa9c84ea9d21bcf4ac69048d765229ccaf17e4eca5c9f5a2b
+  - path: src/chall
+    algorithm: sha256
+    value: 79c79461301bec5f20a16e990a83c1b98a2e67efd9535fa3817fa3cd616e1dd3
+  - path: src/chall.cpp
+    algorithm: sha256
+    value: c6b78b819a80b1fb46a8578aa7182aa28a8b27209f3a1635a22897baa07bc6bc
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 53e1c13dc6ab81027771e1ce56c7065612fcf04473ef7d8b404d726d03e95478
+  - path: src/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 1cd555ac46b7887edeaf3c42aac5408c8135e52f6b37870da2cf82d5fe14e829
+  - path: src/libc.so.6
+    algorithm: sha256
+    value: d8db8739a1633c972cec6a4fe0566bdcec6fd088f98723492ab0361f66238f75
+  - path: src/libgcc_s.so.1
+    algorithm: sha256
+    value: d93224d2b0dab4247598be683adca02f5cf00586f99c187579cd7e92058fb7cb
+  - path: src/libm.so.6
+    algorithm: sha256
+    value: 1b87a1a50b496cfead2b0ad134c2ff536705c82608db240c7e8aa48d6c0e4217
+  - path: src/libstdc++.so.6
+    algorithm: sha256
+    value: 1fd75fe70354a416d75aef22bcae68c47bd25d20e2d0568c30b1a9838cf62f11
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

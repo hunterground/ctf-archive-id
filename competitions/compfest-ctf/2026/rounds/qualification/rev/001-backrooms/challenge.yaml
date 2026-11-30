@@ -1,0 +1,91 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-rev-001
+name: Backrooms
+slug: 001-backrooms
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse Engineering
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Reverse-Engineering/backrooms
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 99a387c04967413174a107d6f0a4927331261f3bb27559120bd13ca176efa22d
+  - path: challenge.yml
+    algorithm: sha256
+    value: 17f56489ceecce9a9d93bef1093246f0e859f9dfc74e12ff9d21a5a714973354
+  - path: public/rev_backrooms_x86-64-Windows.zip
+    algorithm: sha256
+    value: 8396771d4fa43a86b54fa24fe847aa171892ff198216f27763ebdcc83c4ed382
+  - path: src/Cargo.lock
+    algorithm: sha256
+    value: af5d8ce381481ce2d20823b3476f48eee5cd4d93e32e7e64b06e8d24649990d0
+  - path: src/Cargo.toml
+    algorithm: sha256
+    value: e8cd5a8224e662ee3ccd55bdb57b18efb20bada79aa864cc517000702aa7166c
+  - path: src/assets/audio.mp3
+    algorithm: sha256
+    value: 8de386e4e794f7fc3d3541a7d3a8eb3204c4b135081470e8b768b10b7b486b1a
+  - path: src/assets/backrooms/BackRoomsCarpet.png
+    algorithm: sha256
+    value: dfa6c82472550aff065bc9ede33a58af34b4b7b4e682735937838c1d14880784
+  - path: src/assets/backrooms/Backroosm.bin
+    algorithm: sha256
+    value: cc1359a3fde3c85ef8eec7860d5b2b9c9fb38c79a82cd8520a6b279f6081add8
+  - path: src/assets/backrooms/Backroosm.gltf
+    algorithm: sha256
+    value: 3e50c528a27475d8c161e6d1fa5cbbb500eff716c7032b733376fb77b4214f31
+  - path: src/assets/backrooms/audio.mp3
+    algorithm: sha256
+    value: 8cc002aeff8e72d3fdbadfcdfdf78ade283175418c0054d080c1e449dc2720dc
+  - path: src/assets/backrooms/the_backrooms_wallpaper__seamless__by_dalay_lamma_df1ci3n-fullview.jpg
+    algorithm: sha256
+    value: 23eb1e5b8b64125d6ff89094a3aff2314a1641c884f609cec0f643e7c40fb9a6
+  - path: src/src/lightmap.rs
+    algorithm: sha256
+    value: 18b680fd1099c396ddff91605fd0dfada2d036f9c7fbd63c91adebd00d2dc264
+  - path: src/src/main.rs
+    algorithm: sha256
+    value: 38e772aa857359a46aa2ed9eb7d54a7f10d420c650a4e523c7ced5cbb868df27
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

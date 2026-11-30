@@ -1,0 +1,208 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-web-003
+name: Toybox Transit Gateway
+slug: 003-toybox-transit-gateway
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: Web Exploitation
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: PolarBear7
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Web-Exploitation/toybox-transit-gateway
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 79e4a2f3e690886372788b309d5a38548ca97fad5fe28d3c33bff49f9318ea61
+  - path: .gitattributes
+    algorithm: sha256
+    value: 2f060ffee3b03178f4302cd395375aa12006fee01bf695bb665d8f65bb4ff043
+  - path: .gitignore
+    algorithm: sha256
+    value: a9b2e98d740ca99a9129d84fa3915b9d1d38b64e26a089c4cb52eca8f5f67721
+  - path: Dockerfile
+    algorithm: sha256
+    value: d32c4ca89224cdc14f1d1e7b9fb2804f43429320dbccfb6390204f0dea6cf360
+  - path: README.md
+    algorithm: sha256
+    value: 8705151924d1112512a71e4df52df5be415f2a38229a216ab3792186ddad63af
+  - path: challenge.yml
+    algorithm: sha256
+    value: d7f621f11f4d5b099da2a44b1041436e1371fe675052ffa8d604ff33c1e134fc
+  - path: dist/attachment.zip
+    algorithm: sha256
+    value: 00fd9854327bc106ae7c81e7edb0f767813d799cbc6d4c0dd945f0ec1d079424
+  - path: service/.dockerignore
+    algorithm: sha256
+    value: 1c7e222c2ecfefb6e3ef6f45baa9a48c021632170723eafb300d49cec5d9d975
+  - path: service/README.md
+    algorithm: sha256
+    value: 1940e489b6735c5dfd3742e1969a46e436aec3b11e0af85a20ee30569528eeb9
+  - path: service/bin/backupctl
+    algorithm: sha256
+    value: 9edf1bfc94024ca99f5840c8708db73ead69a765c0265e0d82a880118c1d3503
+  - path: service/bin/dispatch-runner.c
+    algorithm: sha256
+    value: 2bc5f46adaef089ded994f72016db2c16d8a55504b4cc346c0b616a02c4c4fa8
+  - path: service/bin/entrypoint.sh
+    algorithm: sha256
+    value: 11f411f30cc5ce6b9c7117188b3de8a9da3b8e042bc7f58c67e7b166eeb11e10
+  - path: service/bin/shelfedit.c
+    algorithm: sha256
+    value: 7d3b07ecca5a9601d4c3540388804ea6bd4ef3d50475e9f6e43114797d790f79
+  - path: service/bin/sudo-shim.c
+    algorithm: sha256
+    value: 05f9a683794c4888198f8b18db379e3fe050d50e173b56c0f58319e163d6b958
+  - path: service/data/seed.json
+    algorithm: sha256
+    value: ea3c71e7f831dcf2fcdc51944bc5cf7e336cdcc3e135ddef00ece53e4bd4754f
+  - path: service/deploy/.env.bak
+    algorithm: sha256
+    value: d0cacb281fc095f7940aea24b4e4d00a82b4712606b5e47d85f516a10fd242e4
+  - path: service/deploy/.env.example
+    algorithm: sha256
+    value: 1426d45178a7bba96a97797e606fb71f9a3400958e3dd71ff1e00ec418e2de6c
+  - path: service/docker-compose.yml
+    algorithm: sha256
+    value: a8399fe64c8db029b7df00be3b848f4492e12fd78957e260303420d0bcc666c8
+  - path: service/package-lock.json
+    algorithm: sha256
+    value: ec1f7ab5aa6bff4071a47d3c4b1450f04bf042732f004c351e157a404a299aec
+  - path: service/package.json
+    algorithm: sha256
+    value: 9398169353767e371cba5b499624149dcfda120dee39d4d9821c1f2a1b6f7084
+  - path: service/public/css/app.css
+    algorithm: sha256
+    value: 9ed6772e00264307c784dcc9021c4b363ef90171abfd777b31bf7ca7af56131e
+  - path: service/public/js/app.js
+    algorithm: sha256
+    value: 61677ec6033dd4150f06d2a37f68a1517ca5827d234c86c82d4b7241be5b923a
+  - path: service/resources/legacy/active-handle.part
+    algorithm: sha256
+    value: 0b20ca6cea850e4de089aed043d9523de610f58405b1e04a1e2361deaaaf4f28
+  - path: service/resources/legacy/approval-envelope.part
+    algorithm: sha256
+    value: c3f822ccd88812af949bc2134dc2f08958897f58c5ce61b3ed22f47b081b221e
+  - path: service/resources/legacy/custody-ledger.part
+    algorithm: sha256
+    value: f6d242ed0cc6c66d433d724db68ecacb48f51403c8fd72fc2858c67e1ada97ef
+  - path: service/resources/legacy/desk-envelope.part
+    algorithm: sha256
+    value: 68ca7ea5e0c4e28076a91f91b6eef725c5975ea5e906da9a514bfab68fad3aa9
+  - path: service/resources/legacy/old-readme.txt
+    algorithm: sha256
+    value: e675044b7f8d0ef1d4f8a9bbfe31999055b561642de41e2242427dfadef02de8
+  - path: service/resources/legacy/outpost-notes.txt
+    algorithm: sha256
+    value: ee103f799bfa0d39a325c2111daf7fa4135af19030671a467365dd1a922e7d29
+  - path: service/resources/legacy/preset-ticket.part
+    algorithm: sha256
+    value: 9840db5bc4689b4157b0a88741759c67e435caedf4829b432a2e2f2d1b18c993
+  - path: service/resources/legacy/reconciliation-window.part
+    algorithm: sha256
+    value: e037dfc6d0f3bdb6605bc83d702823fc4bb8b98ab414b9ccc8550f7879545a26
+  - path: service/resources/legacy/toy-desk.part
+    algorithm: sha256
+    value: 17271775431ab6998dbdb7dd11b136b18b6c11921c82be78e5ad7c848b1fbb06
+  - path: service/resources/legacy/toy-range.part
+    algorithm: sha256
+    value: 7a6dae912482c50e746cf06a3370a4e4d5312b83ce518a03e1bfc2807c26de9d
+  - path: service/resources/profiles/default.xml
+    algorithm: sha256
+    value: e4a27c3cc3bd7e4d404db015a0bb1a602feba8e439da7a6eb415e574057c8ead
+  - path: service/resources/profiles/operator-profile.xml
+    algorithm: sha256
+    value: 25621cb80345d17797381ae7f6e43ea62574bc1fb4609abf436264148da7a6b0
+  - path: service/server.js
+    algorithm: sha256
+    value: 9af4fb2d587699b3896b515aa7c65badd713acc8857209643f411acf7a203fd7
+  - path: service/views/admin/denied.ejs
+    algorithm: sha256
+    value: 8a58f59ee77dc8aedc35791c66ee49b461db0f78cf466d1f43bfd88e55583b1b
+  - path: service/views/admin/index.ejs
+    algorithm: sha256
+    value: 244dad11ef713695a89c29c37710bdb6a55aa8c2a462f1da0925a5fd020ddf72
+  - path: service/views/admin/settings.ejs
+    algorithm: sha256
+    value: 654c9295289703f27cb431b04b4f715a8d1e57e2a219be466bfd453815ef6623
+  - path: service/views/admin/template-preview.ejs
+    algorithm: sha256
+    value: 455fd1f6a77cac96fafecc539362a2721ce0ea1b9a9e52c5977ee160b9a69de4
+  - path: service/views/audit/logs.ejs
+    algorithm: sha256
+    value: 06cf0495982b4ecccca451b94cc4a76bc485a902f947b52938e933049ef99533
+  - path: service/views/auth/login.ejs
+    algorithm: sha256
+    value: a74525a229a68a0b74b13bbef080421921e8ccbb977442ef147ed13bbdabeea1
+  - path: service/views/auth/register.ejs
+    algorithm: sha256
+    value: 8574bccdb76fba7f76c60d6fb865b928f5ca369c5facc2fe19189d6095df5563
+  - path: service/views/dashboard/index.ejs
+    algorithm: sha256
+    value: 75c726b20a0cbbc3c6a7ac6113f14804d686f1f9f5ff4c2c0f56535b81e3e0af
+  - path: service/views/documents/detail.ejs
+    algorithm: sha256
+    value: 4794ff05deba7f88dee4e8ca3f630dda3ae0df82fac4a7a1645b0b25d98fe084
+  - path: service/views/documents/index.ejs
+    algorithm: sha256
+    value: 1f8e6ee85b89c92825830fb7ce3b3ae1236381b0e700a5edddb8a114fe7e7884
+  - path: service/views/home/index.ejs
+    algorithm: sha256
+    value: 35fa6835cde420ee7d9f2d1689ee6d41d5aa3b9714d8a12fe69a8c8a70f98031
+  - path: service/views/shared/head.ejs
+    algorithm: sha256
+    value: 2ad06338962ed39ea062b9c3557e147373d6ce709f42232b029f2aefd00f3dbe
+  - path: service/views/shared/public-nav.ejs
+    algorithm: sha256
+    value: 7fc521258c26102ffd21be8bd93dd908c99aa6301d88cfbcaec507888a385ad8
+  - path: service/views/shared/sidebar.ejs
+    algorithm: sha256
+    value: e3d230eb970ce3d16c6996ce903039f90a30fd708f04ab3df0e475fa0b3c09c6
+  - path: service/views/vendor/feed.ejs
+    algorithm: sha256
+    value: 678e1f2e2e2a54171c7a487df37887a1b98163b7d2a5e05dd2a180ba635c9bfa
+  - path: service/views/vendor/status.ejs
+    algorithm: sha256
+    value: a597468ec48d4c95e6290858dbe8c3ccaef0ed8b229e1036c1bf82cbce0f1c3a
+  - path: tools/build-attachment.ps1
+    algorithm: sha256
+    value: 96bed346c1e2903b1df89cf1d2adf2535dc157a9edad553cbb53b35e3832298c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

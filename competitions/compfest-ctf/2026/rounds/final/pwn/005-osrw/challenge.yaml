@@ -1,0 +1,88 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-005
+name: OSRW
+slug: 005-osrw
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/qualifier/osrw
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: e0600e37cb283bf2a246fafb3dc30fbb8f766e5ece7bdfd4af8f022c0cd5e093
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: d67c8a2f6e7387c03ce4ba7e2bfbcd6514886faa839170b86d0ede419d2e4ddf
+  - path: public/README.md
+    algorithm: sha256
+    value: dcb029712d0cdac6ca64fc1b454b8ca0b84b93dcb2d0f42662197e8ee7dd1cf4
+  - path: public/dist-osrw.zip
+    algorithm: sha256
+    value: e56fa277a297c19604be31367fef85ca0ea77365a94f7c7de5f326dc0454c312
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: 5f974976da59beec5a617545f2487b5ea52122a7d50018781a7e04413b217d6f
+  - path: src/Dockerfile.build
+    algorithm: sha256
+    value: 4bca163de3dfd517d794c36fbfb83408d5c2777970c0d8ac3db8d65aea9afc85
+  - path: src/Makefile
+    algorithm: sha256
+    value: 321779089ce462233a1680f11738025ec65dea482a9aaa83c7900444b6989e54
+  - path: src/chall
+    algorithm: sha256
+    value: 63763554f13c7fd3a282c7113f282606a187671fe7fff81fe31c1b0f97bf9fb2
+  - path: src/chall.c
+    algorithm: sha256
+    value: 37784c9e304a47c482c7d3e67bca1927a829e62cd4206a6dfaa0e689abf4f2f9
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 1bb4248e2f56be887d0af65e1564296f7fa3155ce16aa5aafb64bb701f6a0fa7
+  - path: src/readflag
+    algorithm: sha256
+    value: fdcd12643237a02c27579e1f8a3959195f58d093b9cfafe27578865535fe17b6
+  - path: src/readflag.c
+    algorithm: sha256
+    value: 0ef91e0d4de2aa52eaed34f8855216f81769a716c3a98cff415f7ad552d781ed
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

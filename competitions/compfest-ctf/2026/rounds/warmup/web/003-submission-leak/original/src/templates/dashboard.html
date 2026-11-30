@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Submission Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Welcome, {{ display_name }}</h1>
+          <p class="muted">Your submissions and recent portal activity.</p>
+        </div>
+        <form method="post" action="{{ url_for('logout') }}">
+          <button class="secondary" type="submit">Sign out</button>
+        </form>
+      </header>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Your submissions</h2>
+          {% for submission in submissions %}
+            <div class="submission">
+              <strong>#{{ submission.id }} — {{ submission.title }}</strong>
+              <p class="muted">Status: {{ submission.status }}</p>
+              <button type="button" data-submission="{{ submission.id }}">Open submission</button>
+            </div>
+          {% endfor %}
+        </article>
+
+        <article class="card">
+          <h2>Recent activity</h2>
+          <ul id="activity">
+            <li class="muted">Loading activity...</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>Submission response</h2>
+        <pre id="submission-output">Select one of your submissions.</pre>
+      </section>
+    </main>
+
+    <script>
+      const output = document.querySelector("#submission-output");
+
+      async function loadSubmission(id) {
+        const response = await fetch(`/api/submissions/${id}`);
+        const data = await response.json();
+        output.textContent = JSON.stringify(data, null, 2);
+      }
+
+      document.querySelectorAll("[data-submission]").forEach((button) => {
+        button.addEventListener("click", () => loadSubmission(button.dataset.submission));
+      });
+
+      fetch("/api/activity")
+        .then((response) => response.json())
+        .then((events) => {
+          const list = document.querySelector("#activity");
+          list.innerHTML = "";
+          for (const event of events) {
+            const item = document.createElement("li");
+            item.textContent = event.message;
+            list.appendChild(item);
+          }
+        });
+    </script>
+  </body>
+</html>

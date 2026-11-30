@@ -1,0 +1,35 @@
+name: "reduce reuse recycle"
+author: "kannrisha"
+
+category: "Binary Exploitation"
+
+description: |
+  reduce reuse recycling is good
+
+flags:
+  - COMPFEST18{adjfaf392uj23it<ran_8>}
+
+# tags:
+#   - pwn
+#   - c++
+#   - overflow
+#   - std::vector
+
+value: 500
+type: container
+scoring-type: dynamic
+decay: 20
+minimum: 100
+decay-function: logarithmic
+
+connection: tcp
+alive-time: 60
+image: reduce-reuse-recycle:latest
+
+files:
+  - public/3r-dist.zip
+
+state: hidden
+
+expose:
+  containerPort: 1337

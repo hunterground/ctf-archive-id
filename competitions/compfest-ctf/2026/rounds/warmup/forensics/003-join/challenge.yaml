@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-forensics-003
+name: join
+slug: 003-join
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: forensics
+original_category: Forensics
+description: aku boleh ikut tak?
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: uje
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Forensics/join
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 816fa9d9765d82ed03400cc53d69c03f5b73bf22d20d1f7f24382f8007289a4a
+  - path: challenge.yml
+    algorithm: sha256
+    value: 9685f2532a607f32a7a4bad3e44639153bb7ada643387d0ec9541fcc49abcc86
+  - path: public/join.jpg
+    algorithm: sha256
+    value: fd79f4a5ca81941944e77dd32d14f421f142e77e3abd2f812fab23b5b006cdb9
+  - path: src/assets/ikut.jpeg
+    algorithm: sha256
+    value: 33a9f71bc16b8ac3ca7bc5d8ba3fd407d67bcaac3d07a077127e40e1c2b1d2d3
+  - path: src/dist/challenge_shattered.jpg
+    algorithm: sha256
+    value: fd79f4a5ca81941944e77dd32d14f421f142e77e3abd2f812fab23b5b006cdb9
+  - path: src/joined.wav
+    algorithm: sha256
+    value: 44425c767a55c35f3202c3222f3df20290a94ee4b705c198e135933cb7502feb
+  - path: src/src/generator/01_create_audio.py
+    algorithm: sha256
+    value: 9da2e3af39ec5c3387b1e0f6d7008cb3900f2e39d22d12301a77769d51113347
+  - path: src/src/generator/02_slice_puzzle.py
+    algorithm: sha256
+    value: 4652f53eab54d1a62c157db3206693c55b4ae3d35a32fa9ac8736375a026705a
+  - path: src/src/generator/03_embbed_picture.py
+    algorithm: sha256
+    value: 49423e944c8a329122257446850523785adf6a8a418447916791909ef4fc5c6a
+  - path: src/tiles.zip
+    algorithm: sha256
+    value: 971584bc90f7229e9a63cdeed4b954df0defd3ba00ce7691ac150d724e5e5a42
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

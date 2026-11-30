@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-forensics-002
+name: Firewall-ed
+slug: 002-firewall-ed
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: forensics
+original_category: Forensics
+description: Our internal network got spammed by someone. Morelikely, the attacker tried to send a certain message. Could you figured it out?
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Avilia
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Forensics/firewall-ed
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: eee4136607bbbc48b461ba15963eaf9cdd4d50f7203c0416ec13a35e1d1710ae
+  - path: challenge.yml
+    algorithm: sha256
+    value: 1f1aad58939cc9a31dc0c44a85925fdb3ca15ea375c6a39c8a9e995d998f53c1
+  - path: public/network_log.pcap
+    algorithm: sha256
+    value: febb66c6bc708c77350199ce16806ba311ca86b4f7007ca200a93a9b30a9a2b6
+  - path: src/dist/flag.txt
+    algorithm: sha256
+    value: 90109e42df4c4db519f5614befd171050ea832b12439f72d88f91c35e76df959
+  - path: src/dist/flag.zip
+    algorithm: sha256
+    value: 68c0a5e7558069e62f8a1934b1aea1edb5f2962997f5b2173dda3af1d1678c71
+  - path: src/dist/network_log.pcap
+    algorithm: sha256
+    value: febb66c6bc708c77350199ce16806ba311ca86b4f7007ca200a93a9b30a9a2b6
+  - path: src/generator.py
+    algorithm: sha256
+    value: ef6951022edd649335904906e87bf448ecf523a0a4b2fdd93eb3ce8fe89720dc
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

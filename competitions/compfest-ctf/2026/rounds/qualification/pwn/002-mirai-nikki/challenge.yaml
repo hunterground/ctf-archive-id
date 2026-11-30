@@ -1,0 +1,94 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-pwn-002
+name: 未来日記
+slug: 002-mirai-nikki
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Binary Exploitation
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Binary-Exploitation/mirai-nikki
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: b91dc025b6be360b63f712d9496562fa186cde91b52b3400c1e9a829ec1c5a94
+  - path: Dockerfile
+    algorithm: sha256
+    value: b19342a9444e4a76c32633da4c9bc0c049f85b988b0b481e72b3b6b6195b8422
+  - path: README.md
+    algorithm: sha256
+    value: abd9baa189455afbc4448dc9dc90d77915098ab151f8a3cdde1747eb7353f2dc
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 441f93ec9c30e1be093b8f3bb431e71f842879cfab4bec5d6555e773c3326126
+  - path: challenge.yml
+    algorithm: sha256
+    value: a98832b9e47e0b8d8d68d1f6c8bc6abd7ae54d81cc13b91bf0468828bb4a6b17
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 96877508cba5775626f9c7bc8935b8313948d3012cc976f17ef60565c8f0c810
+  - path: public/public.zip
+    algorithm: sha256
+    value: 7a0fc563ca9051d98db8faf2dbfe3fbf452e06a9f10ac18e93737073d3dd12ef
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: aab31a38cfa46de3b4c114014fe776d1b22ec6f3e106ae5e536ccfb0742756f4
+  - path: src/chall
+    algorithm: sha256
+    value: d4543001c3e5c67b1a91d982b9854fc1773a14135406d0a4e5576a8fca976246
+  - path: src/chall.c
+    algorithm: sha256
+    value: 26f605f43ebedf079072e9090d6b5a93d3c03ebddff0d629129be0646fe15e73
+  - path: src/docker-compose.yml
+    algorithm: sha256
+    value: 4cfc37dca51f0f810d39bad31efc7916d61464108befaa662339f6e9500f8463
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 140327640bd45570fa03cecf2f1151871a0c179207f38c974a6010c8c40c21b5
+  - path: src/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 832b3003d068d1c09ad9282d58386076172dbf282dd51b36c8093e32ab775ed0
+  - path: src/libc.so.6
+    algorithm: sha256
+    value: 9311316e2b6d04a79c53b0203e5ee2db536e291f12ba6e1b21848ca57957c9c2
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

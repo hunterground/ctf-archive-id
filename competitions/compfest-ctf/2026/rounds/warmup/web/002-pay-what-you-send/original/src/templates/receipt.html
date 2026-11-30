@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Purchase Receipt</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+  </head>
+  <body>
+    <main>
+      <article class="card">
+        <h1>Purchase complete</h1>
+        <p><strong>Receipt:</strong> <code>{{ purchase.id }}</code></p>
+        <p><strong>Product:</strong> {{ purchase.product_name }}</p>
+        <p><strong>Quantity:</strong> {{ purchase.quantity }}</p>
+        <p><strong>Charged:</strong> {{ purchase.charged_total }} credits</p>
+        {% if reward %}
+          <h2>Collector reward</h2>
+          <p class="flag">{{ reward }}</p>
+        {% endif %}
+        <a class="button" href="{{ url_for('store') }}">Return to store</a>
+      </article>
+    </main>
+  </body>
+</html>

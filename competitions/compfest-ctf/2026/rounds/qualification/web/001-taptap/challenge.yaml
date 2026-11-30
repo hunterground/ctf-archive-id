@@ -1,0 +1,127 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-web-001
+name: TapTap
+slug: 001-taptap
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: Web Exploitation
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Sushi
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Web-Exploitation/TapTap
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 19f7a4e789a5cb744459a72fc0e541659b6d94ff6b24ed1ce29415ec604255a9
+  - path: .env
+    algorithm: sha256
+    value: 7ac2e05585bc70035a19c46cb86487b436d9a6a46198c796b9d1792ed074319e
+  - path: Dockerfile
+    algorithm: sha256
+    value: 0858d5d8a97cc2d8552ac0a8a64607aae2de820313c4dc5dcfd06abaa26fe99c
+  - path: challenge.yml
+    algorithm: sha256
+    value: ab07723b96f1752d85215718f1d98953f6e54bef637347b415fddd9971f9db11
+  - path: entrypoint.sh
+    algorithm: sha256
+    value: e3ecd24f10617bb7c98df6703886b1219d74da4619707760861b84b6c934a358
+  - path: public/taptap.zip
+    algorithm: sha256
+    value: 3dae1b8a201550b0e43ab0476ec995c58feab610196ca7e71e147d6b56ebf049
+  - path: src/app/lib/db.js
+    algorithm: sha256
+    value: 9d86aaf207c2f15155682305cae4d450fb146e345dcb2c038bf5e75e89ac5ee4
+  - path: src/app/lib/security.js
+    algorithm: sha256
+    value: d031dbd833b4990c4a761428478f9abc17d8bb747e428c125a53e8cc7af8d072
+  - path: src/app/package.json
+    algorithm: sha256
+    value: 615b786cf81467e4fc3ef6e454b81c77168339809d93cbea29cbc9dae94cfd0a
+  - path: src/app/public/assets/bongo-cat-idle.png
+    algorithm: sha256
+    value: e43856b264975fd840ea4f677027110f31409064b26663748c4bccf56c6a43c4
+  - path: src/app/public/assets/bongo-cat-tap.png
+    algorithm: sha256
+    value: 3b483ccfbdd5fff5124af1adcbf7b5c8937947ade2918451a8a0562c3d08bf54
+  - path: src/app/public/assets/bongo-cat.gif
+    algorithm: sha256
+    value: 43e9c714565aff58976c2856dec7ae9768d609f12ac916e87914ae6a9b56b7c3
+  - path: src/app/public/game.js
+    algorithm: sha256
+    value: c2d7e9f8d7a991d3cc0518f71ee634c57847c204d6fe0b40c3e322600da476df
+  - path: src/app/public/styles.css
+    algorithm: sha256
+    value: 5de31cc366f0f22cd59d2703639c49eb7f7577fa465c4a3527af91c560b2b987
+  - path: src/app/server.js
+    algorithm: sha256
+    value: 487b30377e098f7a4bc2e959d217689c4e2f791046f6542615e1ac7f541bbf8e
+  - path: src/app/views/forum.js
+    algorithm: sha256
+    value: 186dd200e79baceade16f1da054d58f45302b6450837500814a65149be2540a8
+  - path: src/app/views/game.js
+    algorithm: sha256
+    value: 5373fe0722aa888ef265453c601206785bc79e29b02319944f8de04c6ab51b46
+  - path: src/app/views/index.js
+    algorithm: sha256
+    value: 84ae38a95e415ece865674cae58c43de5ec899819af10cb8b4948aa4385a86cd
+  - path: src/app/views/inventory.js
+    algorithm: sha256
+    value: a280060015da15d863ce9f4edfa81666ab119e1b98f490a4d4fe8d228ffdb8e7
+  - path: src/app/views/login.js
+    algorithm: sha256
+    value: 3ca63e885dd4a6bf670b856f46588bdd47117cd1ccfacf262a4dd834455f33e1
+  - path: src/app/views/shared.js
+    algorithm: sha256
+    value: 02f89cde7b8eb3aeae701faaf9a2be28a975826ccfe10836137b8de09b21aaaa
+  - path: src/app/views/shop.js
+    algorithm: sha256
+    value: 09b68a141dcc525cd79585da41f886ae2e7f1b125e4d17e0691f5819e8c4adea
+  - path: src/bot/bot.js
+    algorithm: sha256
+    value: 321a876afdd5ecaaa4e1d3542d0980a4c6baee50d83fa3d12bb36754636044f1
+  - path: src/bot/package.json
+    algorithm: sha256
+    value: e8c99485c236e5d0686fac3ae67fcea2011865101be58fe8d06d990ff575f27b
+  - path: src/db/init.sql
+    algorithm: sha256
+    value: e7e651214b4529c4f5d8da1c4540cacbc1b5e35424a498361797eb6be0c0a61c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

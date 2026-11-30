@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-web-001
+name: Admin Will Read It
+slug: 001-admin-will-read-it
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: web
+original_category: Web Exploitation
+description: The Hacker Class feedback board lets participants format their reports with a small HTML subset. The review team promises to read every reported post.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Devan
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Web-Exploitation/admin-will-read-it
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 499d76d371b7f55dcf44d27029f2e3116b74bdc2d71df734c9ba831d2ee2115a
+  - path: Dockerfile
+    algorithm: sha256
+    value: 28d60d08800905c7a56969ad59719c526a5a2af775a29e957f0b248bc01e2f88
+  - path: README.md
+    algorithm: sha256
+    value: 4360a9bad0c3f03083fedb00b3878db589f10aa86d955a8db0e4bede9081f2bb
+  - path: challenge.yml
+    algorithm: sha256
+    value: a1fab8996cdaca688b5a48ae529b5e5ee35c9ec19726a802144288c0e7c8d771
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: e6cfcc7b42155447fe0fa559160ec48d64c6aa30b4e645e7dc07547bd675dbf5
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: public/admin-will-read-it.zip
+    algorithm: sha256
+    value: 38344699599a6ebcc3d74cf42e0fa5ab12df81e81a248221a3c53c337176c332
+  - path: src/app.js
+    algorithm: sha256
+    value: 936f21db8bbcb2d0b4f5648235aa166772cc9dc32ff2657c94c8e2ef63a264bc
+  - path: src/package.json
+    algorithm: sha256
+    value: a20a92366614cb365c94076b9a6393db5fbc6d55bf83e3bd6cf55525ff9becd5
+  - path: src/static/app.css
+    algorithm: sha256
+    value: 1847b71efbc102d773d68de75e0a4f35c2f085a8547b6f379e41858973ebba2a
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

@@ -1,0 +1,77 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-001
+name: Ad astra
+slug: 001-ad-astra
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/final/Ad-astra
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 5ba2289c2512c69856af7c9d40f3863abe79691d0a0b034ab87c926495375dc4
+  - path: Dockerfile
+    algorithm: sha256
+    value: 5bc0696e7cd6bb8decc1ac1deaa3e32a650991e33eac60f2308ce6c487590004
+  - path: README.md
+    algorithm: sha256
+    value: 2d248c06c91ff215605eb0321a9ffc5b75026fc6e141d0e5107ecc6b60f02942
+  - path: challenge.yml
+    algorithm: sha256
+    value: 43d7b77541f6eedc288b37b6d4142a01447658716cecc37d4c7350066a42a183
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 7d3b9a0f17c98fa46e9a2a21cd51d128994d8d1e3ace55784b5f08b189e8b56a
+  - path: flag.txt
+    algorithm: sha256
+    value: a646271c5398c1d8cf29df685e1b017931197fe00d9f55de9969cdc6eb5dc564
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 32869749957dd898e2041768d76e72476b5dff9b4a54ada9f8189e588df728d7
+  - path: src/app.py
+    algorithm: sha256
+    value: 850d65ee007cf9d28c4f322a111065750506a5b8272cba3449e9eb6aad12086b
+  - path: src/requirements.txt
+    algorithm: sha256
+    value: 55128708c176db8f3727c816df36714878431c03d9e64695227fc582047b4af4
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

@@ -1,0 +1,97 @@
+schema_version: '1.0'
+id: compfest-2026-final-rev-006
+name: password
+slug: 006-password
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: rev/qualifier/password
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: cba2d54f18269f3c968105ac1fa9e56eab923d2409d4ef1b984ee57be1ce4d7a
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 1a94b241de079850f1e6f1f8df593e8bd38fcc2566d7774089bfbbf68c9642d7
+  - path: public/README.md
+    algorithm: sha256
+    value: f199b8072c19bd1dd2af603be99097208c01b95834c8b8b3b6c8f6dc44e77c15
+  - path: public/chall
+    algorithm: sha256
+    value: 51e6593dcfbfad110e44fe223be9a7f4d9c326e6eaf70e60276da88e5b3059ee
+  - path: public/dist.7z
+    algorithm: sha256
+    value: c81ded33d0f1bc0e0918763f1fb8b24e90e20bee5da37eb8f39806addcc956a5
+  - path: public/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 41daf7836f7fce21a40ca63a00c5caf21b05a35a76ccc075d86f1716212cdf01
+  - path: public/libc.so.6
+    algorithm: sha256
+    value: b2cf6c33b74d2f22543b7a469a75b538911e690f769d0b238843a49465b83793
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: b054b3875ea78a9cba1e6caac5974ae9f23fe0a65bc4391d3e987a8dfe0e7856
+  - path: src/Dockerfile.build
+    algorithm: sha256
+    value: 8c48c612f520db5a4d2d369213a54bb6da534fb27c6238a8fb31afc18fddf452
+  - path: src/Makefile
+    algorithm: sha256
+    value: 475f7e25eb51fa0d953cafa3388c2ac1b5aa3dada52996d77558e19ddc66ca2d
+  - path: src/chall
+    algorithm: sha256
+    value: 51e6593dcfbfad110e44fe223be9a7f4d9c326e6eaf70e60276da88e5b3059ee
+  - path: src/chall.c
+    algorithm: sha256
+    value: ed584f18c3ba010fdac490374c06298ab804811b87e910b5f3ae3332f9ec827c
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 9f912acac1dcd160590c485c61f5053b5963ad44c31c27d95a2ba3cd73519bbf
+  - path: src/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 41daf7836f7fce21a40ca63a00c5caf21b05a35a76ccc075d86f1716212cdf01
+  - path: src/libc.so.6
+    algorithm: sha256
+    value: b2cf6c33b74d2f22543b7a469a75b538911e690f769d0b238843a49465b83793
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

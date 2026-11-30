@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-rev-003
+name: strings chall | grep -a COMPFEST18
+slug: 003-strings-chall-grep-compfest
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: rev
+original_category: Reverse Engineering
+description: where did my null terminators Go??
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Reverse-Engineering/strings-chall-grep-compfest
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: fa69516f33a2f9d889578dba1819af9583a01f5361538f0965486b893651e6e6
+  - path: challenge.yml
+    algorithm: sha256
+    value: 82dcfa42bd36832e55c180423325ac692dcaedecf94babd2089fc4ccbcf63dd2
+  - path: public/chall
+    algorithm: sha256
+    value: 2aae95386b37a94f17db67071e348e6f2621c5cd70317862ac64caa476f8ce70
+  - path: src/array
+    algorithm: sha256
+    value: 309369b0ed0558c607e74cb83c2f160d0965645bc8956c68c2f8749119a413c7
+  - path: src/chall
+    algorithm: sha256
+    value: 2aae95386b37a94f17db67071e348e6f2621c5cd70317862ac64caa476f8ce70
+  - path: src/chall.go
+    algorithm: sha256
+    value: 79dac102dd7dbc3bb8750bd79000aab1695f38dc22b0336e19c67988d05228ed
+  - path: src/gen.py
+    algorithm: sha256
+    value: bbeb11e2a5bfd2837ecaa202f9da3f80c61e4d5c5e696dde8855ff0f2cdf993d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

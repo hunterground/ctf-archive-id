@@ -1,0 +1,79 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-blockchain-002
+name: Phantom Ledger
+slug: 002-challenge-phantom-ledger
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: blockchain
+original_category: Blockchain
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Aero
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Blockchain/challenge-phantom-ledger
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .env
+    algorithm: sha256
+    value: c9f9f4c3aa818420712f3ccb80cb077453ce02c6782d54776c4fb837001648a0
+  - path: Dockerfile
+    algorithm: sha256
+    value: 2bfc6ef8e9c23c5fcd416fdfce4244922d2796a4ab424a014a1d3ab75884548f
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: d84b15f4af802084f0e67d3b4e5cf04a49b57abcf26bdd5ee610cc3ecbaa14ff
+  - path: challenge.yml
+    algorithm: sha256
+    value: ff5fd91f6344c5a9280f57c567659896546906cd415d13bea89f90d6aee719ab
+  - path: contracts/PhantomVault.sol
+    algorithm: sha256
+    value: fcb67a734647db73c27a39575f03b09b36930809717aa36457d4a0d5b17157b8
+  - path: contracts/Setup.sol
+    algorithm: sha256
+    value: ff6a4c4d10ed12bedd5d3cef9cf6c096f9f007d3dddb03880647f4ea1a04d798
+  - path: deploy/chal.py
+    algorithm: sha256
+    value: 352f2f09515cfb8bb9a2f1b5c7a9b4d3d56f5a238a19ad97556a721ed49015b3
+  - path: deploy/requirements.txt
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 2aad0562168c9cd89b37054b534dd13a6fb082a97ee6579a3be7d40cc593c92f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

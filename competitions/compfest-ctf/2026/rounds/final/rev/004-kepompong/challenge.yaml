@@ -1,0 +1,77 @@
+schema_version: '1.0'
+id: compfest-2026-final-rev-004
+name: Kepompong
+slug: 004-kepompong
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: rev/qualifier/kepompong
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: aa1a300a77e881fba62d6ec250fbdaf95818beb94c7c508d35e27c62339f7944
+  - path: challenge.yml
+    algorithm: sha256
+    value: e7249439faa2f1dff10e7cac13c8251e42da0a2dcfcd985c32ee16fe8732beee
+  - path: public/dist-kepompong.zip
+    algorithm: sha256
+    value: 62983e4488033a7768149de2a16fab0dbcde6a3a095ff9189116321254806d57
+  - path: src/Dockerfile.build
+    algorithm: sha256
+    value: ec6c353a37fd1abb3dd3e0bab351984d7c3643e8cd8f71d584d9fdc8c43aecbe
+  - path: src/README.player.md
+    algorithm: sha256
+    value: e79d60d9c73e1f1a9fd0fec6d5329b4ca467422000fabd84cdb8e15ec1948f93
+  - path: src/build.sh
+    algorithm: sha256
+    value: 62b90526a65a69f4cbbc508787c23ae1fab80eb4afa3db55d439db0b8b27810c
+  - path: src/chall
+    algorithm: sha256
+    value: 98fbbcb5f0383401bdeb764e7eacceffbf664aa140c1cfc864e12438a0046a1d
+  - path: src/chall.c
+    algorithm: sha256
+    value: 05e7ae56248953c8b3734d1afb1eec8b1f4bf7047aee966c4ec0aaca921bfbed
+  - path: src/stage2.c
+    algorithm: sha256
+    value: 873797df534adaddb9b1cdfbbe263e17befc28540d1beeccbfdcdc3697c5137f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

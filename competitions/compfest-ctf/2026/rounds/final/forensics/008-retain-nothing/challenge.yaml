@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: compfest-2026-final-forensics-008
+name: Retain Nothing
+slug: 008-retain-nothing
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: forensics
+original_category: foren
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: foren/tiebreaker/retain-nothing
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: ba5de51d895e78d73b6d40c02887b624491719199aac0e7ce34c7aaf3882034f
+  - path: challenge.yml
+    algorithm: sha256
+    value: 423ac75999ba32c2970260eb3d17a232d74b6e6b5e424d6622110ef9fa8fe048
+  - path: public/README.md
+    algorithm: sha256
+    value: a5e47abb86df7e69f4f91e4b5d47fbfe80ba69e89950e819cb6c7f8bc8bf3d89
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 087eef6b9f539b00aaa72ac424d559f2e133b7dc75d881d54cbfa5fe47bfd267
+  - path: public/retain-nothing.pcap
+    algorithm: sha256
+    value: 9382683467b9ec5c5eb351deb69bfc057d71fa951301a772986238d83c9c3135
+  - path: src/generate_pcap.py
+    algorithm: sha256
+    value: b605d13557cdb4597c8a70a5141d23ff460fd204744bec04340c6e21ffe24ea4
+  - path: src/participant.md
+    algorithm: sha256
+    value: f0346692b543dc781446d46b7a4069c0f0c453e87eb4a9d2e77e81207fac5941
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

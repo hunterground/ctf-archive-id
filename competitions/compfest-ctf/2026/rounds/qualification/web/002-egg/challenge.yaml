@@ -1,0 +1,94 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-web-002
+name: Egg
+slug: 002-egg
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: Web Exploitation
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha89
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Web-Exploitation/egg
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 84c3352e36895c0c802957071df5cd6220cd29e2ee9d292972cee7d64e927a37
+  - path: Dockerfile
+    algorithm: sha256
+    value: b74e3ccde8dea1f28b30a7a209252437cc0d9d677443a1ac7e2d1db7412f3397
+  - path: README.md
+    algorithm: sha256
+    value: 7fc71b3e168365d3a7b5ac3ced5234e6fdf34251d3e0c2b9a705c4db3df80dda
+  - path: challenge.yml
+    algorithm: sha256
+    value: 41401247641568b77788f9dbf06aa9ae6652da629478d1c8f99e6dbc66a2f1ae
+  - path: docker/entrypoint.sh
+    algorithm: sha256
+    value: 5dd769263d2d21ecfb1eace7bba1fe19587a35c00bd035df1b3671c409745420
+  - path: egg.gif
+    algorithm: sha256
+    value: 0119e85832608211663060f660d24496339326c70765651d8317031bbf671307
+  - path: egg.mp3
+    algorithm: sha256
+    value: 35e747f44ad234f07c5e907e51a33133cf951f077c37954c034729d635d05a96
+  - path: mu-plugins/agent-canary.php
+    algorithm: sha256
+    value: 77568837f7ddaa86482988751c28688eb41830608e832bac8c92656698064aa7
+  - path: mu-plugins/egg-waf.php
+    algorithm: sha256
+    value: efb89faa18d1e89119fe189631e15dda570a2d575246c922497ad268006791de
+  - path: theme/egg/egg.js
+    algorithm: sha256
+    value: 8b83f4a45ab02322839135d9ce4e46bd8bbfbeb3129903610cfc5792757a5e0f
+  - path: theme/egg/front-page.php
+    algorithm: sha256
+    value: 6a39f169085512cc6b7697790a54e2053bcaa3cd7a776e364ec6049388d595c0
+  - path: theme/egg/functions.php
+    algorithm: sha256
+    value: 3ad67487d1f6e9f4ac2a127cab9696df07d99fafe9fcdfd08031d15fe72cecff
+  - path: theme/egg/index.php
+    algorithm: sha256
+    value: 9a57a646fe53ccb98e7e7ede73123b508196740cc24642bea86938bf2c21f82e
+  - path: theme/egg/style.css
+    algorithm: sha256
+    value: 8d8cbddbd570f883d935498a6fe10cf9613fba8f53a2261364a92be511f0254f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

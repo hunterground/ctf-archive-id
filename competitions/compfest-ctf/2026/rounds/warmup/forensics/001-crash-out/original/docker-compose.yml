@@ -1,0 +1,13 @@
+services:
+  forensics-chall:
+    build: .
+    container_name: crash-out
+    ports:
+      - "6767:6767"
+    read_only: true
+    restart: unless-stopped
+    deploy:
+        resources:
+          limits:
+            cpus: '0.25'
+            memory: 256M

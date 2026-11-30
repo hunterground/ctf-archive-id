@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hacker Class Store</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Hacker Class Store</h1>
+          <p class="muted">{{ display_name }} · Balance: <strong id="balance">{{ balance }}</strong> credits</p>
+        </div>
+        <form method="post" action="{{ url_for('logout') }}">
+          <button class="secondary" type="submit">Sign out</button>
+        </form>
+      </header>
+
+      <section class="grid">
+        {% for product in products %}
+          <article class="card">
+            <h2>{{ product.name }}</h2>
+            <p>{{ product.description }}</p>
+            <p class="price">{{ product.price }} credits</p>
+            <button
+              type="button"
+              data-buy="{{ product.id }}"
+              {% if product.price > balance %}disabled{% endif %}
+            >
+              {% if product.price > balance %}Insufficient balance{% else %}Buy now{% endif %}
+            </button>
+          </article>
+        {% endfor %}
+      </section>
+
+      <section class="card">
+        <h2>Checkout status</h2>
+        <p id="status" class="muted">Select an available product to begin checkout.</p>
+      </section>
+    </main>
+
+    <script>
+      const status = document.querySelector("#status");
+
+      async function buyProduct(productId) {
+        status.textContent = "Requesting a quote...";
+        const quoteResponse = await fetch("/api/quote", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({product_id: productId, quantity: 1})
+        });
+        const quote = await quoteResponse.json();
+
+        if (!quoteResponse.ok) {
+          status.textContent = quote.error;
+          return;
+        }
+
+        status.textContent = `Checking out ${quote.product_name}...`;
+        const checkoutResponse = await fetch("/api/checkout", {
+          method: "POST",
+          headers: {"Content-Type": "application/json"},
+          body: JSON.stringify({
+            product_id: quote.product_id,
+            quantity: quote.quantity,
+            unit_price: quote.unit_price
+          })
+        });
+        const checkout = await checkoutResponse.json();
+
+        if (!checkoutResponse.ok) {
+          status.textContent = checkout.error;
+          return;
+        }
+
+        window.location.assign(checkout.receipt_url);
+      }
+
+      document.querySelectorAll("[data-buy]").forEach((button) => {
+        button.addEventListener("click", () => buyProduct(Number(button.dataset.buy)));
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-web-004
+name: World Cup
+slug: 004-world-cup
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: web
+original_category: Web Exploitation
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: sushi
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Web-Exploitation/world-cup
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: eddf76f51ab3c44facf68234df48f839e0ec3f4349506a914cac77895afe7813
+  - path: Dockerfile
+    algorithm: sha256
+    value: 5b26d0a4720bb597650dc26329358c618bca185dec91e32989dfb2e2b16106cf
+  - path: challenge.yml
+    algorithm: sha256
+    value: e0e03d958510b376b1c8f78405acabe21bd59a07398ec0686d43d2945dd77509
+  - path: ctfd-container.csv
+    algorithm: sha256
+    value: 0bbd1ce29abe0cea8ed61f6dd98d1d2bc421a0e2b9252a8c8716bfc401b04987
+  - path: readme.md
+    algorithm: sha256
+    value: 756f1a18d88a24cd6336b880f9dba6ab36ce5dd4d08fc565ea0b00f69c121300
+  - path: requirements.txt
+    algorithm: sha256
+    value: 12832be4a7f694b48ee183d5ccb2e8b7423432f684528178014da2d47f3aa64c
+  - path: src/app/__pycache__/app.cpython-37.pyc
+    algorithm: sha256
+    value: 3f3a4e1dd3db2ed8434f87c5b72899ce2d441a1bad7d281912e4fc46d76a31b3
+  - path: src/app/app.py
+    algorithm: sha256
+    value: f3331835a51d2b565a89622668c5de5784990dc3bcac73bf09a989be75d66c21
+  - path: src/app/static/css/styles.css
+    algorithm: sha256
+    value: b492078fd7f6d5e83f7a54b68a6457ea3ce1c180d59deef10c73339cc3f4bdf8
+  - path: src/app/static/images/hero-player.png
+    algorithm: sha256
+    value: 4e87d2b96be99d3851b02418eff77ba0b314605de78002b14ce0e894c4961932
+  - path: src/app/templates/announcement.html
+    algorithm: sha256
+    value: b6c17a2dc9967e251952075708de8af2579fd9f12fa1f943893f54b5771d10aa
+  - path: src/app/templates/annual_promo.html
+    algorithm: sha256
+    value: ed699043f86008cd9b6ef74368f4a57050a73c49fe7b5bc2dbc36e8fd662de72
+  - path: src/app/templates/base.html
+    algorithm: sha256
+    value: 1fb8c338dddcc89076e154eae1b4778f8a820a4712a16661bde129a229372c8c
+  - path: src/app/templates/bundle_promo.html
+    algorithm: sha256
+    value: ca4fb17b1becedf8d39d6c481d55e9a6f88877a1b3d018b5c2aa74c1a418b77e
+  - path: src/app/templates/db_error.html
+    algorithm: sha256
+    value: 3d1449c3de057c1e3881a82784331894147cfc4cbea1e1af73f37ed44d78a906
+  - path: src/app/templates/error_500.html
+    algorithm: sha256
+    value: b680d8c8cc73da794044a9d001e15d2944fb5afc8143dbd8a6e634b13f24ea22
+  - path: src/app/templates/family_promo.html
+    algorithm: sha256
+    value: 4a8f95f44af6b8f308fda60fe65713b6f2fed550c7490f86d1c3b21e5fb4a442
+  - path: src/app/templates/index.html
+    algorithm: sha256
+    value: 1f097a40c1849da3a3f318ce50265ba428a1b498cc4c7a2268efad2eac62ebd8
+  - path: src/app/templates/login.html
+    algorithm: sha256
+    value: c17c7481911efcca0c1fe12b1ce016d17fa85de8dde2e383513911d843eabd70
+  - path: src/app/templates/match.html
+    algorithm: sha256
+    value: ec758c024cd6d8ca2fbb740bcbb3eec27476fad26f700de79d178690b91d8fbc
+  - path: src/app/templates/matches.html
+    algorithm: sha256
+    value: 283488267fcf0795b8a5364d96d2998d3957e71a00a2e906ab729c24d3c23fd5
+  - path: src/app/templates/order_detail.html
+    algorithm: sha256
+    value: f9eb87b75118a22b64ea249d30e1806bc5ae69e284e7d6ae16337553d04d1092
+  - path: src/app/templates/orders.html
+    algorithm: sha256
+    value: 344578d4b5824e9166a481dfd3a288bf243e0a0dbf8983109d1a64c2fc3017db
+  - path: src/app/templates/promo_index.html
+    algorithm: sha256
+    value: 0c7d380d283da24a5d9cbc1729ede25e88b7c6b2bcfa7eb6e0d1a9ba4f3db901
+  - path: src/app/templates/register.html
+    algorithm: sha256
+    value: babdbc44135cac4d590b31b3a56cc1202e60034af7501ac0239a794b29963909
+  - path: src/app/templates/search.html
+    algorithm: sha256
+    value: 41a9e87bc470eee68b51a43eed24ab14a102573587ae8e3a46780073c149df97
+  - path: src/app/templates/tickets.html
+    algorithm: sha256
+    value: 9205b4711ed76135e83c8b8d010b6c20ee6c78c5c6f9931f323cf92fd574d5d6
+  - path: src/db/init.sql
+    algorithm: sha256
+    value: e906d2922ac6215219540fb507c058cf7817486bfc956ff307331f8c1129c50f
+  - path: src/docker/start.sh
+    algorithm: sha256
+    value: 72eb18dcf37e53105da6246cbdd64a8fd40e3c66d87e955ca7e87f0333430cc3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

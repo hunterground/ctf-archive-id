@@ -1,0 +1,88 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-pwn-004
+name: Very Simple Overflow
+slug: 004-very-simple-overflow
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: pwn
+original_category: Binary Exploitation
+description: A simple one this time. You know the drill.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: SeeStarz
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Binary-Exploitation/very_simple_overflow
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: .gitignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Dockerfile
+    algorithm: sha256
+    value: 3a3b5e8d8aada51bd554f76bc5899f53071f54f2e59e4fa4ae7e5b6d91acbda5
+  - path: README.md
+    algorithm: sha256
+    value: 21a37313b0b14ef9cd0b0ff3b970e156fe57d5d62fca9bb529e84d5db6d8eb5c
+  - path: challenge.yml
+    algorithm: sha256
+    value: b0599da741507f083a5dca31b85288455bd48fc99a049d5bc0e16a1207375a87
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: bfcd75a0c089b59ab9e8aaf35883da9d11772edccda117df63d83823bae14f51
+  - path: public/chall
+    algorithm: sha256
+    value: e95a71205cdcf0c75ac26640de155d963b7710e800b52b878c3393c8f951bf73
+  - path: public/flag.txt
+    algorithm: sha256
+    value: a106aad891cc585dd832e904e3a137ca739648398b475af57174c9c8ce55c77a
+  - path: src/Makefile
+    algorithm: sha256
+    value: f26e65ec9aed635643c8b58f270142b87f9b8f2acdf391028bf4f6e9e02f1ef0
+  - path: src/chall
+    algorithm: sha256
+    value: e95a71205cdcf0c75ac26640de155d963b7710e800b52b878c3393c8f951bf73
+  - path: src/chall.c
+    algorithm: sha256
+    value: a42e9fd628284a1d157e0881206688cf51f8bd084c484692dad8bae61008abd6
+  - path: src/flag.txt
+    algorithm: sha256
+    value: f10114a854136f0755bdbeae88167f8f947b037b919293f6658d6d1de296d6be
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

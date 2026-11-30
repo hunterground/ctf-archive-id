@@ -1,0 +1,94 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-blockchain-003
+name: The Timekeeper's Paradox
+slug: 003-challenge-timekeeper
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: blockchain
+original_category: Blockchain
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Aero
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Blockchain/challenge-timekeeper
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .DS_Store
+    algorithm: sha256
+    value: d4d79ece8c41461dcf5319c0d621172282acff0926a3fda05099ae5c27c6e67f
+  - path: .env
+    algorithm: sha256
+    value: e50fb792e005accb7415a3b3d2400075500ab9e96d5d375b142525327a1f1111
+  - path: Dockerfile
+    algorithm: sha256
+    value: 2bfc6ef8e9c23c5fcd416fdfce4244922d2796a4ab424a014a1d3ab75884548f
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 5c761ccf153ddbec4ce168a40a2538bdc8f5d0fc701554b306d5bc893a63dab3
+  - path: challenge.yml
+    algorithm: sha256
+    value: 410f847bda72f806ca5423c60ec900a49300fd1e7f61e26442d56b6ff5dfaa3e
+  - path: contracts/Setup.sol
+    algorithm: sha256
+    value: b135e7608ecb9d2a85bb342b4ea4929c4746b55a15089581827af30916d11f3c
+  - path: contracts/TimekeeperGovernance.sol
+    algorithm: sha256
+    value: 86b7507c90886cd320d26ee7890104d544c5b1e0a01438d8762ed88b49955112
+  - path: contracts/TimekeeperLending.sol
+    algorithm: sha256
+    value: f64c6dee80ea89908b8cb693371362b8dacf2b3fae099050eca4941c91666b0d
+  - path: contracts/TimekeeperOracle.sol
+    algorithm: sha256
+    value: dba11532659114636bd7f23f575173d3caa3b6b0fcef6d6bff3d9aae30655727
+  - path: contracts/TimekeeperProxy.sol
+    algorithm: sha256
+    value: bf13dc6977e3ce0d02afdfe9b0c4bc4b6144ea596c080945f3191ec57683216b
+  - path: contracts/TimekeeperToken.sol
+    algorithm: sha256
+    value: 0f8aa40e4568eb80347e18832c49083dae3e79317db92e29bb9494f72e5da3dc
+  - path: deploy/chal.py
+    algorithm: sha256
+    value: cfa16ef134e540ea6d071ddfc3bbdb1881c2ed601ed78af3b324e16f9b9521e6
+  - path: deploy/requirements.txt
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 2aad0562168c9cd89b37054b534dd13a6fb082a97ee6579a3be7d40cc593c92f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

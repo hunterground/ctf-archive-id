@@ -1,0 +1,109 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-pwn-001
+name: menfess
+slug: 001-menfess
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Binary Exploitation
+description: Try out our new menfess device!
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Binary-Exploitation/menfess
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: c40e9f5510ab09b50be677a0e9f5ffc62f50ce1fab6b523b3f99c19c14d49e79
+  - path: Dockerfile
+    algorithm: sha256
+    value: 492b8d2a1d04cb156b17053fb476459b0b4e11ab6a11738043b8bc3ce23e1497
+  - path: README.md
+    algorithm: sha256
+    value: 6ddf2ebff75f4046fcac673ed517cd7a4a0d6846a9169ffb34f321116167b161
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: f4de675b41e8e8eebe96eec9e221026c0da313cf8831c84daa6a6012f1340a9b
+  - path: challenge.yml
+    algorithm: sha256
+    value: c333bd0c8b084191404f29db04e0f7c5f84001f265cd8887e5f7579c69428291
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 27e04bea5b7e06a438ecb3297803bb7ed608ec1ad602aede380dde1409a71e56
+  - path: public/menfess-public.zip
+    algorithm: sha256
+    value: 95dc4f17000926c34e6e1c3c862a4f7a593f67f473c7d2f88e4abea5b5dcd905
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: 4e5805cecf3517bbb7abd0c9cb7647f42fce086fa64bf10c417ff21efd5a03c4
+  - path: src/bzImage
+    algorithm: sha256
+    value: dc09f5fa3dea99727e78301229a57c1a2cede7f687f9f4be8f22c2a4ae91abb9
+  - path: src/debug/System.map
+    algorithm: sha256
+    value: 22dbbe33d7eff846bec453f1d1bac89fdbb3ae55794230fe4c5077b8ad471124
+  - path: src/docker-compose.yml
+    algorithm: sha256
+    value: bad629afdcc74a66671ed18f611ff907f467e213ca766c292d18a5a172bbd35d
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 48703dda77517763320de0c631976428a2c65af1aee7b21b557ac4f3d0d109e1
+  - path: src/initramfs.cpio.gz
+    algorithm: sha256
+    value: f275f382a0703d63b5eb9e4b330500ccc7af1ec03288a03d530901bf8d8f0cbb
+  - path: src/menfess.ko
+    algorithm: sha256
+    value: 50d9490b8b70d8ec1d642449202ffdbd758a4bbef61dced01f44db2c62d3eae8
+  - path: src/pow.go
+    algorithm: sha256
+    value: 6d6eed7123524b6901e6983827f987ff6486ee2363d6bef8077b25f0d9d28c80
+  - path: src/run.sh
+    algorithm: sha256
+    value: d4dd50fc4380e73b82507cfd5c9b4b220fd9fe163403bfc4589f58d8eaecc23c
+  - path: src/src/Makefile
+    algorithm: sha256
+    value: 545d0ca99ff09aec184e10da681d1f670f2f05faa65becdeabbd70124f7eaf3b
+  - path: src/src/menfess.c
+    algorithm: sha256
+    value: ab7b577e724d7744569fb75e1ccdeec89e3220a71373341913a4582b2dcc688d
+  - path: src/test
+    algorithm: sha256
+    value: 9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

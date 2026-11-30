@@ -1,0 +1,98 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-003
+name: Buku Tamu
+slug: 003-buku-tamu
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/qualifier/buku-tamu
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 5bb251ebd5e5279e99812594ec3c24936e9e679d44f4e94f53cc2f5c619a0e58
+  - path: README.md
+    algorithm: sha256
+    value: 453a70767b5dd1f82eb78b592c3805d920465ab38c94f0019c46e8440f99779a
+  - path: challenge.yml
+    algorithm: sha256
+    value: 725636d8de3c73cb3a82ed41ecbeafbc81e5017e3be4516e263dc8d621357044
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 10d3dac1db151b70eea521284cc2a8b1d154a4458f6ecf9b5232f876d6bbd9ce
+  - path: public/dist-buku-tamu.zip
+    algorithm: sha256
+    value: 80b231f554a0f24258509f050f6715e4e8d4f7181305a78a4a6138af638702a1
+  - path: src/Makefile
+    algorithm: sha256
+    value: a5d78efd7d56cea41855b722a8132bebabf47c1ae4e85d4e9b5d5604f1eeb3c1
+  - path: src/README.md
+    algorithm: sha256
+    value: b4aed0a2ec2bfc3f9800147e5d6e41134b8da524afcfd2b7e380d980e9fdd869
+  - path: src/README.player.md
+    algorithm: sha256
+    value: aac486e1ac105babd3f61a6e1df9d67a0e34d41afe02464d8de110761e4a6b9c
+  - path: src/chall
+    algorithm: sha256
+    value: 9e93296c31b214de1401c6c05db36837aa818525b065a4e9a73708bee9715bb1
+  - path: src/chall.c
+    algorithm: sha256
+    value: 8210f1c753a0dda14ca4178270f098e250623719fb3e96f4ad1268f7afd50bff
+  - path: src/checksec.txt
+    algorithm: sha256
+    value: d0dfda0fa8838845459513aae46d0b15492fb3f80cc2e36841cd7f2d18163c6a
+  - path: src/flag.player.txt
+    algorithm: sha256
+    value: 2d1cdaf5170bc6eb3297c01284f5f4ef1a28f63e41396c25d59ce66a8c5bc532
+  - path: src/flag.txt
+    algorithm: sha256
+    value: da781a679835c9380e8f75ab30acd6b6c25f884c0b58999512b4d6416d50246f
+  - path: src/ropgadget.txt
+    algorithm: sha256
+    value: e3e1be91184cc7b017ffd054f02d7f71137c60d56d312d5c508512720368ad7a
+  - path: src/strings.txt
+    algorithm: sha256
+    value: b5d19e30c8c9e95a4bc1d31527119a3b1c96f256897a9f9f30208943474eb0e6
+  - path: src/strip-crt.sh
+    algorithm: sha256
+    value: 4e0a0cb686c9f6b3171543b57b19aaeacebce7919253416cf6296a6fba7f16d6
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

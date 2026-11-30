@@ -1,0 +1,41 @@
+schema_version: '1.0'
+id: final
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+name: Final
+original_name: Final 1v1
+sequence: 2
+type: final
+delivery: onsite
+description: null
+dates:
+  start: '2026-08-29'
+  end: '2026-08-31'
+statistics:
+  challenge_count: 40
+  participant_count: null
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: >
+  Final 1v1 problem set for COMPFEST CTF 2026 (COMPFEST 18), published by the
+  organizer GitHub organization ctf-compfest-18. The repository is organized per
+  category (cryptography, foren, pwn, rev, web), each split into qualifier,
+  final/grand-final, and tie-breaker/tiebreaker sub-stages; per the archive
+  curators' decision the whole repository is archived as a single final round
+  containing all 40 challenges. Each challenge directory carries a README with
+  name, author, description, difficulty, and hint, plus public/ and src/
+  subdirectories; some carry writeup/writeups directories. Category counts are
+  crypto 8, forensics 8, pwn 8, rev 8, web 8. Sequence numbers are alphabetical
+  by archived challenge slug within each category. Author solution directories
+  named writeup/writeups, and standalone solver scripts (solve.py, solve.sage,
+  solve.go, solve_memory.py, solver.py) outside those directories, were placed
+  under solvers/ and are not recorded in challenge.yaml. The repository carries
+  no root LICENSE; per archive curation policy and the user's explicit
+  instruction, unlicensed material is treated as MIT with attribution and
+  recorded on each challenge as declared_license MIT and redistribution
+  permitted. All source materials ship as files in the git tree.

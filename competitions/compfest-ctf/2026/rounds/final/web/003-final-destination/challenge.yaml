@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-003
+name: final-destination
+slug: 003-final-destination
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/qualifier/final-destination
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gitignore
+    algorithm: sha256
+    value: efd40d7793a336e272e41425bd62f8f1a0c14dda8db56ee5b4d1d2a68cda39da
+  - path: Dockerfile
+    algorithm: sha256
+    value: e063e11521795f953d9851d82115859c39d79616a635dadf390de8e80d957de9
+  - path: README.md
+    algorithm: sha256
+    value: 51b8690a1bae61ff0274f7f1a16e496ab33a0ca4fd8d7c4306a8594f698653ed
+  - path: challange.yml
+    algorithm: sha256
+    value: c531e8e052139379bbd610c79b4e57bebdb171026847063fbde553b2ca46a0d4
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 1abb6c6ca52fca875281199d59ca16dee6fc4fedc58e958f74170cd66d0ec277
+  - path: public/README.md
+    algorithm: sha256
+    value: 2b19663de46d0d5a28c368d21e64868d02eae8f55c139dd47f1a1b50cfbc7d00
+  - path: public/dist.7z
+    algorithm: sha256
+    value: ae7620d1ae016a437ef8246eba867960ee427e5c18062bfdb892db42a09edf4a
+  - path: src/app.py
+    algorithm: sha256
+    value: 591ea249d8990a56f71bdfc8bbebf58a911245815f7064c3d9de221c0694eac6
+  - path: src/requirements.txt
+    algorithm: sha256
+    value: 6979faed9b4726634bb0ff2b36f3e5a080e4d89a162dc1f264fce99bae332a8a
+  - path: src/static/style.css
+    algorithm: sha256
+    value: f66d0c632fca7d5b296d71bed2418035d9026275344e07e66c81c4bb679bb56a
+  - path: src/templates/index.html
+    algorithm: sha256
+    value: 0c26597f8886b064590d055229b4993e612a846c482994c027bd9d86c6a1dcfe
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

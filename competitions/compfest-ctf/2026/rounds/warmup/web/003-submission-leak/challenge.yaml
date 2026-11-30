@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-web-003
+name: Submission Leak
+slug: 003-submission-leak
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: web
+original_category: Web Exploitation
+description: The Hacker Class submission portal has finally received an API upgrade.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Devan
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Web-Exploitation/submission-leak
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: dd8fc1b35ae34d8ae47541d724be843bda9571e00cfd6ea916cbc116b414281e
+  - path: Dockerfile
+    algorithm: sha256
+    value: 873d74671f9876ba8014178dedf2ba8ee788130286de2f410013bacab4d7db72
+  - path: README.md
+    algorithm: sha256
+    value: e8c010db8916abef041ddeaf8cf0e20b0942c53d544716927c3491e8499c4fa7
+  - path: challenge.yml
+    algorithm: sha256
+    value: 24eaf47ee7017fdbfa4c7c8e405631abc408a45a404eee733ba66815e66451c7
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: e3294b7ddc13d37cecdd4c73e022819b137a8c2103381f07f549d66500824aa3
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: src/app.py
+    algorithm: sha256
+    value: 0fd967aeb0101810df1c5255382756d61ccea0ca0437e8784dc05a4ee3aa4609
+  - path: src/requirements.txt
+    algorithm: sha256
+    value: 5c7d19bfc45cf82874497ba56c9a830a9309b4d4b016ba537306b0c03c04aabb
+  - path: src/static/app.css
+    algorithm: sha256
+    value: d9f530243e7c76f89e245c7517e1de282fdcc948b1233e77b586ea72406c4c95
+  - path: src/templates/dashboard.html
+    algorithm: sha256
+    value: 5f4cd7c80c639741dc781076422058dc46722530688b5d90b957f6b58db8a396
+  - path: src/templates/login.html
+    algorithm: sha256
+    value: 50c6ca23321c34e0edbd3cc1a2d3a6dcc247dd8ac8ed3e81e82db7013fbb3b83
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

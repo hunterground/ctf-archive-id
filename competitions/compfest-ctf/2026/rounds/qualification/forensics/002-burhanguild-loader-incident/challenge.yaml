@@ -1,0 +1,85 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-forensics-002
+name: BurhanGuild Loader Incident
+slug: 002-burhanguild-loader-incident
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: forensics
+original_category: Forensics
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: PolarBear7
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Forensics/burhanguild-loader-incident
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gitattributes
+    algorithm: sha256
+    value: 2b0d229ffc79ee8ae778d0793130acdda122f9e2b27db166c24fa389782d2981
+  - path: .gitignore
+    algorithm: sha256
+    value: c484a96bde0f465ee3157b09233534a3833adab1523de7b9495ad595d0863ff7
+  - path: Dockerfile
+    algorithm: sha256
+    value: 3c45a2147122486b35bead829af279b8bacb4e724b0b4990aa95ebd7e2212fd6
+  - path: README.md
+    algorithm: sha256
+    value: 8adf155a6bff6da87f6b2f358de1411a6706a2a1d7bdb9c0bfa43a2ca4cbe9e7
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 6abcfeb45daa85cc7871f927d75d53b0bbaaf27306f379dcaa3b00154281bf2a
+  - path: challenge.yml
+    algorithm: sha256
+    value: bfbda31fea08ce1cc209e73feaaa406bbe332b8a150598c7c4f17776302f0492
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 44e678d255239a09b916ace2a37fdaded829d093f60d3dc7e6f54814fce91c88
+  - path: public/attachment.zip
+    algorithm: sha256
+    value: dbe0c7b498ef15818b1428f497f3e76785e18afcecc24f519ec506d2485e1f6c
+  - path: src/.dockerignore
+    algorithm: sha256
+    value: e5df11d8db2d9a702f1fe1d9142d538fac6e5e217d8723a42c71b1e242059a2e
+  - path: src/config.yaml
+    algorithm: sha256
+    value: e6f629c30901b9d8324309294193f645a6e4a52b74656c9de917ecf36da8d38a
+  - path: src/tcp_server.py
+    algorithm: sha256
+    value: 9d8d954241e78daa7bb8d630dbfcca6bb9c82cf72b00d2746a29a9b4d31e3935
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

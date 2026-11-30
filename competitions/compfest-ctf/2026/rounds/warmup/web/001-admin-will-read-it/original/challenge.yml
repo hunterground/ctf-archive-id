@@ -1,0 +1,29 @@
+name: "Admin Will Read It"
+author: "Devan"
+category: Web Exploitation
+
+description: |
+  The Hacker Class feedback board lets participants format their reports with
+  a small HTML subset. The review team promises to read every reported post.
+
+  Credentials:
+  Username: player
+  Password: training123
+
+  http://{{ IP_SERVER }}:{{ PORT }}
+
+flags:
+  - COMPFEST18{http_only_does_not_stop_same_origin_xss_92d4b7e6ac}
+
+files:
+  - public/admin-will-read-it.zip
+
+value: 500
+type: dynamic
+decay: 20
+minimum: 100
+state: hidden
+
+expose:
+  containerPort: 3000
+  targetPort: 9003

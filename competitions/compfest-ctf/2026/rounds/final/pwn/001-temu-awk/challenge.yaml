@@ -1,0 +1,103 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-001
+name: temu awk++
+slug: 001-temu-awk
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/grand-final/temu-awk++
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: ca3f3071581f8f3dcb6042b3c05c0e6e21bf749ab0d37f17bb3eaba20ce30663
+  - path: README.md
+    algorithm: sha256
+    value: 11ef43d6775fab7df39352c2d90dbb527ef5146b71c9305be6e162e062d9c029
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 769a0d360ce3bb83eea2407780c2d81f77bced5f87f16ab77d0811175f9b307e
+  - path: public/dist.zip
+    algorithm: sha256
+    value: 4586314d7c46ee5844095a385735c79aac0cd5ef5172074d01f5ec36ac6e394c
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: cd63cfda55f587700e82022c8872ce91062b1e23256737d2327ca4b83b32a4ec
+  - path: src/README.md
+    algorithm: sha256
+    value: c31ec543b1de6aac763f99242bc4ba4cbfdc623439c77285b136c1055f8ef308
+  - path: src/chall
+    algorithm: sha256
+    value: 8852b729183eca09b0e0a632f947ef816f41790a2cec11ac688ddf40ffe7b337
+  - path: src/chall.cpp
+    algorithm: sha256
+    value: b5a8d7b9f3c5801cdc9afe6809715eb0f8f67045f256ea631656e67ee5007775
+  - path: src/docker-compose.yml
+    algorithm: sha256
+    value: b1f710d18d5035e0609763902a318e98cfd7efa6b55fd2a065346c87fd1d6824
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 6a4de0f6bd1b12c245b701b7934260c463b237c9c8ccf7c1f4f22cc83ffbd0c4
+  - path: src/libs/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 9eb34cb2da3ae2a9398cc09b3cd2d069563ec40d9858cb711af15cd23fa80abf
+  - path: src/libs/libc.so.6
+    algorithm: sha256
+    value: c53819710b163d3f1d2541778590d58d3ef31cb0ed75adcbe059faac68c1e72d
+  - path: src/libs/libgcc_s.so.1
+    algorithm: sha256
+    value: fc9d43b2f6c20e53b009238f767c5b949d202389e20de9e202ea684b4ba3729a
+  - path: src/libs/libm.so.6
+    algorithm: sha256
+    value: 00830df310aac5023e10bd7b715149ab8ddc682277fd8ae3539a7a44fcdd6c38
+  - path: src/libs/libstdc++.so.6
+    algorithm: sha256
+    value: ff0825e113603c3866680d5d52216bc6d8eedf3a59f52a0aef67ff01994db128
+  - path: src/libs/libstdc++.so.6.0.30
+    algorithm: sha256
+    value: ff0825e113603c3866680d5d52216bc6d8eedf3a59f52a0aef67ff01994db128
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: >
+  The challenge README links a Google Drive file as an additional hint
+  (https://drive.google.com/file/d/19ByPELECUUiQisqggne60zv0g6w_hUTe/view).
+  The core challenge distribution (binary, source, libs, public dist.zip) ships
+  in the git tree; the drive link is supplementary hint material and was not
+  downloaded.

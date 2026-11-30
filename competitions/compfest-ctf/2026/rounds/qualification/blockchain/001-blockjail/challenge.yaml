@@ -1,0 +1,133 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-blockchain-001
+name: BlockJail
+slug: 001-blockjail
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: blockchain
+original_category: Blockchain
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: XxymbolL
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Blockchain/blockjail
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 97a5713283cc23e5c3258da46b9a6a2ab698db75ed9cc5d31a12e3f9a5b44750
+  - path: .gitignore
+    algorithm: sha256
+    value: 9bb5f2463e401251c5eaa5cd47b623da5e126ebac280b262d654c39e88fdc1ed
+  - path: Dockerfile
+    algorithm: sha256
+    value: 207d0f91d72a41b34f98f7452a349021215ece6b0ac9c1c916ddc4230a97e9ae
+  - path: README.md
+    algorithm: sha256
+    value: b568c9d6e989cd3607657da93efadbdcef79cf5b0aff84824008a0fdbf77cfa9
+  - path: challenge-mirror.yml
+    algorithm: sha256
+    value: 194e09f18a263eeb2ef67278739d9799d936da62cb3fb52969c86ed5f44942ba
+  - path: challenge.yml
+    algorithm: sha256
+    value: 514cf58cd9769499b8a59a7fa625c874483447c6ca7667015bdbee97196e61f0
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: b3f8d20b82faf8c48e49837d3b0101c5a859ddb735848b579e43919c63927e63
+  - path: public/BlockJail.sol
+    algorithm: sha256
+    value: d174666b8d223d02a41f27865cf8e92c9ed8e2c24d05f1f2d5ac8e84be0e7c8a
+  - path: public/Setup.sol
+    algorithm: sha256
+    value: de6d3a5109ee522cf4cd72359c1ecacfdc8807fc61376b1680f777084ed30a8f
+  - path: public/foundry.toml
+    algorithm: sha256
+    value: e78e70557fbbe94a1af60ea017c4b34ae755fd6fc01c61b567a7e78204d1a482
+  - path: src/challenge-eth/.dockerignore
+    algorithm: sha256
+    value: e3a9d88d008beeacadd0264f6c30471b9ba059d5439b56d276c9559a078261b1
+  - path: src/challenge-eth/.env
+    algorithm: sha256
+    value: 0bfdf3d107cade1bc8c42d37cb4766447e58fd435e81a76171caddcc52d679bd
+  - path: src/challenge-eth/.env.example
+    algorithm: sha256
+    value: e8872707311cc3bcf3e3a13437c0a63e2ddb3b00439d1a01298a46205dd91fd0
+  - path: src/challenge-eth/.gitignore
+    algorithm: sha256
+    value: 87a207d294d0afc546d5d55743778610019c8398ce3e06ee9445167e3ae13e21
+  - path: src/challenge-eth/Dockerfile
+    algorithm: sha256
+    value: 34746ccdbbdc48e39c3a028628c6cf9be03ed9e07239b64baf3967b946d61425
+  - path: src/challenge-eth/compiled/BlockJail.sol/BlockJail.json
+    algorithm: sha256
+    value: 6b4c171cdd570c02973b714c31307b4c2667f274916c7aa658def670906fc0f7
+  - path: src/challenge-eth/compiled/PalaceVault.sol/PalaceVault.json
+    algorithm: sha256
+    value: 7356743fd1184d014a31848ea46525582a18c7fe43105e76f70f2433cd7afb8f
+  - path: src/challenge-eth/compiled/Setup.sol/Setup.json
+    algorithm: sha256
+    value: 1d446a50b987e40242f75a6653253af5a610157e53a056ba04773274380137fc
+  - path: src/challenge-eth/compiled/build-info/bd4b93a4a0d56316.json
+    algorithm: sha256
+    value: 6bc2d0de8432c135852213fd7119ef16564fa1d17a27463805f72e06cc6b8bb6
+  - path: src/challenge-eth/contracts/BlockJail.sol
+    algorithm: sha256
+    value: d174666b8d223d02a41f27865cf8e92c9ed8e2c24d05f1f2d5ac8e84be0e7c8a
+  - path: src/challenge-eth/contracts/PalaceVault.sol
+    algorithm: sha256
+    value: 0abfe64a2b0c81331c948ff844e2cf50e9d7b9bcfc1ad40c22e18a1b586ce064
+  - path: src/challenge-eth/contracts/Setup.sol
+    algorithm: sha256
+    value: de6d3a5109ee522cf4cd72359c1ecacfdc8807fc61376b1680f777084ed30a8f
+  - path: src/challenge-eth/deploy/chal.py
+    algorithm: sha256
+    value: eaafc24ab16495428943f42c26c83505fdb0561f63558502442b56860346d9c1
+  - path: src/challenge-eth/deploy/requirements.txt
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/challenge-eth/docker-compose.yml
+    algorithm: sha256
+    value: 2a3074b371337edebf9d47df3ccab8517e310c1c123fcca717fbb866cc152b1f
+  - path: src/challenge-eth/foundry.toml
+    algorithm: sha256
+    value: 4652dd06464691c146e35658ec6bd29bccc88e6acea6138d667374b50ee4475a
+  - path: src/challenge-eth/test/BlockJail.t.sol
+    algorithm: sha256
+    value: bf2e6864790df697f4509988beceaa48a5857cb833b8911a40baa2f6ccdec230
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

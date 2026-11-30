@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: compfest-2026-final-forensics-002
+name: Ghost Queue
+slug: 002-ghost-queue
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: forensics
+original_category: foren
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: foren/qualifier/ghost-queue
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 9ea3a3bdcba5306a9ad69450bb9ab9de62d1946108c412f10ad0f8d1036ab190
+  - path: challenge.yml
+    algorithm: sha256
+    value: 8c6cf57d48ac2a739ab4ad63a0950cad80c145bb1e17448fdb6be7e768384578
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 2b3fe540995e6d20817f766c235f1523e0fe1688fb6f7f8a91c001d2f7eaa5b4
+  - path: public/README.md
+    algorithm: sha256
+    value: 615c3dbb178c37a44edc2673bbd178206f76a6598031b708c1fc80e72839b3a0
+  - path: public/ghost-queue.zip
+    algorithm: sha256
+    value: 5c42c2c0754abd60e71ef93f2c213130984ea026b0fbbaf46298fef0b8de8969
+  - path: src/generate_artifacts.py
+    algorithm: sha256
+    value: bfd94a4733eb12e88a14435d8b23d707c4992f063cb932e60249fe576659b8ea
+  - path: src/participant.md
+    algorithm: sha256
+    value: 615c3dbb178c37a44edc2673bbd178206f76a6598031b708c1fc80e72839b3a0
+  - path: src/server.py
+    algorithm: sha256
+    value: 03edf2a96e8f01eb195f63ff01f105b2d2b1fea4cee06766cdbbcfc0eb5b0706
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

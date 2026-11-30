@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-004
+name: flag vault
+slug: 004-flag-vault
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/qualifier/flag-vault
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 8843353f32831ea71b99e8ea1e0fc5cc6a1164c29ef7795c384168ee98ef95c0
+  - path: README.md
+    algorithm: sha256
+    value: fba859c0f4b6474eb4e05b165a56635eed28280932eef7ab5f3f62330207577e
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 784a2c0f1233f9eaa80b74a50a7106f8d82a6e5ef6ee1599fc615db730aaa581
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 31b86c9bad5f1a4563b01262aaa5ed5237e99947f3d264cb8eb59378d5f495fe
+  - path: src/chall
+    algorithm: sha256
+    value: 108bb7bf8f739582b6a6f823a21bbe247998fd411edfbac81efae0843740c344
+  - path: src/chall.c
+    algorithm: sha256
+    value: 18ab90672bd2b858654f1d1669b686561940532320684f3491d69afeba638ea8
+  - path: src/flag.txt
+    algorithm: sha256
+    value: c93143250d7a610935cfee1de3d2b30efcf977f1cdaf0e20baedbd789b828fc6
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

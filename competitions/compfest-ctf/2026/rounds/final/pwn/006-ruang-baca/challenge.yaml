@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-006
+name: Ruang Baca
+slug: 006-ruang-baca
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/qualifier/ruang-baca
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 79d1d4679ed9cb0f779e5baf720f3b52747375e92fa5f0e9de641dec0e628b11
+  - path: README.md
+    algorithm: sha256
+    value: 00f0f4e80f26b7b613294460491e8556eff53586682e6ece6ade7b45dee85891
+  - path: challenge.yml
+    algorithm: sha256
+    value: ab2efbd7ee384480fb27f16e187f80c2662b872ed03ae9844ad7768d0b277842
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: db6df07720d76617f1454ccf964ed6fdfa38a83807a7e5ebcd893a03655d63a8
+  - path: public/dist-ruang-baca.zip
+    algorithm: sha256
+    value: 212c784673af1c199a45bfebfe06447fa3b99005f3614a889594f0d5a70ae031
+  - path: src/Makefile
+    algorithm: sha256
+    value: a80232adfce6d0b17b772c5bb007d6442540a4c83c45292f7f50cbb856a3b427
+  - path: src/README.md
+    algorithm: sha256
+    value: fe8d5ef55123695d39a525d60d6a623f93e47434bd62dedde8f8fc8aec8a949a
+  - path: src/README.player.md
+    algorithm: sha256
+    value: ad8bbe9d49816c337ec464e7e8845fea98f21c85fc863e2daddc02b5fa6b5a47
+  - path: src/chall
+    algorithm: sha256
+    value: d6b121cb4c35908ec9bde3be9905534ff57a9dea3d1adf1eb46ff98f2184223c
+  - path: src/chall.c
+    algorithm: sha256
+    value: 0d13b59ad70ce2217aa71576b37362f565aad6b98853f6c95fda9237bb09c010
+  - path: src/flag.player.txt
+    algorithm: sha256
+    value: 2d1cdaf5170bc6eb3297c01284f5f4ef1a28f63e41396c25d59ce66a8c5bc532
+  - path: src/flag.txt
+    algorithm: sha256
+    value: dc3f6a0fc9386e3601f8b244ab71cb73007987612315d58369d04cd92614d95d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

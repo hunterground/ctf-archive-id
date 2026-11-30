@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: compfest-2026-final-forensics-003
+name: hacked
+slug: 003-hacked
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: forensics
+original_category: foren
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: foren/qualifier/hacked
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: f654319790b5189d35178a6b3deb972e81daa2c72fddc2052ad7050eee91e25f
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 02ca4f18bdab12826239d134db7dee0758ab615d0b176d0e60331a70c50727e2
+  - path: src/dist.zip
+    algorithm: sha256
+    value: 15c53c5d3ac4fc953d6486784602f568b5000727e0d1a822d53dd2db450fdcee
+  - path: src/public/README.md
+    algorithm: sha256
+    value: 90e10351ef842c29c5479ffadf55d47e48abcdcef3982f1dc58840747bc9e38e
+  - path: src/public/capture.pcapng
+    algorithm: sha256
+    value: 15bd7d0ab05898ad6910bafc8272c434af9d5056d90ab15260087dff00fe69d1
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

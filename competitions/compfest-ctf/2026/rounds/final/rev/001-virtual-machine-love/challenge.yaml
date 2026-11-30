@@ -1,0 +1,100 @@
+schema_version: '1.0'
+id: compfest-2026-final-rev-001
+name: (virtual) machine love
+slug: 001-virtual-machine-love
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: rev
+original_category: rev
+description: so can we wander for a spell
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: rev/grand-final/virtual_machine_love
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 6a66251de63077ba8cea3264e58bf9145fdeb1eb7ed5e992a351c24035467d25
+  - path: disassemble.py
+    algorithm: sha256
+    value: 7fc313b176651d40bd19b44ac31f62c26de96edce22e78ca46e19aa6a570c6d2
+  - path: public/dist-vm-love.zip
+    algorithm: sha256
+    value: 238a10d1181d2736c4da5dcd1c3bef362ecf429dfce9392c9d4e5f309e9ad5ce
+  - path: src/chall/Makefile
+    algorithm: sha256
+    value: fa4c5f2b979a7d9283c1d52e9d09ed1b1e5b4fc4de73c31b7cd5451fa09bd0ba
+  - path: src/chall/api.h
+    algorithm: sha256
+    value: a2982f7342b05da4d718aabe8b7b690083749c6bc53a53e4d07cedcfdddb9feb
+  - path: src/chall/chall
+    algorithm: sha256
+    value: 185a5e7442db3f1170120596a2debf3c70009e1f2dcaf184a8d90cb48a7911d0
+  - path: src/chall/chall.c
+    algorithm: sha256
+    value: 0195e81f2d665ac44cc103bece12e48e47efbd51cd2f4888f0aff5a08df4adea
+  - path: src/chall/vm.ppm
+    algorithm: sha256
+    value: ae8bf8f4bb8f4ef8b96c7b7debd35774903538c62d708363063441925512a103
+  - path: src/gen/Makefile
+    algorithm: sha256
+    value: ec70241fb24ebbb007c01b3c04aa686ebb104b94eff32475a732544f19e0518f
+  - path: src/gen/api.h
+    algorithm: sha256
+    value: a2982f7342b05da4d718aabe8b7b690083749c6bc53a53e4d07cedcfdddb9feb
+  - path: src/gen/flag.bin
+    algorithm: sha256
+    value: af2be8168f3987a88e05f06b935f224bfeed12486f1506a6d0cf21fa818bf993
+  - path: src/gen/gen
+    algorithm: sha256
+    value: e0b33424c2ef855a2b13d62195663a8c3414ab1c04ba5f382e701cab6833004d
+  - path: src/gen/gen.c
+    algorithm: sha256
+    value: fffc49616fe1567f139779b2a9f8b37859671d8a45814a1142700380e7df082c
+  - path: src/gen/vm.png
+    algorithm: sha256
+    value: 9d93d73277a056a1d5cbb994a9ff8150f18ac816e944fe34ca3ec840551ec44c
+  - path: src/gen/vm.ppm
+    algorithm: sha256
+    value: ae8bf8f4bb8f4ef8b96c7b7debd35774903538c62d708363063441925512a103
+  - path: src/gen/vm.txt
+    algorithm: sha256
+    value: aa3eae7dec80e3d1eeefecba0b0c638e53b159e93dd5c27cf4efb951e1ae892f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

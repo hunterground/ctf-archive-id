@@ -1,0 +1,29 @@
+name: "Submission Leak"
+author: "Devan"
+category: Web Exploitation
+
+description: |
+  The Hacker Class submission portal has finally received an API upgrade.
+  Review your work, follow recent activity, and make sure nobody submitted
+  anything they should not have.
+
+  Credentials:
+  Username: player
+  Password: training123
+
+flags:
+  - COMPFEST18{authorization_checks_belong_on_every_object_8f1c2a9d70}
+
+
+value: 500
+type: dynamic
+decay: 20
+minimum: 100
+state: hidden
+
+expose:
+  containerPort: 8000
+  targetPort: 9001
+
+connection_info: "http://{{ IP_SERVER }}:{{ PORT }}"
+

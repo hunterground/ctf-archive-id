@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-blockchain-002
+name: Shattered Safe
+slug: 002-challenge-3-shattered-safe
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: blockchain
+original_category: Blockchain
+description: The ShatteredSafe is a decentralized vault holding 10 ETH of community funds. Users can deposit and withdraw freely. But something is dangerously wrong with the contract.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Ghulam
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Blockchain/challenge-3-shattered-safe
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .DS_Store
+    algorithm: sha256
+    value: c2db072fed0981e318f1d75082d57b2893545c9be05e156c090d76f4a8964dff
+  - path: .env
+    algorithm: sha256
+    value: c542495d2d225b62ceaaa796d3dec40362b5b0f688989e27473824c40ab1e15d
+  - path: Dockerfile
+    algorithm: sha256
+    value: a392c2ee318ce85bed07bae177cd7ef7c8ffef28302d4b5b4e587bff0a98dac7
+  - path: challenge-3-shattered-safe.md
+    algorithm: sha256
+    value: d34b0c4424c504f1860cc184b7cc70afbb188890382168256648df782837fd24
+  - path: challenge.yml
+    algorithm: sha256
+    value: cdbf69f8c5f50ce648f46bc911a79d0382079719d8bc08149716b85289170618
+  - path: contracts/Setup.sol
+    algorithm: sha256
+    value: efddda966cc40222ed073aa03b3fc10b6d22fd3e1bc38bac227dd6cc14ca12ee
+  - path: contracts/ShatteredSafe.sol
+    algorithm: sha256
+    value: 85f47073e9a6e659bca5aee6183446f457d52d66e3945a399f3596697dbc72e2
+  - path: deploy/chal.py
+    algorithm: sha256
+    value: dc317c776fa40c2bc269df6032e545987c79489e86cd8762f9a0a8fb28e4541e
+  - path: deploy/requirements.txt
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 822c8c5ec947cc72826fd570a6f2631c4c3dddff2641d7739b5aa8f1255084e3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

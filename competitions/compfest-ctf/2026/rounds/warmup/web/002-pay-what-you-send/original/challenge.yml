@@ -1,0 +1,30 @@
+name: "Pay What You Send"
+author: "Devan"
+category: Web Exploitation
+
+description: |
+  The Hacker Class merchandise store has introduced a streamlined checkout API.
+  Your account starts with a small training balance, but the collector pin is
+  far beyond your budget.
+
+  Credentials:
+  Username: player
+  Password: training123
+
+  http://{{ IP_SERVER }}:{{ PORT }}
+
+flags:
+  - COMPFEST18{the_server_sets_the_price_31b6e0c4fa}
+
+files:
+  - public/pay-what-you-send.zip
+
+value: 500
+type: dynamic
+decay: 20
+minimum: 100
+state: hidden
+
+expose:
+  containerPort: 8000
+  targetPort: 9002

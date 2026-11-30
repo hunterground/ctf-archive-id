@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-008
+name: cetakf
+slug: 008-cetakf
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/tie-breaker/cetakf
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 9c3fb53adafebc7f40a300c3a0787f3d30e7ea7254ff0384406f4a17c6e191f4
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: a61e7bee9cf2dfedc934452e5a784c8a8969aa10226e4c3955538d50aca4f8f0
+  - path: public/README.md
+    algorithm: sha256
+    value: 53f7ab405410537f7f119f0ff03eb61d0a53ff2ef2885c4f7ee120a5ca599596
+  - path: public/dist-cetakf.zip
+    algorithm: sha256
+    value: 49ef6aa30f81f14cb56a6ae56ed6c6233a18ba21c80b07f412788ca599974907
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: 3d1f9ee0377ace65a6fd8acc4271bf2cda2fa49196f880802d81e66b2e9075ab
+  - path: src/Dockerfile.build
+    algorithm: sha256
+    value: f0d5717e20e5f02402006fed6e45d9f5def2876e7868804580e119b20e8540e4
+  - path: src/Makefile
+    algorithm: sha256
+    value: 321779089ce462233a1680f11738025ec65dea482a9aaa83c7900444b6989e54
+  - path: src/chall
+    algorithm: sha256
+    value: 9382097c9378e978b2f32f1bbf1a32fb55035a7e9afcd801e9f105e06ce21dcf
+  - path: src/chall.c
+    algorithm: sha256
+    value: 28c812470858d8a3ce6169178f6ba85c1022fe7c9c6acc111e9c50dd0bb9ca15
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 31b0d618d46b6e768140e8f89f2d447238bdd7d97ec17696860ef67f5458c50d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

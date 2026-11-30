@@ -1,0 +1,541 @@
+schema_version: '1.0'
+id: compfest-2026-qualification-rev-002
+name: IT'S ME, BURHAN!
+slug: 002-its-me-burhan
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse Engineering
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: demtcsre
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-quals-challenges-public
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/quals-challenges-public
+  commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+  original_path: Reverse-Engineering/its-me-burhan
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 91a57fbdff3cb0025979ad3a8ab669df056b7bc745f0bc0771497e4e97595de3
+  - path: README.md
+    algorithm: sha256
+    value: fa77e5f19d88bfbc105c8dc0a69203bf120d706c53578da384c72e69a03ed149
+  - path: challenge.yml
+    algorithm: sha256
+    value: b4b45dcb7c44e880b34057a69d6f9d117fc8a445910b41131ac18d9177c05ac6
+  - path: public/burhanquest.jar
+    algorithm: sha256
+    value: cb06a904ac2caddb0d4c5118d887dc0613895a0749512d4952c1d2dc1efac68b
+  - path: src/Main.java
+    algorithm: sha256
+    value: ec94802e77669ca173ca309b3b4c4dc5b620234e9a6872abc07f9771bae4fb51
+  - path: src/README.md
+    algorithm: sha256
+    value: 85a940cae931218eda7d2a92c7b75c0c4a68d2ddad746d5fcdf9c7f23876d590
+  - path: src/dist/burhanquest-obf.jar
+    algorithm: sha256
+    value: cb06a904ac2caddb0d4c5118d887dc0613895a0749512d4952c1d2dc1efac68b
+  - path: src/dist/burhanquest.jar
+    algorithm: sha256
+    value: 5633617fc75cc8e7dcffd5e3d5445084dc0ce3884f13149328d36a03c985c557
+  - path: src/dprotect.jar
+    algorithm: sha256
+    value: 69720cb466452f11bd17f2467eeb2d5cfdf8ba58fcfb6397cc6d86c7f6a4a166
+  - path: src/dprotect.pro
+    algorithm: sha256
+    value: f2a03612c1d869cb01d7d806e5f125285a83fc9bb40968afd95251de1aac6f96
+  - path: src/entities/Admin.java
+    algorithm: sha256
+    value: a8cf55ffb84a1ef28542a5660da4661438c8a16bdc72394e9e6870bc00636a43
+  - path: src/entities/User.java
+    algorithm: sha256
+    value: 6af133fe53f45989ec1f379f71d0f218ae1739a762a1f6c96e34db085d9fea3f
+  - path: src/entities/Wanderer.java
+    algorithm: sha256
+    value: 7baa1a56d0face407c91c74a5eab13b4a1d95f4503299cb3f19d267b95351525
+  - path: src/entities/interfaces/Combatant.java
+    algorithm: sha256
+    value: ad66fdbf10896ab280c4308377a3455060ca3d57933684be32e8af02e9f5584d
+  - path: src/entities/monster/Monster.java
+    algorithm: sha256
+    value: 5a919c031d2ea5ed3cc4e869e2f4481f4ae6e58d936e30b4a84802142f9473ea
+  - path: src/entities/roles/Assassin.java
+    algorithm: sha256
+    value: 2356f19790e90b7c4b6525f164457c56bc34d17d7d56b2e6544a675a0c3edc1f
+  - path: src/entities/roles/Fighter.java
+    algorithm: sha256
+    value: 65a8ca91bb6c605f90c6d87ced22197cd227476903388c285e40414ec41c4a29
+  - path: src/entities/roles/Mage.java
+    algorithm: sha256
+    value: 46e3fc649ccf18d2ab40e302cb81bcedee1d6152df589de5cffc5d33453acb02
+  - path: src/entities/roles/Support.java
+    algorithm: sha256
+    value: 68ecd9ab229fdae3a72adf69a6bddfa1190a9dec26ec6b955efe557bf1765941
+  - path: src/entities/roles/Tank.java
+    algorithm: sha256
+    value: 9871f5a82aec8bda509898fa5f24c3b30d5b41b7b137209783c5000a18558ed6
+  - path: src/exception/BurhanQuestException.java
+    algorithm: sha256
+    value: 7fd66a4a0956cda6db6c0280e202babcc32250fa1037cb769066ad57035083bd
+  - path: src/exception/DataFileException.java
+    algorithm: sha256
+    value: 73e7a7c45a344c005c045ee2e3bbffc3cd575a751a5d5ceccef17cd047edbbff
+  - path: src/exception/DuplicateWandererException.java
+    algorithm: sha256
+    value: ae0c945797b8b56161a1224f95aa50fbde9a1544e0b24d96bbf8610a553b1184
+  - path: src/exception/InsufficientLevelException.java
+    algorithm: sha256
+    value: d941fd53d000443ac206ea016cb9db3779d85972c518d028cfb3f4a1d10dbb1a
+  - path: src/exception/InvalidFileTypeException.java
+    algorithm: sha256
+    value: dc42683cab0c1f3de5a5f1dcc4d3be8fd7f71ce5969bb955cfaee921da37bc90
+  - path: src/exception/InvalidFormatException.java
+    algorithm: sha256
+    value: 66ca4b73fb62888e61e05b96c97f4ff4bf9d23aa06a156db3417e8f5a8c36510
+  - path: src/infra/build_player_artifact.sh
+    algorithm: sha256
+    value: de7e33033f71f7ba72d687e38708661899b376fe1f4fb0a49cf6a808db51153f
+  - path: src/infra/entrypoint.sh
+    algorithm: sha256
+    value: 6c9c5d4e16175a2fe813bd8917104ab192b40977db7803468e87808a032ded98
+  - path: src/infra/run_instance.sh
+    algorithm: sha256
+    value: 15a5046f6078fd67e59ae76fc2a0fc20a120d125a016787a8ee8c7546e27928c
+  - path: src/lib/hamcrest-core-1.3.jar
+    algorithm: sha256
+    value: 66fdef91e9739348df7a096aa384a5685f4e875584cce89386a7a47251c4d8e9
+  - path: src/lib/junit-4.13.2.jar
+    algorithm: sha256
+    value: 8e495b634469d64fb8acfa3495a065cbacc8a0fff55ce1e31007be4c16dc57d3
+  - path: src/out/Main.class
+    algorithm: sha256
+    value: d25d9ff7e83b53b5794d57ac05d39cfd87311729be9d57732b81ac772d99c06c
+  - path: src/out/entities/Admin.class
+    algorithm: sha256
+    value: 1d3762abfb0c88e79fb5805a4d0c18325296e38ac3fa192cc8256f51c54f8e3e
+  - path: src/out/entities/User.class
+    algorithm: sha256
+    value: 009312ef648934c5165773d2f085ecbaa007e6bb3fc17daea5657bad5a5de3da
+  - path: src/out/entities/Wanderer.class
+    algorithm: sha256
+    value: 8e2bd51a8b15b9455f6591c6967ac7172856b62101494d1f6bceb3845ad149a6
+  - path: src/out/entities/interfaces/Combatant.class
+    algorithm: sha256
+    value: 7ff1853073df8aaea9a188ec475fd77a7daf79458aaf63f9dfeb5c3673a83ab5
+  - path: src/out/entities/monster/Monster.class
+    algorithm: sha256
+    value: e8b27f43a77261c1f431a2bffc8e16292d02ec8d6d5f673bb158823120a451b8
+  - path: src/out/entities/roles/Assassin.class
+    algorithm: sha256
+    value: 7fc9d414526c8cd67e8334afee5d040b93f164971bb047f05e8ba22ada734e4f
+  - path: src/out/entities/roles/Fighter.class
+    algorithm: sha256
+    value: f7e3d7b30fb9dad542ae8e78d9712fe4985755f377bc131b694efb9046d09345
+  - path: src/out/entities/roles/Mage.class
+    algorithm: sha256
+    value: 7995606541ec3ec3e205480fdad556abf05ad944e6c5ce25c07e96965b7bf047
+  - path: src/out/entities/roles/Support.class
+    algorithm: sha256
+    value: 6cb6fdaf8eff42bfb658e111bb698ea8b493d8ff2b670f2e11d33e1e18df727c
+  - path: src/out/entities/roles/Tank.class
+    algorithm: sha256
+    value: 4a99c3233f1e3b3ec4c69a6de37f3b2783aae0a3c4c1a0647edb1f25a61c1536
+  - path: src/out/exception/BurhanQuestException.class
+    algorithm: sha256
+    value: 90a92216648f7bfc9f9536c0e54aa1ff38a9569a6660c23ea246e0cbf96a29ad
+  - path: src/out/exception/DataFileException.class
+    algorithm: sha256
+    value: 2264cb3f88bfc60f3868b3bbc714c7e73fd02a4f0c516e8790ba03ddf5fadc82
+  - path: src/out/exception/DuplicateWandererException.class
+    algorithm: sha256
+    value: 135ec55416c10f96f365449ca148ecb7141716cb049fda04dc622ff204c936cc
+  - path: src/out/exception/InsufficientLevelException.class
+    algorithm: sha256
+    value: 60609360a736b32fe418fd085b60f1353180eeb9d97a03dc8a8658b6b61c0627
+  - path: src/out/exception/InvalidFileTypeException.class
+    algorithm: sha256
+    value: 696078fc15ed4caa628b1fc7b1352c1ed4de6fdcd03d749adf27cc0b8d399393
+  - path: src/out/exception/InvalidFormatException.class
+    algorithm: sha256
+    value: b8cc5ae82879f197d526cb1b7c9e999625fc845de829f7514345bf5dea1d0be7
+  - path: src/out/quests/BountyQuest.class
+    algorithm: sha256
+    value: 39fcfb31af55e6e6c0c8d9184b64363f347cf79941a80102c8be783158d9b3e8
+  - path: src/out/quests/DailyQuest.class
+    algorithm: sha256
+    value: 88f799dd9a0bd76e630dc2118a99d2ca8fef3c7c448ec0d9e76d61c6b9f200ce
+  - path: src/out/quests/Quest.class
+    algorithm: sha256
+    value: bbf27b9af7b0b84d03b9534710038e65ee6a505e7a252b721e551e3b6a548c6d
+  - path: src/out/quests/RegularQuest.class
+    algorithm: sha256
+    value: 9860f826623bf79378c5986ade5d18af0979acbc370812bbafc27c8a054106d5
+  - path: src/out/quests/enums/Difficulty.class
+    algorithm: sha256
+    value: 2d20d68818a1ed44a7dd32649fb76e01a086e90fb498d8263980b7bebbf922db
+  - path: src/out/quests/enums/QuestStatus.class
+    algorithm: sha256
+    value: 89c927801548564ce027dd53be388a7251ca9823d0bfb6511cf1f7cfcacd91e1
+  - path: src/out/quests/interfaces/Completable.class
+    algorithm: sha256
+    value: 9cb7eec00172d5766150fea6366aa8a1bc5c5f3ed682df8941b24be126bf60b8
+  - path: src/out/quests/interfaces/Repeatable.class
+    algorithm: sha256
+    value: 3158761fa1105af9ab67b4e701f0e3cb916c0a924b235fcf1562e1cc402991b5
+  - path: src/out/quests/interfaces/Rewardable.class
+    algorithm: sha256
+    value: 192c76d11eab58b4e022caa50438e960ae5feee021e707a81a367453996d3b23
+  - path: src/out/repository/GameRepository.class
+    algorithm: sha256
+    value: 6e54333167bc980335af4463c37588246b8bbd01d492be7d264979ba3c7e3151
+  - path: src/out/seal/InstanceBootstrap.class
+    algorithm: sha256
+    value: 3af7146750dbce649af90886680c36d6e32be48dace749883f0a929babaaddab
+  - path: src/out/seal/InstanceConfig$MonsterSpec.class
+    algorithm: sha256
+    value: 3d3222ebce48670f3e9500322a636645250071514f4b091ffb47c81561d036e7
+  - path: src/out/seal/InstanceConfig$QuestSpec.class
+    algorithm: sha256
+    value: 9d06cad3254ba8e6b9438ea776dd70fe19360bff89e6196261961813b76802c8
+  - path: src/out/seal/InstanceConfig.class
+    algorithm: sha256
+    value: 1d82d6965d6294a405d50157b5c812ad4d0ce05794f2c3212c116f88c1bf4f03
+  - path: src/out/seal/SealedAdmin.class
+    algorithm: sha256
+    value: 8fd9e408fa235e142ea9f387685627101e0143caf5d8b66bf167bd3f76e80795
+  - path: src/out/seal/SeedRng.class
+    algorithm: sha256
+    value: 0a58b29524b7094118d29579328f1ecc0119f36e3e1f84b99f43b72fe5e7d9d9
+  - path: src/out/services/AuthService.class
+    algorithm: sha256
+    value: a1f8e712b08fc0596ccefb74c08f40c995175471c805a938f603b6e3202a8eb0
+  - path: src/out/services/BattleManager.class
+    algorithm: sha256
+    value: ef60bfa92293a2d33018afd8e6e23dffbb59df49403db9276ffdfd8f87b5731a
+  - path: src/out/services/GameDayService.class
+    algorithm: sha256
+    value: a2726b0bf45a6bcd3a2717775e4a0ca15c4fc0da58033bbfa8803ab8be6a3fcf
+  - path: src/out/services/GameManager.class
+    algorithm: sha256
+    value: c9722ede53948dd9a4f31b7394f493bdd6b36080d5019fff3114d736bd42b675
+  - path: src/out/services/MonsterService.class
+    algorithm: sha256
+    value: 899268e7e3ef7d1bd032d6d32beda4eabed53bbe460abcf2c5a3859cc558106c
+  - path: src/out/services/QuestService.class
+    algorithm: sha256
+    value: 7d6469504198c2b39e469997e0bdfda16e005b67152f3d9c4f6596524bba9177
+  - path: src/out/services/WandererService.class
+    algorithm: sha256
+    value: 329a7895856580a159b7049c47e0fbbb6b0b6306f01cdfd0e3298e7dd9555e7f
+  - path: src/out/utils/BurhanLogger.class
+    algorithm: sha256
+    value: a6977451381c1acbfd976aa103cac9859fce09f55ea2fe3087cc5f2805645595
+  - path: src/out/utils/ConsoleTablePrinter.class
+    algorithm: sha256
+    value: 98dec6aefa6316762c2614ed2924f8215a33ee557c01ae26ef95fab648305457
+  - path: src/out/utils/CsvFieldCodec.class
+    algorithm: sha256
+    value: 6fc2ed829f6000437f1241dc7ca0e8c20458f82f8c6c33c864adde272af4859f
+  - path: src/out/utils/DataFileReader.class
+    algorithm: sha256
+    value: c81b65e558e2ffd2c813f93dc169bcf170b01cc38f874049a6aa16e72f70cfe1
+  - path: src/out/utils/DataFileWriter.class
+    algorithm: sha256
+    value: 6fa43f9f9199fc49178074d1f49551953a32d32037982137727a9788000f0b7f
+  - path: src/out/utils/ReportExporter.class
+    algorithm: sha256
+    value: 0a086ccf1a99f528d3c4484d022e6ffddbc68c3b9a897037b3c1b6bad74e8ec5
+  - path: src/out/utils/ReportGenerator.class
+    algorithm: sha256
+    value: 74692216218405393a1f2cf02797b97dfe3744cf23d4d861f18ef83369836da4
+  - path: src/out/utils/ReportImporter$CsvTable.class
+    algorithm: sha256
+    value: 2312d91d8e75ef656fdd54c9cfdde1592504f10b70a090c49794cd805090badd
+  - path: src/out/utils/ReportImporter$ImportActionException.class
+    algorithm: sha256
+    value: de85a03170f2ee31d88ac20e8df3e9b6b5d70aabda839a7b4c79dfa81b3bd8ec
+  - path: src/out/utils/ReportImporter$QuestImportRow.class
+    algorithm: sha256
+    value: 0d95393c576fa4e096a04368b2c876ba60d959ee5cad29db770ef789c5adb94f
+  - path: src/out/utils/ReportImporter$WandererImportRow.class
+    algorithm: sha256
+    value: a9a1a53173d6a658a4b3d336e5aee7d7981729d833dbdd5733e8e418bbecd742
+  - path: src/out/utils/ReportImporter.class
+    algorithm: sha256
+    value: 3255e3251bc1cc6b904f36a57916d046c431b4cc31140a0c3b23e7eb21ecf3e9
+  - path: src/out/utils/WandererExporter.class
+    algorithm: sha256
+    value: 33fe8f44bad17342eaf2bac9c45471e7582644a69512f83292daabe81ee69fd2
+  - path: src/out/utils/enums/AdminIOCsvMode.class
+    algorithm: sha256
+    value: 9fdc00ee08cd756099ecb253081e605732157bb9a47bc1bbdbb4f382853fbd4f
+  - path: src/out/utils/enums/DataFileWriterMode.class
+    algorithm: sha256
+    value: 658173acbb924abfcb8f42c6f52321ef670514d427a7b84ad154133d29737473
+  - path: src/out/utils/enums/LogCategory.class
+    algorithm: sha256
+    value: 025f74e2372e2be37347fb86a8e651f43eee3e4516daafaace8340b0aa13e9c2
+  - path: src/out/utils/interfaces/DataExportable.class
+    algorithm: sha256
+    value: 2e90b720a99a5097c5372d7d02f5ed7f2f552c94a5aec70299f1806e9c5ed98c
+  - path: src/out/utils/interfaces/DataImportable.class
+    algorithm: sha256
+    value: c26fd41f0f18fb256783fc4a32e583381e31e8e1db7a00e4fa7c1a6f74691d55
+  - path: src/quests/BountyQuest.java
+    algorithm: sha256
+    value: f6cf96779d1569889c17dad1a7fd0d4e4c3abf1d214c1d23bd56bc32e225fda4
+  - path: src/quests/DailyQuest.java
+    algorithm: sha256
+    value: 8f5685468e9a4e80f41582cd6d616e05db1548aa7d0517ac609c246ab31ae9ef
+  - path: src/quests/Quest.java
+    algorithm: sha256
+    value: 41d3dd7c752fea5e08f6680d44010e3208f0bd6682d94d51adda64c73c488264
+  - path: src/quests/RegularQuest.java
+    algorithm: sha256
+    value: 493d06f02c0f379418df44523386693506e1dfa7ab98038d3cb77937835648a7
+  - path: src/quests/enums/Difficulty.java
+    algorithm: sha256
+    value: e93e2148b869b47d82b85d107e677bd2152625ab7b54550140238a9ba53fdf55
+  - path: src/quests/enums/QuestStatus.java
+    algorithm: sha256
+    value: 9c86918538b40864315b1a3e67c9450080047172aeb9952ef115b9459152f0bd
+  - path: src/quests/interfaces/Completable.java
+    algorithm: sha256
+    value: ed59f8d292fcee753cf94d01f4c4fee48d7aa2a329dd3e811e035b6e678d0b40
+  - path: src/quests/interfaces/Repeatable.java
+    algorithm: sha256
+    value: 30c35516e54793b5537faf0edd0c1a0ce52df7e5d571d76003f82eed0b16bac2
+  - path: src/quests/interfaces/Rewardable.java
+    algorithm: sha256
+    value: 218a8ea1f1a8a1a1beeb1bf52cba0a8e3a0db13b39a6404d17942016f807395c
+  - path: src/quests_import_true.csv
+    algorithm: sha256
+    value: 947efe403421e949e2ee1d0886c53d527bd883f57eb5d8632efc265aa0268fc7
+  - path: src/repository/GameRepository.java
+    algorithm: sha256
+    value: f161875fc2c4c3a2ccf7821acff3f9b3dec3a433ca5dd61c570fe845ae5da882
+  - path: src/seal/InstanceBootstrap.java
+    algorithm: sha256
+    value: 1580f586c62c877e25766d949b5acf5d3e781b5624857316c47658e347fbd105
+  - path: src/seal/InstanceConfig.java
+    algorithm: sha256
+    value: 77534c6b74a18807f6f72ffc52f62643eb50609aa70d3496dd85b8762bff2a88
+  - path: src/seal/SealedAdmin.java
+    algorithm: sha256
+    value: b4758a83cfd9c775e1b0df1974afb802afd0819897f9425c3856c74a35f50b06
+  - path: src/seal/SeedRng.java
+    algorithm: sha256
+    value: 80f8bc26179d02e60459a42f9b39bc6eebb9deec19be2f9cc57ef7b7a08a5a53
+  - path: src/services/AuthService.java
+    algorithm: sha256
+    value: 6673ab6b6ebcd15a95d8162807550a7b38281da1da03e968ee234dc0c465300a
+  - path: src/services/BattleManager.java
+    algorithm: sha256
+    value: 0a1fb534be89e7eda372f16a6e32e5962dbe8de70a46f5d03ec36cb17ab13f86
+  - path: src/services/GameDayService.java
+    algorithm: sha256
+    value: c5962de4e1fca65563010c8b4bf597f9d10a50a1388d06bcbc7b6ac2f5efd8ea
+  - path: src/services/GameManager.java
+    algorithm: sha256
+    value: 2930854d4f8629669b7025a405532f585c5ec63c61fc2f2d3e49f79ccd191924
+  - path: src/services/MonsterService.java
+    algorithm: sha256
+    value: dfd5a52a48befe63c20c66501a4bc70bd86b5062ecc1c41741c7ef2ba88e4f9e
+  - path: src/services/QuestService.java
+    algorithm: sha256
+    value: a355acabe4d222546146b9afca70acaf7b57fad0d831f5e6f0b791f7a3d512c3
+  - path: src/services/WandererService.java
+    algorithm: sha256
+    value: d05a63f2e852677f9b0ed876bcf0019393a233494052eb5014e8195cbe0f6316
+  - path: src/test/ActorNameTest.java
+    algorithm: sha256
+    value: 61a17ef8b47f9313c13347626aacb2296fd12ae7f0a32736461fc1cb72934446
+  - path: src/test/LoggerTestHelper.java
+    algorithm: sha256
+    value: 78f2e1e1789c4350137cd7b92b646e340e8f4b693e01aaedf5fe39e3749c6c4e
+  - path: src/test/entities/AdminTest.java
+    algorithm: sha256
+    value: 14763bec8ce164f2c808139b66ae9f5e8e710bad819d42c39307dcbdc6f56d94
+  - path: src/test/entities/MonsterTest.java
+    algorithm: sha256
+    value: d2fa8d48e73f922a0e20d4c905e40a043ba381f44a6c536c76b5f41e4e1b0aa1
+  - path: src/test/entities/WandererTest.java
+    algorithm: sha256
+    value: 9698c1e66f69f6bffc09288d1dd60d7f362536409797d876adab74d8e61bce26
+  - path: src/test/entities/monster/MonsterTest.java
+    algorithm: sha256
+    value: 1835f628eac6bc2b255d8978d9dd1534bb0b57aeeecb8cf0218679169d9a1a8d
+  - path: src/test/entities/roles/AssassinTest.java
+    algorithm: sha256
+    value: 28c901df3cda68691701add886440adcdbf333cb5da8386750b5f21a6eca0aed
+  - path: src/test/entities/roles/FighterTest.java
+    algorithm: sha256
+    value: 115203135cb404bac7197b25c03744c2dde8f7965bfb0b58f0e1c3b080d01254
+  - path: src/test/entities/roles/MageTest.java
+    algorithm: sha256
+    value: 98717a3dde184599e103952ba1dedb3c621bae06961538c60603345e1eda6779
+  - path: src/test/entities/roles/MonsterTest.java
+    algorithm: sha256
+    value: 8d7cf418564f6cff6e4d0f28de53a88d9ac11732776c8a321ba4c7c10bad4dde
+  - path: src/test/entities/roles/SupportTest.java
+    algorithm: sha256
+    value: c8b9f46e7ca9230bec9b1ec5b0f8dad58ba5b333e36389fd8e626039e97de48d
+  - path: src/test/entities/roles/TankTest.java
+    algorithm: sha256
+    value: 94565cc53e2f455596295227a750b1542236af1061c008a55b2a1053fe099c29
+  - path: src/test/exception/BurhanQuestExceptionTest.java
+    algorithm: sha256
+    value: 7d4941ada8ba11675d394d254933f78f7bf57541f052c24851c5a509a154b9ed
+  - path: src/test/exception/DuplicateWandererExceptionTest.java
+    algorithm: sha256
+    value: ea2207065d436b9d9f5c7faa17117d9543a6a4cc2dcfb1cff7e6d1aba7333365
+  - path: src/test/exception/InsufficientLevelExceptionTest.java
+    algorithm: sha256
+    value: 24e271ec8541f9131631b75a26e0a07a56bb81cbcd792304eccb1b4534a45ea3
+  - path: src/test/exception/InvalidFileTypeExceptionTest.java
+    algorithm: sha256
+    value: c587729e6a1d76ba7e2cdea97fc1b647024453d64a829e2adeb261dfdc5b4675
+  - path: src/test/exception/InvalidFormatExceptionTest.java
+    algorithm: sha256
+    value: 280862d4dd874b4099eff471f0ded8540706b9da8650debae41956388faa07f0
+  - path: src/test/quests/BountyQuestTest.java
+    algorithm: sha256
+    value: 2631a81ad67ee637e63359a980902c8e0ee0b915ace51979044cb999b1fbe43b
+  - path: src/test/quests/DailyQuestTest.java
+    algorithm: sha256
+    value: 009f5aaea79c4064dde19777f992767897a1fc564f14e01629732906eb2ca535
+  - path: src/test/quests/RegularQuestTest.java
+    algorithm: sha256
+    value: 91af1e09b43eb31659e1e33b24f8b6bfc0c8a929a2dcd2f2611feed661325fd1
+  - path: src/test/quests/enums/DifficultyTest.java
+    algorithm: sha256
+    value: 05a3748ca311a703c5bed38fe5f628bd112307872d68d9eb48ebc905303c3f06
+  - path: src/test/quests/enums/QuestStatusTest.java
+    algorithm: sha256
+    value: a1bfa29200bb5fe5fb3628a4517be952bf9e599ca9f910e49b21ac50675a11c8
+  - path: src/test/repository/GameRepositoryTest.java
+    algorithm: sha256
+    value: f5b3cf42ce449eaf34e67cbab4ae15af71b886e74f758fde78e31ac18ebc3a58
+  - path: src/test/services/AuthServiceTest.java
+    algorithm: sha256
+    value: cafacfc26dbd1979b7bb349546169ae0c9b67d0fa0e796429cd73d4d0a29780d
+  - path: src/test/services/GameDayServiceTest.java
+    algorithm: sha256
+    value: ba4cf24b19320880b564deeaa9fedd327ec2143b872562c923e0dac9a4c16d5c
+  - path: src/test/services/GameManagerLoggingTest.java
+    algorithm: sha256
+    value: f7df745d3975a7e216e62abb6a733fdb4e3beff9258bf7544731c32e156f41f3
+  - path: src/test/services/GameManagerTest.java
+    algorithm: sha256
+    value: 5af9fb29f6aba5987abeccbe73aa5c7c5fd2bc4320d7c2a26066d047d2f8f9ba
+  - path: src/test/services/MonsterServiceTest.java
+    algorithm: sha256
+    value: cee9a429b8d8a6965723091ff6befae2db92b9230c3a08228c694026fedcc533
+  - path: src/test/services/QuestServiceTest.java
+    algorithm: sha256
+    value: bbe88a6b3cf25395339964e04ed8258362e2f68a2336cdd956b5b6868a21bc36
+  - path: src/test/services/UniqueSkillLoggingTest.java
+    algorithm: sha256
+    value: 98fe9e419a60a5951a6e91e4579033cd736eb3ca14d81c39dd24a0586c26075d
+  - path: src/test/services/WandererServiceTest.java
+    algorithm: sha256
+    value: 963df82a16440f0e8b39b3efa5abdf509f86ede622a45d79922e36d7b0c6bffc
+  - path: src/test/utils/BurhanLoggerTest.java
+    algorithm: sha256
+    value: 713c9a4b5f0116846c51d561f2650690a9cad790d938997198032a11dd752b19
+  - path: src/test/utils/DataFileReaderTest.java
+    algorithm: sha256
+    value: bbb4caa644611af765d8dcbb01eaeb5425b58a55dfdd79e56780df8f14f066bc
+  - path: src/test/utils/DataFileWriterTest.java
+    algorithm: sha256
+    value: febbc67af075bfd98593cb44b663afadc8e64a554b6ef200153f0de30f1d2d1c
+  - path: src/test/utils/ReportGeneratorTest.java
+    algorithm: sha256
+    value: 53a4ce8050c698d0877bc477dc48c55e0051031e8d18c484cfc666803ed52be8
+  - path: src/test/utils/WandererExporterTest.java
+    algorithm: sha256
+    value: 0665d997c1718d180bdaf9264bbb556655b70989be2789f0efe36274c543d9ba
+  - path: src/tools/author_oracle.py
+    algorithm: sha256
+    value: 8a0ff9bdbd72d9086ede0428c7af8565a67b0fe4b53905800999c7dbf2ef9bc1
+  - path: src/utils/BurhanLogger.java
+    algorithm: sha256
+    value: 2fd93e9493343ae40f0b1328e5e6dcf709f2920ea326869071b392b93d9087be
+  - path: src/utils/ConsoleTablePrinter.java
+    algorithm: sha256
+    value: b01114c023f06adcfd95695c6d10833214df5713a68bb794ad042650ce358377
+  - path: src/utils/CsvFieldCodec.java
+    algorithm: sha256
+    value: d73877681befec0cf521d9d04a58f0760b160cf6f676f58bbb3daf00e2001bbd
+  - path: src/utils/DataFileReader.java
+    algorithm: sha256
+    value: 112fdd830d9d3ad358835fdf14beae72779850a61dc3413c2dc7db84ff5fe67f
+  - path: src/utils/DataFileWriter.java
+    algorithm: sha256
+    value: 638344db35008744670096efebadbcf7a51ff3362045d01c70c106194688c6e5
+  - path: src/utils/ReportExporter.java
+    algorithm: sha256
+    value: 62f3032efae54dd878658f75fe3df3de99ab39aa4cd0886a1b1cd5215fb1c12c
+  - path: src/utils/ReportGenerator.java
+    algorithm: sha256
+    value: 5b98fba3a04bf9b7dbcb3bfc70bdd2161cae3010b16089f3af1626e25f7707df
+  - path: src/utils/ReportImporter.java
+    algorithm: sha256
+    value: 97ea99c33fc599b067fe53c326e3a85e9e3eecd382d21763fe5a0fda86cc731c
+  - path: src/utils/WandererExporter.java
+    algorithm: sha256
+    value: 8554976ea12e66dc3d7ba6eec09f44185dfc86490e338b8fe214599fa7887e60
+  - path: src/utils/enums/AdminIOCsvMode.java
+    algorithm: sha256
+    value: c2420bc28b2b15c112d4548e1a7e6fc9bfc02423dc4dc122bbb73ffd2b89f0d8
+  - path: src/utils/enums/DataFileWriterMode.java
+    algorithm: sha256
+    value: 49e20e9a4678495abddbbc94e7d399fb50c50294661721430c6d6152027902aa
+  - path: src/utils/enums/LogCategory.java
+    algorithm: sha256
+    value: 475233a729611a1a5a34fda4191d8f567d5480143b9df1ebe94aa435f60599d4
+  - path: src/utils/interfaces/DataExportable.java
+    algorithm: sha256
+    value: 3ced13c24d91d61a77cb975ddaa413a2b5e7f9f04a98fa38ffdd64078d6eb6e9
+  - path: src/utils/interfaces/DataImportable.java
+    algorithm: sha256
+    value: 272140af947e5407ade9f3a03b386db633e50e29bdb7b05e4b098cb50ef7d543
+  - path: src/wanderers_import_true_frieren.csv
+    algorithm: sha256
+    value: 05e17165bf1f21c08942414d982b5da4257cda582baf89c4111aa694301c1345
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/quals-challenges-public
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

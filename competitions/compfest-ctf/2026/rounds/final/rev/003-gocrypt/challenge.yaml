@@ -1,0 +1,82 @@
+schema_version: '1.0'
+id: compfest-2026-final-rev-003
+name: gocrypt
+slug: 003-gocrypt
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: kannrisha
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: rev/qualifier/gocrypt
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 9115bf3a8be0ad005df9d750f0d92fc3e64e1e8bcf3ddfd3dd6051eccb94ff75
+  - path: public/README.md
+    algorithm: sha256
+    value: 47ed427aa1e2491b82854852fa4fe4be26c0344aee8a290da5d67d9b6c7059df
+  - path: public/chall
+    algorithm: sha256
+    value: f6ffb51e4d7f1343bd961073fa4a9e738dc6d64b7eb2a98e1afd001151b4d7e9
+  - path: public/dist-gocrypt.zip
+    algorithm: sha256
+    value: 17fdacb53b47f9a8405d335e2e46673d0187cf30e611bf04fce54b8d1ed47fe7
+  - path: public/flag.enc
+    algorithm: sha256
+    value: d4b9f33cdc90110123aa98e9edafca4ed1361c05b3769561d7dce22882d095eb
+  - path: src/Makefile
+    algorithm: sha256
+    value: 4e833cc9c346db8e2b8fbf5d14360bbc77a95525069169556f4275fa9022545a
+  - path: src/chall
+    algorithm: sha256
+    value: f6ffb51e4d7f1343bd961073fa4a9e738dc6d64b7eb2a98e1afd001151b4d7e9
+  - path: src/chall.go
+    algorithm: sha256
+    value: 2b24e1454e5988808f26570169dfa32cd9e6f0b64945ce62ca78b2ad3c7f2af3
+  - path: src/flag.enc
+    algorithm: sha256
+    value: d4b9f33cdc90110123aa98e9edafca4ed1361c05b3769561d7dce22882d095eb
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 74850bcefc138f3884ceb84255b032557c6801ce589fa9893a2f449cc6399676
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

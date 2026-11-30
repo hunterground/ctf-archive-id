@@ -1,0 +1,12 @@
+services:
+    unsafe-bank:
+      build: .
+      ports:
+        - 4200:8080
+      container_name: unsafe-bank
+      restart: on-failure
+      deploy:
+        resources:
+          limits:
+            cpus: '0.25'
+            memory: 256M

@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: compfest-2026-final-rev-008
+name: Simple Rev
+slug: 008-simple-rev
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: rev
+original_category: rev
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: rev/tie-breaker/simple-rev
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 34eb4b577f7348befe5c0a653fba7a6a4aa6cfec3e19a13bb8053d49903149c3
+  - path: public/dist-simple-rev.zip
+    algorithm: sha256
+    value: d4003d7be179e84d1b26ee55d8bb323ce5b7328e091f7a65922fbf35e0c70f28
+  - path: src/Makefile
+    algorithm: sha256
+    value: 4d06d86f7ebc345a1c1de03a7124bf263d086553be35566463c76e10a8b21fd7
+  - path: src/README.md
+    algorithm: sha256
+    value: d511de54f01eb4ea00ec0b62bc69ebc74f1fd74d76d42ac5efa91635ece5404a
+  - path: src/chall
+    algorithm: sha256
+    value: 8ff3347ebdbe94b81719d7480bcd0a9849b8d372372c2501581226c907147d60
+  - path: src/chall.c
+    algorithm: sha256
+    value: d782682dc55c95c25f036b9b893ca1e307a470021fa06c3f3a90a885602d2b9e
+  - path: src/gen.py
+    algorithm: sha256
+    value: bae75e6eb7236ea18b100542c4991d246a42c9e53aa2186118df3ba9a6925831
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

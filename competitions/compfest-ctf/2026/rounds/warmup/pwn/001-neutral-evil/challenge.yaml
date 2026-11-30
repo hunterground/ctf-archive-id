@@ -1,0 +1,88 @@
+schema_version: '1.0'
+id: compfest-2026-warmup-pwn-001
+name: Neutral Evil
+slug: 001-neutral-evil
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: warmup
+category: pwn
+original_category: Binary Exploitation
+description: What? Is this DnD? (p.s. the DM seems to be hiding something in his logs)
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: SeeStarz
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-18-hacker-class
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/hacker-class
+  commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+  original_path: Binary-Exploitation/neutral_evil
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 0749961c98c4d345d9d7a49e6d766827a9e7aac5496891b08fd75646865556dc
+  - path: README.md
+    algorithm: sha256
+    value: c2bf69f1d5f7b133d0527557b8d1e5cb7321e02d23adda0e3c72bdcde1bcbbee
+  - path: challenge.yml
+    algorithm: sha256
+    value: ac7020fe8e5fd954146835c2a104f1db6fd5a4098fa6eca227d4f350e68f512f
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: ff056ccbdf8c3c3fce5ff745845b983ca47d229dac7815ccc3689822080598be
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/chall
+    algorithm: sha256
+    value: be52d265ff872d27e602662c36c2d2f02e61260b60d53d4642268f4c84e5035b
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/Dockerfile.compile
+    algorithm: sha256
+    value: 69dbd0f50467684aa68d70064fbb29072ac36b3f69dec2c94ecfad7bd883e377
+  - path: src/build.sh
+    algorithm: sha256
+    value: 540aa48c39bb80c57928fcde72ab7f31cbd35c35e1bd1a1614d71989863c6417
+  - path: src/chall
+    algorithm: sha256
+    value: be52d265ff872d27e602662c36c2d2f02e61260b60d53d4642268f4c84e5035b
+  - path: src/chall.c
+    algorithm: sha256
+    value: ca8bd5bee88c48934d052fbd6044a28e5dc89205e00bbec77f43e1594e7104d1
+  - path: src/log.txt
+    algorithm: sha256
+    value: 75141db158190f17521ef9f2841aaba88a68679520761eddf105e30b72c235fe
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/hacker-class
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: hacker-class
+  url: https://github.com/ctf-compfest-18/hacker-class
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

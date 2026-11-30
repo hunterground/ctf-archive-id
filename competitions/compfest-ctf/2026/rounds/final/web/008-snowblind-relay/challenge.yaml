@@ -1,0 +1,86 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-008
+name: Snowblind Relay
+slug: 008-snowblind-relay
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/tiebreaker/snowblind-relay
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 6e8fd73669a9a80e3f51489164d5372cfe7dc5e845f23807e5b6027f3833171a
+  - path: Dockerfile
+    algorithm: sha256
+    value: 0da798a51f577fff5e0c9d1d26ec35af1f008c710533871ec3a7605a563d8aac
+  - path: README.md
+    algorithm: sha256
+    value: 7dd87a16d57afc1a3a80f27deffc39e5259558cb15c75d558b24704381aa482e
+  - path: challenge.yml
+    algorithm: sha256
+    value: 2325aff9a011f88acebd972b78d4c8aeae7eb8f81d4abe0f184a15547451e8a0
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 6ccfdcb87026b2344df2406ff57260f345721aa30ab477c59114b2c8aa167b60
+  - path: public/README.md
+    algorithm: sha256
+    value: 75c4bcb9d4e6be074cf3e874cec629c9f51b2b06b21203aee9cee0e62b357214
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 9fd5bcc2739229dec9130442c3fcd2f92613d40f560006256a288aca5f88d0e4
+  - path: src/package.json
+    algorithm: sha256
+    value: 680ee473bc0fbce24c73f8c9b621c2160be0b313d8d38bb55f9d033c96df18aa
+  - path: src/public/app.css
+    algorithm: sha256
+    value: 94d204090cd75e2e1b8c7d294e50657ec30456109eac53830df7978c93ef11df
+  - path: src/public/assets/relay-terms.txt
+    algorithm: sha256
+    value: c3294e6b91c6c2b5e5252f453386be3aeb41dd208673aae340c72ff7c9f1b6c6
+  - path: src/server.js
+    algorithm: sha256
+    value: 228b3d50aa82aab573678592f02a47202e0151df2f40b83820fd523543c157cf
+  - path: src/views/index.html
+    algorithm: sha256
+    value: 665fd557d2db972c9b6e7a47ae2bd9cb67f75786d8a15bf87604581d1c80dc03
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

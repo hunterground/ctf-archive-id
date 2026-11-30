@@ -1,0 +1,77 @@
+schema_version: '1.0'
+id: compfest-2026-final-pwn-002
+name: bibir lihat
+slug: 002-bibir-lihat
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: pwn
+original_category: pwn
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: pwn/qualifier/bibir-lihat
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile.challenge
+    algorithm: sha256
+    value: bbe07765316cfe2aff37f53dfc9e327614fcd5ef7f20257a562e0cd40547f03c
+  - path: README.md
+    algorithm: sha256
+    value: 377c8e4dff0944c7067bb8ff9d7bee4a6cc63bea6a093a8785b18ec7114b7754
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 4e721141dccc99261ef2a415887f1ea3d14a5f2eae05788075f86de029ba8433
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 385ec75fbb63752b86c7d18cc6fe2f3fb66cd2c0a833d6d21a3c9823bc3c792f
+  - path: src/chall
+    algorithm: sha256
+    value: ef4bf6c72589a941979315f1fd5283612dfb0058e76651ea28ba3bf45e578c1f
+  - path: src/chall.c
+    algorithm: sha256
+    value: 3fffc4fbd79fd7af8274bfc6244d275c07539b9539a22c64c2d6af3833a3c0f4
+  - path: src/flag.txt
+    algorithm: sha256
+    value: a3b3ac59e77fd6fd69492be9faf6ab11068dabed0bc3105275b14189cdb1a116
+  - path: src/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 25881bb87cba6b787b71dbfaf80a0248af791f0764c0a4d0f26308efb457b3fd
+  - path: src/libc.so.6
+    algorithm: sha256
+    value: 91dda8307e039398a773bbb010936df016607e411e7f594b619393c31c2b70d6
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

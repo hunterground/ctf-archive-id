@@ -1,0 +1,15 @@
+services:
+  socat:
+    build: .
+    pull_policy: build
+    image: ctf_neutral_evil
+    container_name: neutral_evil
+    restart: always
+    ports:
+      - 5100:42069
+    read_only: true
+    deploy:
+      resources:
+        limits:
+          cpus: '0.25'
+          memory: 256M

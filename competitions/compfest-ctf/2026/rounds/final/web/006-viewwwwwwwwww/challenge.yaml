@@ -1,0 +1,122 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-006
+name: viewwwwwwwwww
+slug: 006-viewwwwwwwwww
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/qualifier/viewwwwwwwwww
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 0865a084342b8a68ade4b5f9cf6c5fddbc259cb8f4bb2470be2f7f1ab9b4630a
+  - path: .gitignore
+    algorithm: sha256
+    value: f46448b3ea89eb60b850f40f006df972dbc2195fd79a8e1e5aed280a56ab1dc9
+  - path: Dockerfile
+    algorithm: sha256
+    value: e50063ba0a6a9f10ce9cf823b6b31cd1d563119619e21b3e2315281d8d462618
+  - path: README.md
+    algorithm: sha256
+    value: f47b5216cfdcc5ea7d862c865491e85e33d83274275b344c3bd370edf9b8c24a
+  - path: challange.yml
+    algorithm: sha256
+    value: 468eefef999fa4cc4c74851733e9c6225d79dd5256eda0df6e499b2eedb04358
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: a70527f0394469852e7d1657c1b4e556ed19d6c55a98848316fd4cf277fa62ab
+  - path: public/dist.7z
+    algorithm: sha256
+    value: cf6f85e125d1af9357ab00624712543e9db8caf462c8400b4587bcbb4a8abeb0
+  - path: src/middleware/requireUser.js
+    algorithm: sha256
+    value: 05a260086b0bbb47967dd09d500cbb284fede6b36606da0e999b835f1ce0f435
+  - path: src/package-lock.json
+    algorithm: sha256
+    value: 3c6acd90a46b58a7358a0acc5ab336a82e698772a2123bf9e4eadd1429517704
+  - path: src/package.json
+    algorithm: sha256
+    value: cd25f076223496289c08e6641a1d34fc7898ec0729a958415b6660adce6a8981
+  - path: src/policies/projectNamePolicy.js
+    algorithm: sha256
+    value: 0f544697a70e82e2c336b80e578f5571f1b4d240e6a62df26f482365b6d2264c
+  - path: src/public/style.css
+    algorithm: sha256
+    value: 8be8e7fa696c9912db7df47146f5570f7f7ae742479cc1329b462b44b86766a8
+  - path: src/repositories/projectRepository.js
+    algorithm: sha256
+    value: 0c37ce9742265820b45b987223e6c26b68197bc82dfafff61308943f0da7f90d
+  - path: src/repositories/userRepository.js
+    algorithm: sha256
+    value: b461b8dabccad0a68d19771ffd63f69a794a9dadf8995e446829e85c0f88db52
+  - path: src/routes/authRoutes.js
+    algorithm: sha256
+    value: 6f5ed8afe749a540c07f5c41d52c2afd534bc01154a6f38485c3ca7519e79fe1
+  - path: src/routes/projectRoutes.js
+    algorithm: sha256
+    value: 8452fc4f699bbc3c73123c85c5f1c80a1205f2b0711f24ea25d78bbb69c48aac
+  - path: src/server.js
+    algorithm: sha256
+    value: 74ca9b4ef60c4defea64f4c25c66ae63b2d4280ca9a57f8e30461bd56f8af034
+  - path: src/services/authService.js
+    algorithm: sha256
+    value: a746cd950c5f1ae8faa0e30ac4f8aa2caf7b07696bef592462f1593785e4ea83
+  - path: src/services/clock.js
+    algorithm: sha256
+    value: 035094def51457a901baab021bcf09abff472d983863bd59adc706756b645e6d
+  - path: src/services/httpPreviewClient.js
+    algorithm: sha256
+    value: f19e8257851f469c0cc4bc036acb9aad1290bfece7127671cbec9418a7744209
+  - path: src/services/previewUrlFactory.js
+    algorithm: sha256
+    value: 2efd841088401f15b036007345420e1b9ead21b0f4b2dd63be0147958bc654bb
+  - path: src/services/projectService.js
+    algorithm: sha256
+    value: f534b89bac6d89fe74eb0a8f69c0aea5a18a086c314ad01bbe63c6e882d408d3
+  - path: src/views/auth.ejs
+    algorithm: sha256
+    value: 9d8526a296c39c274f8bbdd8cc704281390d6ad11fd8ba2f0f8f7db2db0e86f5
+  - path: src/views/dashboard.ejs
+    algorithm: sha256
+    value: 019ededda5bdfcf021924c2c25e13183fc76e8202b7442b6f951446ae8ebb700
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

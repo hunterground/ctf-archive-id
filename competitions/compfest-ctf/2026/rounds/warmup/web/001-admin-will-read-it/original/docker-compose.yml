@@ -1,0 +1,29 @@
+services:
+  admin-will-read-it:
+    build: .
+    pull_policy: build
+    image: ctf_admin_will_read_it
+    container_name: admin_will_read_it
+    restart: unless-stopped
+    environment:
+      FLAG: COMPFEST18{http_only_does_not_stop_same_origin_xss_92d4b7e6ac}
+      SESSION_SECRET: local-feedback-session-secret
+      BOT_TOKEN: local-browser-token-change-in-production
+      PORT: "3000"
+    ports:
+      - "9003:3000"
+    read_only: true
+    tmpfs:
+      - /tmp:size=192m
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/health').then(r => { if (!r.ok) process.exit(1) }).catch(() => process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M

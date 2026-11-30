@@ -1,0 +1,15 @@
+services:
+  socat:
+    build: .
+    pull_policy: build
+    image: hackerclass_very_simple_overflow
+    container_name: hackerclass_very_simple_overflow_cont
+    ports:
+      - 5300:1339
+    restart: unless-stopped
+    read_only: true
+    deploy:
+      resources:
+        limits:
+          cpus: '0.25'
+          memory: 256M

@@ -1,0 +1,107 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-007
+name: '500'
+slug: 007-500
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/tiebreaker/500
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 8296cd84e44a3b80d02931faf5bd5add010b3175674a5ced5e7657c980256304
+  - path: .gitignore
+    algorithm: sha256
+    value: efd40d7793a336e272e41425bd62f8f1a0c14dda8db56ee5b4d1d2a68cda39da
+  - path: Dockerfile
+    algorithm: sha256
+    value: a378b7d5056d69ec6d62308a5c21197876c70bd0c855c0fe601b27eabef3a914
+  - path: README.md
+    algorithm: sha256
+    value: 884916edc1d426654f7ac750196df34811cb67c3310cecc15317d7d8ccce50e1
+  - path: challange.yml
+    algorithm: sha256
+    value: e8027ab4dfc310563b2de0404bcad1ae58bde845db487a6408d9578016a9cb32
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 83faf0db1d747a50dbda592b5dfa617eb91840e9013e4ca25427da40ba8750f0
+  - path: public/README.md
+    algorithm: sha256
+    value: 802264942984962aa4ae06c08afc10b04aee11ed0022cdf76057fadf934ee175
+  - path: public/dist.7z
+    algorithm: sha256
+    value: f42b75fd0ef8e95ed06834a8518968cb0d2ccebe2ac88d8147a959872f3c7c1e
+  - path: src/500/__init__.py
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/500/settings.py
+    algorithm: sha256
+    value: 8a1791307c299d0b17e8b2f9ec6a60d081db5fac18561c252d73226f26a0b187
+  - path: src/500/templates/404.html
+    algorithm: sha256
+    value: c3834b5d449fa83fa13dbc78bb6baf5c55e2f684c981731ecc2041b415715898
+  - path: src/500/templates/course.html
+    algorithm: sha256
+    value: 3ef7ed086f9e48717c5a1bc93ea184904745eaada8767e1c8135cc4cb3717bcb
+  - path: src/500/templates/dashboard.html
+    algorithm: sha256
+    value: adf15fafe4081c95495b4b1d8016f567595a6bb997d02d97a7209855acdafcad
+  - path: src/500/templates/flag.html
+    algorithm: sha256
+    value: b1b360d7fd441516fbc14a3fc84d9c77b6e1fd9ef40e954e2de77ad77340be4a
+  - path: src/500/templates/home.html
+    algorithm: sha256
+    value: 43abfd729762cb36d3733e5d7b39b14b93b0a452896932a57c4ca3ec079dda97
+  - path: src/500/urls.py
+    algorithm: sha256
+    value: 4e3e2152791ef8313b60cb4a0fb77afd649fee82d09c5743a3d625fd98f3087b
+  - path: src/500/views.py
+    algorithm: sha256
+    value: 74348b1305d3d3f7336de10597b7969971a242f4feb3c7427ea0a2015ce257d0
+  - path: src/manage.py
+    algorithm: sha256
+    value: d734f79f6b0ab392bcb40ce5ff04b0dc4da5306d3999f4e910d48649d03b9d88
+  - path: src/requirements.txt
+    algorithm: sha256
+    value: 927ae59d6216e1a2f987f38b4e6dd8d22995e4866fa28886c1c18c402a344ee3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

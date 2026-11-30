@@ -1,0 +1,27 @@
+services:
+  pay-what-you-send:
+    build: .
+    pull_policy: build
+    image: ctf_pay_what_you_send
+    container_name: pay_what_you_send
+    restart: unless-stopped
+    environment:
+      FLAG: COMPFEST18{the_server_sets_the_price_31b6e0c4fa}
+      SESSION_SECRET: local-store-session-secret
+    ports:
+      - "9002:8000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: 512M

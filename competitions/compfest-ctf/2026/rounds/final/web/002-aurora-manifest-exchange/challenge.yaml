@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-002
+name: Aurora Manifest Exchange
+slug: 002-aurora-manifest-exchange
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/qualifier/aurora-manifest-exchange
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 6e8fd73669a9a80e3f51489164d5372cfe7dc5e845f23807e5b6027f3833171a
+  - path: Dockerfile
+    algorithm: sha256
+    value: 0da798a51f577fff5e0c9d1d26ec35af1f008c710533871ec3a7605a563d8aac
+  - path: README.md
+    algorithm: sha256
+    value: 7942debbf5702675497e910763036af62cea4466983cd472e5ccc3802de23471
+  - path: challenge.yml
+    algorithm: sha256
+    value: a5c1015c6380d348a7fccefab1120a4d6015219d7d283a25d91e4cfaf665626a
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 552e39069c6b9aea41e698e6880b4b05f54d480342c9af6d9cf8d27546b3862d
+  - path: public/README.md
+    algorithm: sha256
+    value: c822b61cd66c833582d1d173fec164a8e90827c308281102d3f62a0127f7a4f4
+  - path: public/dist.7z
+    algorithm: sha256
+    value: 3fb3c1d7944f615c18af9e2dbd1da4b29c5c914c90acafb17319d7a268407252
+  - path: src/package.json
+    algorithm: sha256
+    value: 84b277a1c66355e6d2b138cd64a4b0d2918b40729762d2d15f57086a3d51ea33
+  - path: src/public/app.css
+    algorithm: sha256
+    value: 067105120a9004bcfc9735a22535b86c879cfceb57b21e9e65ebd9dd7ddc981a
+  - path: src/server.js
+    algorithm: sha256
+    value: d3391adeaa79d684690888fa2931d86c4f2d5005431fff4b16743e5f6d0c3f0d
+  - path: src/views/index.html
+    algorithm: sha256
+    value: 66bf488d2d1cf522a723a3304ad4e7223c73856b132ad040473200ccd27a385b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

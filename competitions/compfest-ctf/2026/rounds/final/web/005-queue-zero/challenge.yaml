@@ -1,0 +1,83 @@
+schema_version: '1.0'
+id: compfest-2026-final-web-005
+name: Queue Zero
+slug: 005-queue-zero
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+round_id: final
+category: web
+original_category: web
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: compfest-18-final-1v1
+  source_type: git
+  repository: https://github.com/ctf-compfest-18/final-1v1
+  commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+  original_path: web/qualifier/queue-zero
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 6e8fd73669a9a80e3f51489164d5372cfe7dc5e845f23807e5b6027f3833171a
+  - path: Dockerfile
+    algorithm: sha256
+    value: 0da798a51f577fff5e0c9d1d26ec35af1f008c710533871ec3a7605a563d8aac
+  - path: README.md
+    algorithm: sha256
+    value: 60e3f2b91cce74673b707ef3462da5ca4b52f22c9abcfb6052387e016e2f12c7
+  - path: challenge.yml
+    algorithm: sha256
+    value: f318f3a300e92d844a436fc99970cbf3b05cddf5f3d9d7911379571ba105da66
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 4526776b367273c265d95e3f8c8f1e9d14850e19a47918bc268849959e0c7bfd
+  - path: public/README.md
+    algorithm: sha256
+    value: cd8e0234fb2a1347ffc30ca185def5411f26d0a2cb2007fa628b039eeebd6002
+  - path: public/queue-zero.zip
+    algorithm: sha256
+    value: b0bf5c0378992b3045fc60522394211963f423a567e23f825a511adf71ddc1e2
+  - path: src/package.json
+    algorithm: sha256
+    value: 5c7afd7098106237e8ed5d9aab6601199def726ed0a73cf81a119721cefc65ee
+  - path: src/public/app.css
+    algorithm: sha256
+    value: 5f59bba16a0c9e4ecd45d3a1628c4b92a5036c30cd0f3aafd05a015414846a7f
+  - path: src/server.js
+    algorithm: sha256
+    value: e26e24c7f5a5a5a2720d2e5877bd49eddf5508f3be896ae991f718708d9fa167
+  - path: src/views/index.html
+    algorithm: sha256
+    value: abfe8656e20b27f0a5bc3e53f45b7fc17fd45328f65a1359cb032d9955e06195
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT with attribution.
+  permission_reference: https://github.com/ctf-compfest-18/final-1v1
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: final-1v1
+  url: https://github.com/ctf-compfest-18/final-1v1
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

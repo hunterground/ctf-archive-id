@@ -1,0 +1,41 @@
+schema_version: '1.0'
+id: qualification
+competition_id: compfest-ctf
+edition_year: 2026
+division_id: null
+name: Qualification
+original_name: quals
+sequence: 1
+type: qualification
+delivery: online
+description: null
+dates:
+  start: '2026-08-29'
+  end: '2026-08-31'
+statistics:
+  challenge_count: 24
+  participant_count: null
+references:
+- title: quals-challenges-public
+  url: https://github.com/ctf-compfest-18/quals-challenges-public
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: >
+  Qualification problem set for COMPFEST CTF 2026 (COMPFEST 18), published by
+  the organizer GitHub organization ctf-compfest-18. The repository root README
+  is only "# halo" and does not state the local event dates; edition dates are
+  recorded from the CTFtime public-mirror window (29-31 August 2026). Category
+  counts are pwn 4, blockchain 4, crypto 4, forensics 4, misc 1, rev 3, web 4.
+  Sequence numbers are alphabetical by archived challenge slug within each
+  category. Author solution directories named solve/solver/writeup, and
+  standalone solver scripts (solve.py and exploit.ts) outside those directories,
+  were placed under solvers/ and are not recorded in challenge.yaml. Two
+  forensics challenges (the-apex-affair and intern) host their core forensic
+  artifact on Google Drive; these are recorded in archives/attachments.yaml and
+  as a preservation omission, as their public/ directory ships only a .gitkeep.
+  The repository carries no root LICENSE; per archive curation policy and the
+  user's explicit instruction, unlicensed material is treated as MIT with
+  attribution and recorded on each challenge as declared_license MIT and
+  redistribution permitted. All other source materials ship as files in the
+  git tree.
