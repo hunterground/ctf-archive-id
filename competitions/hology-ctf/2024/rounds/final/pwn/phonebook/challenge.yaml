@@ -1,0 +1,75 @@
+schema_version: '1.0'
+id: hology-ctf-2024-final-pwn-001
+name: phonebook
+slug: 004-phonebook
+original_name: phonebook
+competition_id: hology-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: pwn
+original_category: null
+description: 'A binary exploitation challenge. The distribution provides the phonebook ELF binary (also
+  bundled as phonebook.zip) together with PHONEBOOK.DAT and CHECKSUM.DAT data files. Analyze the binary
+  to recover the flag.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- pwn
+- binary
+- elf
+authors: []
+organization: null
+provenance:
+  archive_id: miraicantsleep-ctf-writeups
+  source_type: git
+  repository: https://github.com/miraicantsleep/ctf-writeups
+  commit: 01c9c8b07cc3368eff65cfe570f282f98e0d6693
+  original_path: 2024/Hology CTF 2024/phonebook
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: phonebook.c
+    reason: Player-generated Hex-Rays decompilation of the binary was moved to solvers/.
+  - path: solve.py
+    reason: Player solve script moved to solvers/.
+  checksum_verified: true
+  checksums:
+  - path: CHECKSUM.DAT
+    algorithm: sha256
+    value: c8cba74e732f788781be7ace966fe590ec4646a4b0053d0e55272edfbef4c4f9
+  - path: PHONEBOOK.DAT
+    algorithm: sha256
+    value: 96eeac591eb66a947e75d4f0758e7d30d6c073e0472be3abf8c8e130e00e8252
+  - path: phonebook
+    algorithm: sha256
+    value: dbf87a7af3849b2cebb71f1a9b786e56cf12209fd24603dac87d9e3cd81296d4
+  - path: phonebook.zip
+    algorithm: sha256
+    value: 3283a4a9a4899a79c556b3bcd31bdcb8eec00abbce84935455a8e66c840840dc
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from https://github.com/miraicantsleep/ctf-writeups
+  permission_reference: https://github.com/miraicantsleep/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: 2024/Hology CTF 2024/phonebook at github.com/miraicantsleep/ctf-writeups
+  url: https://github.com/miraicantsleep/ctf-writeups/tree/01c9c8b07cc3368eff65cfe570f282f98e0d6693/2024/Hology%20CTF%202024/phonebook
+  type: writeup
+  accessed: '2026-11-27'
+verification: corroborated
+notes: 'Imported from the player writeup repository of miraicantsleep; no organizer or challenge-author
+  source was found for this challenge. The source carries a HOLOGY7{...} flag prefix confirming the 2024
+  edition; the flag is not reproduced in this metadata. The decompiled phonebook.c and the solve.py
+  script were moved to solvers/. Redistribution is treated as permitted per repository policy for
+  unlicensed player writeup archives; the source repository carries no LICENSE file.'

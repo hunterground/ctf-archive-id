@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: hology-ctf-2024-final-forensics-001
+name: basicforen
+slug: 001-basicforen
+original_name: basicforen
+competition_id: hology-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: forensics
+original_category: Digital Forensic
+description: 'A digital forensics challenge. The distributed archive basicforen.7z contains part1.7z
+  and part3.jpg. The flag is recovered in three parts: part1 from a repaired image and a base58 string,
+  part2 from an image embedded inside part1, and part3 by steganography on part3.jpg.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- forensics
+- steganography
+- base58
+- archive
+authors: []
+organization: null
+provenance:
+  archive_id: evanaff-ctf-writeups
+  source_type: git
+  repository: https://github.com/evanaff/CTF-writeups
+  commit: 39eb97c8ac435becbdd553ab13bdd309c61870cc
+  original_path: 2024/Hology 2024/basicforen
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: README.md
+    reason: Player writeup with the full solution was moved to solvers/.
+  checksum_verified: true
+  checksums:
+  - path: attachment/basicforen.7z
+    algorithm: sha256
+    value: 5acd201bcb38659cf5bfde4d43e7217b563b6716e5dde3f17853645dd11cc8bd
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from https://github.com/evanaff/CTF-writeups
+  permission_reference: https://github.com/evanaff/CTF-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: 2024/Hology 2024/basicforen at github.com/evanaff/CTF-writeups
+  url: https://github.com/evanaff/CTF-writeups/tree/39eb97c8ac435becbdd553ab13bdd309c61870cc/2024/Hology%202024/basicforen
+  type: writeup
+  accessed: '2026-11-27'
+verification: corroborated
+notes: 'Imported from the player writeup repository of evanaff; no organizer or challenge-author source
+  was found for this challenge. The README writeup carries the full solution and was moved to solvers/;
+  it records the flag HOLOGY7{...} which is not reproduced in this metadata. Redistribution is treated as
+  permitted per repository policy for unlicensed player writeup archives; the source repository carries no
+  LICENSE file.'

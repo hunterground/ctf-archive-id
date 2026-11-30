@@ -1,0 +1,41 @@
+schema_version: '1.0'
+id: final
+competition_id: hology-ctf
+edition_year: 2024
+division_id: null
+
+name: Final
+original_name: Hology 2024 Final
+
+# Order of this stage within the edition or division.
+sequence: 1
+
+# Stage. Allowed values: qualification, preliminary, semifinal, final,
+# warmup, practice, other.
+type: final
+
+# Delivery. Allowed values: online, onsite, hybrid, unknown, or null.
+delivery: null
+
+description: Final stage of HOLOGY 7.0 (2024).
+
+dates:
+  start: null
+  end: null
+
+statistics:
+  challenge_count: 5
+  participant_count: null
+
+references:
+- title: jonscafe/ctfs-write-ups (hology-2024-final)
+  url: https://github.com/jonscafe/ctfs-write-ups/tree/01c9c8b07cc3368eff65cfe570f282f98e0d6693
+  type: writeup
+  accessed: '2026-11-27'
+
+verification: corroborated
+notes: >-
+  The only source that labels a HOLOGY 7.0 round is jonscafe's hology-2024-final writeup, which documents
+  forensics challenges from the 2024 final. Five challenges were imported into this round from secondary
+  player writeup repositories: crypto 4x2 = 5, forensics basicforen / investigator / investigator2, and
+  pwn phonebook. Round structure for the 2024 edition is otherwise unconfirmed.

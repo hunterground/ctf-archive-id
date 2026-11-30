@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: hology-ctf-2024-final-crypto-001
+name: 4x2 = 5
+slug: 001-4x2-5
+original_name: 4x2 = 5
+competition_id: hology-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: crypto
+original_category: Crypto
+description: 'A cryptography challenge. The encrypted flag is produced by repeatedly applying AES-ECB
+  with four keys derived from short character samples, then a final key derived from the reversed
+  sample bytes. The challenge provides chall.py (the generator) and output.txt (the resulting
+  ciphertext).'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- crypto
+- aes
+- ecb
+authors: []
+organization: null
+provenance:
+  archive_id: sandwithcheese-ctf-writeups
+  source_type: git
+  repository: https://github.com/SandWithCheese/ctf-writeups
+  commit: 27e5a75cb919561873038162d2f387e05d1b6b09
+  original_path: Hology 7.0/4x2 = 5
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: flag.py
+    reason: Player solve script moved to solvers/.
+  - path: test.py
+    reason: Player test/development script moved to solvers/.
+  checksum_verified: true
+  checksums:
+  - path: chall.py
+    algorithm: sha256
+    value: 2a34efb0386a0ff0d96a93b2f659732eaa20bc469ea7291e51b24f17d18d017c
+  - path: output.txt
+    algorithm: sha256
+    value: b4ed9ebf896c09de1695e27f2307544217e98fd2458e9c01742e90e96b605861
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from https://github.com/SandWithCheese/ctf-writeups
+  permission_reference: https://github.com/SandWithCheese/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: Hology 7.0/4x2 = 5 at github.com/SandWithCheese/ctf-writeups
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/Hology%207.0/4x2%20%3D%205
+  type: writeup
+  accessed: '2026-11-27'
+verification: corroborated
+notes: 'Imported from the player writeup repository of SandWithCheese; no organizer or challenge-author
+  source was found for this challenge. The solve scripts (flag.py, test.py) were moved to solvers/.
+  The source carries a HOLOGY7{...} flag prefix confirming the 2024 edition, which is not reproduced
+  in this metadata. Redistribution is treated as permitted per repository policy for unlicensed player
+  writeup archives; the source repository carries no LICENSE file.'

@@ -10,11 +10,36 @@ dates:
   end: null
 statistics:
   participant_count: null
-  challenge_count: null
+  challenge_count: 5
 references:
 - title: ITS news on Hology CTF 2025
   url: https://www.its.ac.id/it/mahasiswa-its-raih-juara-2-dalam-ctf-hology-2025-bukti-keunggulan-di-bidang-keamanan-siber/
   type: other
   accessed: '2026-11-21'
-challenge_materials_imported: false
-notes: The ITS article refers to second place in Hology 7.0 CTF 2024. Dates were not stated.
+- title: miraicantsleep/ctf-writeups (2024/Hology CTF 2024)
+  url: https://github.com/miraicantsleep/ctf-writeups
+  type: writeup
+  accessed: '2026-11-27'
+- title: evanaff/CTF-writeups (2024/Hology 2024)
+  url: https://github.com/evanaff/CTF-writeups
+  type: writeup
+  accessed: '2026-11-27'
+- title: SandWithCheese/ctf-writeups (Hology 7.0)
+  url: https://github.com/SandWithCheese/ctf-writeups
+  type: writeup
+  accessed: '2026-11-27'
+- title: jonscafe/ctfs-write-ups (hology-2024-final)
+  url: https://github.com/jonscafe/ctfs-write-ups
+  type: writeup
+  accessed: '2026-11-27'
+challenge_materials_imported: true
+notes: >-
+  The ITS article refers to second place in Hology 7.0 CTF 2024; dates were not stated. Five challenges
+  with genuine challenge material were imported under the final round from secondary player writeup
+  repositories (no primary organizer or challenge-author source was found): crypto 4x2 = 5
+  (SandWithCheese), forensics basicforen (evanaff) and investigator / Investigator2 and pwn phonebook
+  (miraicantsleep). All carry HOLOGY7{...} flag prefixes confirming the 2024 edition. jonscafe's
+  hology-2024-final forensics challenges (1.rar and 2.rar pcapng archives plus a HOLOGY7-1.pdf writeup)
+  were not imported because they lack clear challenge names and descriptions. The miraicantsleep 'simple'
+  challenge was not imported because only glibc/libc solver tooling was present without the challenge
+  binary. challenge_count reflects the five imported challenges only.

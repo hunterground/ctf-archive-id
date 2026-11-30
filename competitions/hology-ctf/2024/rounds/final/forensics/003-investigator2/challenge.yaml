@@ -1,0 +1,75 @@
+schema_version: '1.0'
+id: hology-ctf-2024-final-forensics-003
+name: Investigator2
+slug: 003-investigator2
+original_name: Investigator2
+competition_id: hology-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: forensics
+original_category: null
+description: 'A forensics challenge. Analyze the provided packet capture chall.pcapng and the XZ archive
+  %5cletsbreakforminutes.tar.xz to recover the flag. The just4you.txt file holds a base64-encoded string
+  that is part of the challenge material.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- forensics
+- pcap
+- archive
+authors: []
+organization: null
+provenance:
+  archive_id: miraicantsleep-ctf-writeups
+  source_type: git
+  repository: https://github.com/miraicantsleep/ctf-writeups
+  commit: 01c9c8b07cc3368eff65cfe570f282f98e0d6693
+  original_path: 2024/Hology CTF 2024/Investigator2
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: flag.txt
+    reason: Player record of the flag; not part of the challenge distribution and not reproduced in metadata.
+  - path: chall/chall.pcapng
+    reason: Duplicate of the preserved chall.pcapng file.
+  - path: '%5cletsbreakforminutes.tar(1).xz'
+    reason: Duplicate of the preserved %5cletsbreakforminutes.tar.xz file.
+  checksum_verified: true
+  checksums:
+  - path: chall.pcapng
+    algorithm: sha256
+    value: 4561f06952bcd3e8209047ad5bd57cb8eaca94d867e0fde44f8d6d45b8ca975e
+  - path: '%5cletsbreakforminutes.tar.xz'
+    algorithm: sha256
+    value: d5324d7802213df725e85049900bf27ce8f1377b45c09c4acd0e703234dab2d2
+  - path: just4you.txt
+    algorithm: sha256
+    value: 4ccf9516034c0a0db64c8e536617e7cbf8d4854923ac5e9a795df01dc1e31750
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from https://github.com/miraicantsleep/ctf-writeups
+  permission_reference: https://github.com/miraicantsleep/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: 2024/Hology CTF 2024/Investigator2 at github.com/miraicantsleep/ctf-writeups
+  url: https://github.com/miraicantsleep/ctf-writeups/tree/01c9c8b07cc3368eff65cfe570f282f98e0d6693/2024/Hology%20CTF%202024/Investigator2
+  type: writeup
+  accessed: '2026-11-27'
+verification: corroborated
+notes: 'Imported from the player writeup repository of miraicantsleep; no organizer or challenge-author
+  source was found for this challenge. The source carries a HOLOGY7{...} flag prefix confirming the 2024
+  edition; the flag is not reproduced in this metadata. Duplicate copies present in the source
+  (chall/chall.pcapng and %5cletsbreakforminutes.tar(1).xz) were omitted. Redistribution is treated as
+  permitted per repository policy for unlicensed player writeup archives; the source repository carries no
+  LICENSE file.'

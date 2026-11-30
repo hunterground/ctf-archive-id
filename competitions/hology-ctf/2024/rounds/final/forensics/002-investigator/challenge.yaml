@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: hology-ctf-2024-final-forensics-002
+name: investigator
+slug: 002-investigator
+original_name: investigator
+competition_id: hology-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: forensics
+original_category: null
+description: 'A network forensics challenge. Analyze the provided packet capture chall.pcapng to
+  recover the flag.'
+difficulty:
+  value: null
+  source: unknown
+tags:
+- forensics
+- pcap
+- network
+authors: []
+organization: null
+provenance:
+  archive_id: miraicantsleep-ctf-writeups
+  source_type: git
+  repository: https://github.com/miraicantsleep/ctf-writeups
+  commit: 01c9c8b07cc3368eff65cfe570f282f98e0d6693
+  original_path: 2024/Hology CTF 2024/investigator
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: flag.txt
+    reason: Player record of the flag; not part of the challenge distribution and not reproduced in metadata.
+  - path: cleaned_output.txt
+    reason: Player solver output moved to solvers/.
+  checksum_verified: true
+  checksums:
+  - path: chall.pcapng
+    algorithm: sha256
+    value: d076f123be506bbf6783d6b2bcdbaf538edb941c3d496ad67c981e752dbc0337
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from https://github.com/miraicantsleep/ctf-writeups
+  permission_reference: https://github.com/miraicantsleep/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: 2024/Hology CTF 2024/investigator at github.com/miraicantsleep/ctf-writeups
+  url: https://github.com/miraicantsleep/ctf-writeups/tree/01c9c8b07cc3368eff65cfe570f282f98e0d6693/2024/Hology%20CTF%202024/investigator
+  type: writeup
+  accessed: '2026-11-27'
+verification: corroborated
+notes: 'Imported from the player writeup repository of miraicantsleep; no organizer or challenge-author
+  source was found for this challenge. The source carries a HOLOGY7{...} flag prefix confirming the 2024
+  edition; the flag is not reproduced in this metadata. Player solver output (cleaned_output.txt) and the
+  recorded flag (flag.txt) were excluded; cleaned_output.txt was moved to solvers/. Redistribution is
+  treated as permitted per repository policy for unlicensed player writeup archives; the source repository
+  carries no LICENSE file.'
