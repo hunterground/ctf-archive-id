@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: 0bytectf-2024-main-rev-001
+name: BrainRots
+slug: 001-brainrots
+original_name: BrainRots
+competition_id: 0bytectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: rev
+original_category: Reverse Engineering
+description: 'Bang sigma jangan lupa mewing biar bisa solve soal ini.'
+difficulty:
+  value: null
+  source: organizer
+tags:
+- C
+- Reverse Engineering
+authors:
+- name: Lychnobyte
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+  original_path: checkouts/0bytectf/2024/Reverse Engineering/BrainRots
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: a6628904ac6cbd50766eb0d87be07fc34cfad631f6adfbc719c82983e645cf75
+  - path: public/chall
+    algorithm: sha256
+    value: 23b8c4f7d74f0a10c284c32f620ade827fcbfb4b48775761e6d014e007581f1a
+  - path: src/chall
+    algorithm: sha256
+    value: 23b8c4f7d74f0a10c284c32f620ade827fcbfb4b48775761e6d014e007581f1a
+  - path: src/chall.c
+    algorithm: sha256
+    value: 1bce631caccbccce99993ec75b2c8aa50f0e405554ba7059b6298fad10d3460b
+  - path: src/generate.py
+    algorithm: sha256
+    value: 68891fd9343503fed254b0727d5e597d4dea214997854a5ccc462796b017e394
+  - path: writeup/README.md
+    algorithm: sha256
+    value: 05c5850468fcf653a8cff126846e1ca8909e9f25ed3ea8059433c24aad5bfe47
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by Lychnobyte, 0byteCTF 2024.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: 'Imported on 2026-12-01 from the private untracked checkout checkouts/0bytectf/2024.
+  No upstream repository URL or commit SHA is recorded for this private copy. public/chall
+  is the shipped binary and src/ is the challenge source. writeup/solver.py is a solver
+  script and was moved to solvers/ at the mirrored challenge path; writeup/README.md was
+  retained in original/. The source states difficulty as easy-medium. No flag appears
+  in this metadata.'

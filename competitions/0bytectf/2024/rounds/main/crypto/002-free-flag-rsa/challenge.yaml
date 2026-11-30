@@ -1,0 +1,68 @@
+schema_version: '1.0'
+id: 0bytectf-2024-main-crypto-002
+name: Free Flag! - terms and conditions apply
+slug: 002-free-flag-rsa
+original_name: Free flag (terms and conditions apply)
+competition_id: 0bytectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: crypto
+original_category: Crypto
+description: 'This is not a prank, I really want to give a flag to anyone who can do
+  math. n = p * q. `nc <ip> 56217`'
+difficulty:
+  value: easy
+  source: organizer
+tags:
+- RSA
+authors:
+- name: Novran
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+  original_path: checkouts/0bytectf/2024/Crypto/free_flag_rsa
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: f102bb414c54b369d9ef6b32ee4063e71fed31e900d2572cae5b7ecea71f78c5
+  - path: README.md
+    algorithm: sha256
+    value: 4cf3b6d7caeabb540436cf74f1dcf1053d63ba4926acf6e2fa2b82a4629d69f1
+  - path: docker-compose.yaml
+    algorithm: sha256
+    value: b114ca3ac4c0727b0bd0723e0839ceb3e8770275984fc287831e33d91ee33966
+  - path: src/rsa.py
+    algorithm: sha256
+    value: 0402cccd5f980981e085dc9f68f1261310b34a5480e9cae8f748dbe01391315f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by Novran, 0byteCTF 2024.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: docker
+  services: []
+  requirements:
+  - docker
+  - docker-compose
+references: []
+verification: unverified
+notes: 'Imported on 2026-12-01 from the private untracked checkout checkouts/0bytectf/2024.
+  No upstream repository URL or commit SHA is recorded for this private copy. write-up/solver.py
+  is a solver script and was moved to solvers/ at the mirrored challenge path. No flag
+  appears in this metadata.'

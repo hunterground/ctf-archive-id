@@ -1,0 +1,4 @@
+const fetchUserData=(t,e)=>{fetch(t).then(t=>t.json()).then(t=>{const n=document.getElementById(e);t.data.forEach(t=>{let e="<tr>";for(const n in t)e+=`<td>${t[n]}</td>`;e+="</tr>",n.innerHTML+=e})}).catch(t=>console.error("Error fetching user data:",t))},fetchActivityData=t=>{fetch("/api/activity_users").then(t=>t.json()).then(e=>{const n=document.getElementById(t);e.data.forEach(t=>{let e="<tr>";for(const n in t)e+=`<td>${t[n]}</td>`;e+="</tr>",n.innerHTML+=e})}).catch(t=>console.error("Error fetching activity data:",t))},fetchBaksoData=(t,e)=>{fetch(t).then(t=>t.json()).then(t=>{const n=document.getElementById(e);t.data.forEach(t=>{let e="<tr>";for(const n in t)e+=`<td>${t[n]}</td>`;e+="</tr>",n.innerHTML+=e})}).catch(t=>console.error("Error fetching bakso data:",t))};
+// const fetchActivityDataByUUID = () => {
+// The API functionality is available, but the user interface (UI) has not yet been developed.
+// };

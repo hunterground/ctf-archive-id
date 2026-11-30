@@ -1,0 +1,97 @@
+schema_version: '1.0'
+id: 0bytectf-2024-main-web-001
+name: Tukang Bakso
+slug: 001-tukang-bakso
+original_name: Tukang Bakso
+competition_id: 0bytectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: web
+original_category: Web Hacking
+description: 'Web challenge themed as a meatball-seller app. "Klien melarang penggunaan
+  serangan brute force dalam lingkup penetration testing ini."'
+difficulty:
+  value: easy
+  source: organizer
+tags:
+- OSINT
+- Default Password
+- Broken Access Control
+authors:
+- name: 0xshdax
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+  original_path: checkouts/0bytectf/2024/Web/Tukang Bakso
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 98d9cc026b6dbef69a68f94d5025373a1df48930b8f763d5cdc04b69208d51e6
+  - path: README.md
+    algorithm: sha256
+    value: e97693fe613dcce65ec5a0d388c679ad28c3616553ae6119be395db476c0c5f8
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 5dc90f6594a79de75c67bfcb9364dd955471d3114cedac090f41c58195cffebb
+  - path: src/app.py
+    algorithm: sha256
+    value: fa7c199afe80b908c24a2ea8a955a552e60a5c28b163a008829d87591a2dc17a
+  - path: src/requirements.txt
+    algorithm: sha256
+    value: 2a1a661c4e3e6faadab5d001bc10cc3acccf648921aad7c279d94f138eaaf833
+  - path: src/static/js/main-8b92a10.js
+    algorithm: sha256
+    value: 5f0a7a8f313545fc2c48eb534bf44be0d0de2c0b17fcbc61e25f2c49024eb14c
+  - path: src/templates/activity.html
+    algorithm: sha256
+    value: 40dc7da71c8ec01b0f817321bea87be24abe173811afe176933cffb819491286
+  - path: src/templates/dashboard.html
+    algorithm: sha256
+    value: 82314bb719e7eb7ca97d1d1d4f135d287df9d32658911575afd4a67437ebdd4d
+  - path: src/templates/list_bakso.html
+    algorithm: sha256
+    value: e91a3699ed8503296d1346507147cdbba430eb751d5ddcfb916ae4d9f6066218
+  - path: src/templates/login.html
+    algorithm: sha256
+    value: fcd53baa34f171e1e6718db2686fac85721ef35af67ac1cd4293a180d2c76dc9
+  - path: src/templates/users_management.html
+    algorithm: sha256
+    value: 55fdf35a1d25602ebcc8433813d0259c554019dd33456b65b0feb320a308ed15
+  - path: src/users.db
+    algorithm: sha256
+    value: b4e7a1d646e72a6d35ff217fc127eac3c27ca7826f67ead1a34db2d250360ab5
+  - path: writeup/README.md
+    algorithm: sha256
+    value: e1e5e0f71d450f2fa9d45eb1aaea7731a7c98c4facdca002bf8c14c84941a556
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by 0xshdax, 0byteCTF 2024.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: docker
+  services: []
+  requirements:
+  - docker
+  - docker-compose
+references: []
+verification: unverified
+notes: 'Imported on 2026-12-01 from the private untracked checkout checkouts/0bytectf/2024.
+  No upstream repository URL or commit SHA is recorded for this private copy. The source
+  ships writeup/README.md only (no solver script) and it is retained in original/. No flag
+  appears in this metadata.'

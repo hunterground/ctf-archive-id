@@ -1,0 +1,121 @@
+schema_version: '1.0'
+id: 0bytectf-2024-main-web-002
+name: Salam Keberlanjutan
+slug: 002-salam-keberlanjutan
+original_name: Salam Keberlanjutan
+competition_id: 0bytectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: web
+original_category: Web Hacking
+description: 'Web hacking challenge "Banyak tanya dek". Composes a capres-web (PHP) and
+  hello-py (Flask) service. Ports 8001/8002/33060.'
+difficulty:
+  value: easy
+  source: organizer
+tags:
+- Web
+- PHP
+- Flask
+authors:
+- name: Fedra Bayu
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+  original_path: checkouts/0bytectf/2024/Web/salam-keberlanjutan
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: README.md
+    algorithm: sha256
+    value: da3f76c4a2a3cc939aaadaac7a311292f5a4cb0e6859b755c7074d5a8e449f92
+  - path: peserta/docker-compose.yml
+    algorithm: sha256
+    value: 522dee8d1934edd37ff52df3ae80e776f461148d5a13d4ca179c0ce6d2d34e70
+  - path: src/capres-web/Dockerfile
+    algorithm: sha256
+    value: 89eb7c865ebd0ba952c39104e917c0eb118c9e8cea8978c023c62ce31b7902aa
+  - path: src/capres-web/app/capres.php
+    algorithm: sha256
+    value: e59a25ea5e8993231f9a66ffbf9ed35383c46221f1bb12e4d113f6ffa434195f
+  - path: src/capres-web/app/img-bak/index.php
+    algorithm: sha256
+    value: a12b7cb43c9d9134b5bb1b35e9096b66775d9e92e7611d1cc92b02edd6782a87
+  - path: src/capres-web/app/img-bak/obit.jpg
+    algorithm: sha256
+    value: 62abc33db1f250cc595cd3755149a1a47d9ad42318627a46f69c195d16553087
+  - path: src/capres-web/app/img/index.php
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/capres-web/app/img/obit.jpg
+    algorithm: sha256
+    value: 62abc33db1f250cc595cd3755149a1a47d9ad42318627a46f69c195d16553087
+  - path: src/capres-web/app/inc/config.php
+    algorithm: sha256
+    value: 1174eda6841220d074fa6532c563917ad19d8bb35edee77751980389be4bd104
+  - path: src/capres-web/app/inc/waf.php
+    algorithm: sha256
+    value: aeaddf2f4391c3fcfcfa48a75ddfe76bc5ff5f11298446cd99246eabf4be0fe0
+  - path: src/capres-web/app/index.php
+    algorithm: sha256
+    value: a00661cf109f7d562bdc61b37f76af07ff952af08b3a982f35b1b372fd41f45e
+  - path: src/capres-web/conf/init.sql
+    algorithm: sha256
+    value: 0c770271b2c222222e3bf9ef3808481ac14251b1d45fc63a3e75d0b773d81028
+  - path: src/capres-web/conf/my.cnf
+    algorithm: sha256
+    value: 12926920fecdab4a18404966fb934c3a223719c650e990f3691bda836c2b0632
+  - path: src/capres-web/start.sh
+    algorithm: sha256
+    value: 9d569a8450ad235591dfeba8d7bcf73f0d523e554800fe7875f84a053a423941
+  - path: src/docker-compose.yml
+    algorithm: sha256
+    value: d84b611517856e10d9d1502c90595518dc73c77887394dd8b47383e5ba79d386
+  - path: src/hello-py/Dockerfile
+    algorithm: sha256
+    value: 2a12883057b98d9cbacaa2016961f81826b4c82d537d0a7c6a788fa6f15b4c90
+  - path: src/hello-py/app.py
+    algorithm: sha256
+    value: 02c228d620b088c36fdc48fb73b4c9285aad7c1477742337bd9170d36c78d198
+  - path: src/hello-py/flag.txt
+    algorithm: sha256
+    value: d7e7c6772f8ab6fed8ba5f2f92779972a7ea13275c586d0941b48130881cbdab
+  - path: src/run.sh
+    algorithm: sha256
+    value: 64d03b08497d16fad44466bab9bf3b6273f45281357dcd71200db61389a2edb5
+  - path: writeup/README.md
+    algorithm: sha256
+    value: 347937dbeba38179d26c2180382dfa4439b12afe7bfff200380d43f05a430751
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by Fedra Bayu, 0byteCTF 2024.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: docker
+  services: []
+  requirements:
+  - docker
+  - docker-compose
+references: []
+verification: unverified
+notes: 'Imported on 2026-12-01 from the private untracked checkout checkouts/0bytectf/2024.
+  No upstream repository URL or commit SHA is recorded for this private copy. The writeup/
+  directory contains only a README (no solver script) and is retained in original/. No flag
+  appears in this metadata.'

@@ -1,0 +1,41 @@
+version: '3.8'
+
+services:
+  salam-keberlanjutan:
+    image: ubuntu:20.04
+    build:
+      context: capres-web
+      dockerfile: Dockerfile
+    container_name: salam-keberlanjutan
+    environment:
+      MYSQL_ROOT_PASSWORD: 435aa87fd901b4aabfd89e20cc42d3e0
+      MYSQL_DATABASE: capresObit
+      MYSQL_USER: obit
+      MYSQL_PASSWORD: 61a444866df0bb357ed410746a67d2b9
+    volumes:
+      - db_data:/var/lib/mysql
+    ports:
+      - "8001:80"
+      - "127.0.0.1:33060:3306"
+    command: /start.sh
+    networks:
+      - default
+    restart: always
+
+  hello-py:
+    build:
+      context: hello-py
+      dockerfile: Dockerfile
+    container_name: hello-py
+    ports:
+      - "127.0.0.1:8002:8002"
+    links:
+      - salam-keberlanjutan
+    depends_on:
+      - salam-keberlanjutan
+    networks:
+      - default
+    restart: always
+
+volumes:
+  db_data:

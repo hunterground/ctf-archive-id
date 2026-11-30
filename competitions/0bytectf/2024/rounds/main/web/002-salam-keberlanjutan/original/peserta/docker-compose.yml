@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  salam-keberlanjutan:
+    ports:
+      - "8001:80"
+      - "127.0.0.1:33060:3306"
+  hello-py:
+    ports:
+      - "127.0.0.1:8002:8002"
+    links:
+      - salam-keberlanjutan
+    networks:
+      - default

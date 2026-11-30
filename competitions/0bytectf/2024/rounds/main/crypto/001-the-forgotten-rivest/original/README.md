@@ -1,0 +1,28 @@
+# The Forgotten Rivest
+
+> by Novran
+
+## Flag
+
+```
+0byteCTF{Lif3_1s_n0t_L1k3_RC4__Y0u_Mu5t_b3_Str0n6_4nd_5tr0ng3r}
+```
+
+## Description
+
+Para peneliti pemecah kode enigma-skibidi sedang meneliti sebuah surat dari tawanan perang yang belum terpecahkan selama 30 tahun.
+
+> Note untuk panitia (upload):
+> - randarcfour
+> - pesan.txt
+
+## Hint
+
+Solver:
+```
+python3 solver.py
+```
+
+## Tags
+
+Known-plaintext Attack, RC4 Keystream Recovery

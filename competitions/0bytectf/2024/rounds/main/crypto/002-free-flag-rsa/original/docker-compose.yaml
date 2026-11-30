@@ -1,0 +1,10 @@
+version: "3"
+
+services:
+  rsa_service:
+    build: .
+    ports:
+      - "56217:56217"
+    volumes:
+      - ./src:/app/src
+    restart: unless-stopped

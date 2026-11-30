@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: 0bytectf-2024-main-crypto-001
+name: The Forgotten Rivest
+slug: 001-the-forgotten-rivest
+original_name: The Forgotten Rivest
+competition_id: 0bytectf
+edition_year: 2024
+division_id: null
+round_id: main
+category: crypto
+original_category: Crypto
+description: 'Para peneliti pemecah kode enigma-skibidi sedang meneliti sebuah surat dari
+  tawanan perang yang belum terpecahkan selama 30 tahun.'
+difficulty:
+  value: easy
+  source: organizer
+tags:
+- RC4
+- Known-plaintext Attack
+- Keystream Recovery
+authors:
+- name: Novran
+  team: null
+organization: null
+provenance:
+  archive_id: null
+  source_type: unknown
+  repository: null
+  commit: null
+  original_path: checkouts/0bytectf/2024/Crypto/The Forgotten Rivest
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 3346dac4a1504ff72483cf6564489053015b167aca6fe534ae9ed57836de22f2
+  - path: for-internal-only/randarcfour.c
+    algorithm: sha256
+    value: a74e969f03004da304a847c37e1bcbd923ba9d3ffce05a9dc2fb8c47fabddc4c
+  - path: for-internal-only/randarcfour.py
+    algorithm: sha256
+    value: f1f6a89573de3b08e99936f5309cc03500dba0ee614f04051277e303a35df4d6
+  - path: pesan.txt
+    algorithm: sha256
+    value: 465950cfd9a8089fb50a9dfbfed6f0edd75cb164aa221b474290bb90166cef1a
+  - path: randarcfour
+    algorithm: sha256
+    value: 979715e428ec9c595333aca5a36a8faa56e1c4acf1180c2c4877ef1e74e0f63b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Challenge by Novran, 0byteCTF 2024.
+  permission_reference: 'Archive maintainer instruction on 2026-11-23: a challenge or
+    competition source without an implicit license is recorded as MIT.'
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: unverified
+notes: 'Imported on 2026-12-01 from the private untracked checkout checkouts/0bytectf/2024.
+  No upstream repository URL or commit SHA is recorded for this private copy. The
+  for-internal-only/ directory (randarcfour source) and the randarcfour binary are part
+  of the shipped distribution and were copied unchanged; write-up/solver.py is a solver
+  script and was moved to solvers/ at the mirrored challenge path. No flag appears in
+  this metadata.'

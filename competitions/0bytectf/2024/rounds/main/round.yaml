@@ -13,7 +13,7 @@ dates:
   start: '2024-08-18'
   end: '2024-08-18'
 statistics:
-  challenge_count: null
+  challenge_count: 14
   participant_count: 350
 references:
 - title: 0byteCTF 2024
@@ -28,5 +28,7 @@ verification: corroborated
 notes: The official 2024 page dates the event as "Fight!" on 18 August, with registration closing on 17
   August and winners announced on 23 August, and reports 350 participants. The page gives no separate
   qualifier or final, so the round uses id main and type other. No archived CTFd instance for 2024 was
-  found, so the full challenge list and challenge count are unknown; only the pwn challenges available
-  from the author repository are imported.
+  found, so the full official challenge list and count remain unknown. 14 challenges are archived across
+  categories pwn (2), crypto (2), forensics (3), rev (2), web (2), boot2root (2), and osint (1); the pwn
+  pair comes from the author repository (afmaghribi/my-pwnyable) and the remaining categories were imported
+  on 2026-12-01 from the private untracked checkout checkouts/0bytectf/2024.
