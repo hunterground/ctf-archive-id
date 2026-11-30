@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-misc-007
+name: "sudd-000"
+slug: 007-sudd-000
+original_name: "sudd-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: "Misc"
+description: "sudd-000\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "ryuk"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Misc/sudd-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yaml"
+    algorithm: sha256
+    value: 60ec13a915fbcb1ccec3a7a06d8d3598826195e2d33a6746f396160b516dc7ad
+  - path: "dist/sudd-000.zip"
+    algorithm: sha256
+    value: acc35deb71a6cd4323d7d58ced9379072d49f0cdee4d2532a4d5a837d9419397
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{e36e4f0f332fdebec50a72aeb6dcb323}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

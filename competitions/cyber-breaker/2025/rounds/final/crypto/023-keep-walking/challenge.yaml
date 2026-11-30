@@ -1,0 +1,72 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-023
+name: "keep-walking"
+slug: 023-keep-walking
+original_name: "keep-walking"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: ""
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/keep-walking"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: fb78b329a716a33432fdaaac529b5b75de105d79cdf06636bbda6a09f9bef764
+  - path: "dist/keep-walking.zip"
+    algorithm: sha256
+    value: 526d6fd540fc55b7ee1e5d40fd3bfbd7d59628a01f648e205ae12f00d4c7283a
+  - path: "src/chall.py"
+    algorithm: sha256
+    value: 2aa6068000c5d28867248472e889b7f77de836e62331fd11fec22333674c3693
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{c0ngr4ts_y0u_m4d3_1t_to_th3_end}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

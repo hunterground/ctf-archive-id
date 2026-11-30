@@ -1,0 +1,105 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-pwn-003
+name: "pagevault"
+slug: 003-pagevault
+original_name: "pagevault"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "Pwn"
+description: "Just another kernel UAF\n\nConnect: ncat --ssl pagevault.cbc2025.cloud 443 or ncat 188.166.230.17 9102\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "ramdhan"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Pwn/pagevault"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: f4ff35b32c0466a242374f653029d3d6a914a134a6a608e4b4098a01d9b89163
+  - path: "dist/bzImage"
+    algorithm: sha256
+    value: 2b54f7bbfbdb80ed11ddf45924c8c5909379b9c963eac639a0ca287902040e38
+  - path: "dist/kernel_config_linux-6.12.38"
+    algorithm: sha256
+    value: 83d158e89ceb26a73b1d01b1d4c12bc8977ce9ef17148a71a08e1822ebe39117
+  - path: "dist/rootfs.cpio.gz"
+    algorithm: sha256
+    value: 47c274ed9eef43b614091e39de0384ab301cbb47efb77587442ec9677a8d673d
+  - path: "dist/src/Makefile"
+    algorithm: sha256
+    value: d154a591b96973a346953459dc5c5874d2bab1aab869330e53a4169640f48c96
+  - path: "dist/src/page_vault.c"
+    algorithm: sha256
+    value: 5608a6824bbc36d60d3340516a11ebc8f2ce2b6e6473e7ed1e5670863f8ca05f
+  - path: "dist/start.sh"
+    algorithm: sha256
+    value: 01e067f12c07f29b5a95ef386377ad43fd1d32e11a01bbba488c08d47a4577e0
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 6fa590865ca60b9692b83b292432540577ca375f48526c997e69cf919a2e28e4
+  - path: "src/bzImage"
+    algorithm: sha256
+    value: 2b54f7bbfbdb80ed11ddf45924c8c5909379b9c963eac639a0ca287902040e38
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 7039e98b505220aecdbfaf121a316c2a87d755b3b8283fe8b6764f7936eb0fe6
+  - path: "src/pow"
+    algorithm: sha256
+    value: e5a6de4ff537b396e53e016fa6dabb73f61b7accbb91e0300fd470cfcd79f770
+  - path: "src/rootfs.cpio.gz"
+    algorithm: sha256
+    value: 246150892196ee5330fbfaa6be53d86163b0ad2548a9fa99471862cb853cbff0
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: d87b5d2680355f21dd5b149714b70024001b01bf0a9e07dc8a17111e4eb8ebf9
+  - path: "src/start_service.sh"
+    algorithm: sha256
+    value: 1a6dd9bc79c13005a32349fb508da53358a2cfa6745723c71c0544751f451844
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{Just_Another_UseAfterFree_challenge}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

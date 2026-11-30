@@ -1,0 +1,102 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-009
+name: "dreamer"
+slug: 009-dreamer
+original_name: "dreamer"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "URL: https://dreamer.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/dreamer"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 0bd083a68ced408529c9dabb62214b2af628409abe9dcd32f03233259c57cfde
+  - path: "dist/dreamer.dist.zip"
+    algorithm: sha256
+    value: 7416f17d518196b00a4b916629a36fd59b4d2a95287eb29041b00043a3126d2e
+  - path: "src/app/Dockerfile"
+    algorithm: sha256
+    value: dbc60636c7ca3db4923aec0dfca638c4ef9d23069e7d6afad3f65a7582915591
+  - path: "src/app/app.py"
+    algorithm: sha256
+    value: 61ba993cdde052fe8ccad4061468332656837e55ef6bc65e79e5ba9a92873f27
+  - path: "src/app/requirements.txt"
+    algorithm: sha256
+    value: cd1bf612bf86dbd4728cfc0a3dadc6986023fca238233141f85c94421e161da4
+  - path: "src/app/templates/add_note.html"
+    algorithm: sha256
+    value: be58aed9c2f8599c48db6d831e015d75cc77e369799e2d0ddf6a9e758af0c90d
+  - path: "src/app/templates/base.html"
+    algorithm: sha256
+    value: 74622f7b6dafc9e7c2b6814ed8ea25d371582154e3b11b2a86dd94a87c92689b
+  - path: "src/app/templates/edit_note.html"
+    algorithm: sha256
+    value: 4d1ba080893dfb7cb0a8eebcadcad883275b32f558c5faaa890dc01e87aa722f
+  - path: "src/app/templates/index.html"
+    algorithm: sha256
+    value: 5c6dc2279291537fc52f053b5d5b0bce948241e354c1d574ba09193ab7b8e9c9
+  - path: "src/app/templates/view_note.html"
+    algorithm: sha256
+    value: 3153c7b4b184c5d216d8a5d7fcc60d8a8fe45a5fdd025e794c231cf96b53380d
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 1e80359bbcaf40b2fbea64a8a0a8d5c0d1342ca559d57d9c2edd8644d76b578d
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: e4f133e66caa02bfb482a9006ba0249488b022d102b4acd9dc46f99ac94ba85b
+  - path: "src/nginx.conf"
+    algorithm: sha256
+    value: 8fa20de16f043848e2781eead34bb1b25b8ecb6866ca907bcd680f27d3e475c5
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{can_you_make_it_my_reality}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

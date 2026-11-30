@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-pwn-001
+name: "early"
+slug: 001-early
+original_name: "early"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "Pwn"
+description: "This is just an early challenge from me :) HOPE YOU GET INTO MAINSTAGE!!!\n\nConnect: ncat --ssl early.cbc2025.cloud 443 \n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "Linz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Pwn/early"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 92f10942a04c77cdccb47b4f3f967008b1eb00b2cc564f69878fa057b9048305
+  - path: "dist/Dockerfile"
+    algorithm: sha256
+    value: 504f1c282c49c3f444adb84666e68f019edfebe6c6a8068461578b3643fd0d9a
+  - path: "dist/early"
+    algorithm: sha256
+    value: 95f2f7936fa70dc36d3aa40c03ea4e714bc78b356bfa1483d4b8d22550abc82e
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: 3b6d82b7c688b6b363d84476a407e91788e259d8dee8021f80baf332a7ff71f7
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: 9b97af7ace1e41b76ed3a35797c16fde98969d8829e3457be2b774ff35dcd460
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 504f1c282c49c3f444adb84666e68f019edfebe6c6a8068461578b3643fd0d9a
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 17efaba42ebc29343a0578703951bfde71d51196448ec35f499841f018041e16
+  - path: "src/early"
+    algorithm: sha256
+    value: 95f2f7936fa70dc36d3aa40c03ea4e714bc78b356bfa1483d4b8d22550abc82e
+  - path: "src/early.c"
+    algorithm: sha256
+    value: 03d1e72f5239db94b54d995b49475ea7d4cab56b3aaea6f8d04af52df9cee5fe
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: c71a41130b1e691e67d6aa9c2c8d8422e391ecf4e37909ab270e9e885a1c143b
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 3b6d82b7c688b6b363d84476a407e91788e259d8dee8021f80baf332a7ff71f7
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{YOU_ARE_TOO_EARLY_FOR_RETURNING_ISN'T?_LINZ_IS_HERE}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

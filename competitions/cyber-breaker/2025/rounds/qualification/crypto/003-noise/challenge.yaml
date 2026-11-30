@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-crypto-003
+name: "noise"
+slug: 003-noise
+original_name: "noise"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: crypto
+original_category: "Crypto"
+description: "I find a way to hide and encrypt my message in the noise!\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Crypto/noise"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: e088bcf768ca9603e6bfb2a9cdea93c53385a1003d817ea2de4790cd52c3b7df
+  - path: "dist/crypto_noise.zip"
+    algorithm: sha256
+    value: 57d69709a7cced336f12eb662625fb66159ca527fc899d85a8b21ec5c444c8b2
+  - path: "src/chall.py"
+    algorithm: sha256
+    value: 8d291635b3549b8989e347422446a7a9ba22640c32cd106ffac991a202c75d4d
+  - path: "src/flag.png"
+    algorithm: sha256
+    value: 3dd8513d908bf404f3688795afda39a4975947aca3675a4de54ceb3e1719936e
+  - path: "src/output"
+    algorithm: sha256
+    value: 1667bc01ff83057ff54718170495833eb0b98a71f17f7b0548b36e04a3672ca6
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{EC89E0193D3D44B25EA}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-misc-004
+name: "flag-checker.death"
+slug: 004-flag-checker-death
+original_name: "flag-checker.death"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: "Misc"
+description: "Simple Flag Checker\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "bl33dz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Misc/flag-checker.death"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 46593330c0fa10fe87868b32c261fd287df6ea9277ad54c6c042b91d09a4ce1d
+  - path: "dist/attachment.zip"
+    algorithm: sha256
+    value: 4f4f1d4853a903f46491e0007dacf82a4155218bae0b0b7e3ce80b39fb8896aa
+  - path: "dist/flag"
+    algorithm: sha256
+    value: 820a2ff6af90d560331001047b832ef07b1291285f462cdcd84b599565a2cf9d
+  - path: "src/Makefile"
+    algorithm: sha256
+    value: ed69e1c61e1161c9794802cd5835ee05a7b31d159fdec6bab8b57e00d77a064d
+  - path: "src/flag"
+    algorithm: sha256
+    value: c2a9cb1634ef8ab1b9a0f171e73bb2756ad6005aca2ed150193bfa2776844371
+  - path: "src/flag.c"
+    algorithm: sha256
+    value: 9aea7f5a9ce21d9693ed6904d152672666cc71f526d23becf82bc77de23dcd22
+  - path: "src/pass.txt"
+    algorithm: sha256
+    value: 5853f49c2578b300d3158a7d07b24ea550960d4f0e4c2dc6b544c86caba1a845
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{easiest_rev_challenge_ad31f0}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

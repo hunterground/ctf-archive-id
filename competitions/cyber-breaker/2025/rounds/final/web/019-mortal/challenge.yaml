@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-019
+name: "mortal"
+slug: 019-mortal
+original_name: "mortal"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "mortal\nURL: https://mortal.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/mortal"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 3b1500b9889f2ff94eb5c017b0cc1968cb40bf1d04c0527279c64581629a2b2c
+  - path: "dist/mortal.dist.zip"
+    algorithm: sha256
+    value: e19cafda87abf661d2487cca935b6ebe021ca5b0bd1947da462f01479948ac5c
+  - path: "src/Caddyfile"
+    algorithm: sha256
+    value: e4b89b9ae4f7f9c5890de9e1ebe0ce15298d6940fa9ac9e1f1a5afd1da351f34
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 2f09370acb294169218eb49ee3cf4ebaeeb77610844d7c79c84ff345f04764cd
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 9aa343a9a8256dd963e3f4776d2f68640943f6ca3c5276e3e0734ccadce58bb5
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 66fc4bf66f49a9a365d2f910411f4bde9dceede336ebe924edaefefd7b2f8dcd
+  - path: "src/html/index.html"
+    algorithm: sha256
+    value: 518b78854a3f48969039cb35abcc2c065a239cf9165932c2b255142dd65a9698
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{mortal_with_you_is_the_perfect_end_for_us}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

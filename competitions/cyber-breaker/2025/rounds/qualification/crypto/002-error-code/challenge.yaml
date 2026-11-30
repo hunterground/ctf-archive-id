@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-crypto-002
+name: "error-code"
+slug: 002-error-code
+original_name: "error-code"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: crypto
+original_category: "Crypto"
+description: "I try to implement the Merkle-Hellman algorithm, but the decryption is not working. Can you help me find the error?\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Crypto/error-code"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 2d53c9e04e62338708ba0b8ea9e03f13552b58b489911cf7709e8a0ab78b35a0
+  - path: "dist/crypto_error-code.zip"
+    algorithm: sha256
+    value: 16de3ba70c6752f5567fffb832b05151a74f5d76d09fc13a6bef553360d61ba6
+  - path: "src/chall.py"
+    algorithm: sha256
+    value: 1713a191c4bf223e413dd6f380a26fa03ffcdf149c5f211ea8f3e9a75da87108
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 0961cefd0be167641ef9568a32715fa97fb35c6f8d5069ecf7f4cc132633e90a
+  - path: "src/output"
+    algorithm: sha256
+    value: 673b41a5d7a7f46d59a9fb8f4fcb6b205d6653c8ad6145ca54e51fb1108cdaf4
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{4_cl4ss1c_subs3t_sum_pr0blem_r1ght_9c209955}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

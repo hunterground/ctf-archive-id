@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-004
+name: "affine-cipher"
+slug: 004-affine-cipher
+original_name: "affine-cipher"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: ""
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/affine-cipher"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 417efcab0a0bdc6826f34c6572e1e5a82c83eb70e729f7c1895ef499eca68943
+  - path: "dist/affine-cipher.zip"
+    algorithm: sha256
+    value: 2c9d5536267633e2ae592b82c0552d8e328b1a695869e848cec3546d522530a8
+  - path: "dist/chall.py"
+    algorithm: sha256
+    value: 3cbb7582d72efcf6f24cd4f840ae7b5582a5d21e931d5c27c89326c32e8fadd6
+  - path: "dist/output"
+    algorithm: sha256
+    value: 502204f89f3439b08eb38dd124448ce36442c80647448e2abaf3673ea776b858
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 0581094a126b0d2ea78c24ade13d0730e168d1aced1dcc3bef385a1bf4069fdb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{L3ts_H4V1NG_fUN_w1tH_cL4SS1c_x1xiXi}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

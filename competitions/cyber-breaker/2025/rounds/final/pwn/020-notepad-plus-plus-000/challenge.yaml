@@ -1,0 +1,111 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-020
+name: "notepad_plus_plus-000"
+slug: 020-notepad-plus-plus-000
+original_name: "notepad_plus_plus-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "notepad++.exe\n\nConnect: ncat --ssl notepad_plus_plus-000.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/notepad_plus_plus-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 3f3ea15f4dc4d75a0e665f5963f6e794ad2193bcd9d4cfbc0fa2f0ed9877199e
+  - path: "dist/Dockerfile"
+    algorithm: sha256
+    value: dfa12215e8e77645441cfe139c670a3083163ee225aff9b9c3eee53fbe156113
+  - path: "dist/flag.txt"
+    algorithm: sha256
+    value: 967e26cd5fa709c34ae8aa7da52c4bf97e2773d748b6919733a7c245af0fb328
+  - path: "dist/ld-linux-x86-64.so.2"
+    algorithm: sha256
+    value: 6c5e1b4528b704dc7081aa45b5037bda4ea9cad78ca562b4fb6b0dbdbfc7e7e7
+  - path: "dist/libc.so.6"
+    algorithm: sha256
+    value: e7a914a33fd4f6d25057b8d48c7c5f3d55ab870ec4ee27693d6c5f3a532e6226
+  - path: "dist/notepad_plus_plus-000"
+    algorithm: sha256
+    value: 9f490215dc8ade23ffbfdbb7320f25b9a3084cd347ff5592579ecd326eaf2a89
+  - path: "dist/notepad_plus_plus-000.c"
+    algorithm: sha256
+    value: 646da5f6b508fcd93072ede199c0a558d480e00f5429021bc2e88095d3111926
+  - path: "dist/notepad_plus_plus-locked.zip"
+    algorithm: sha256
+    value: c165df034354dd3adfac7e6d241e06e4536e3257b808abbed3a1675598ba6aca
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: e7bf740bbae039b46a106e530aace594d56a62cbdde5ef2ac1b83ffe16c33de4
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: ce163805ba0276b62b049679d635112d450bc159841cbc8c65be95fa5b77e3a2
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: dfa12215e8e77645441cfe139c670a3083163ee225aff9b9c3eee53fbe156113
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 6c79e687a1ef92a86751775a94b4897d78d3893a4dc3d27d803a8d86cffa273a
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: bac379ca71d96b360ce853337ae53dfb73266de20c1dce6d98082403a17ad0c2
+  - path: "src/notepad_plus_plus-000"
+    algorithm: sha256
+    value: 9f490215dc8ade23ffbfdbb7320f25b9a3084cd347ff5592579ecd326eaf2a89
+  - path: "src/notepad_plus_plus-000.c"
+    algorithm: sha256
+    value: 646da5f6b508fcd93072ede199c0a558d480e00f5429021bc2e88095d3111926
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: e7bf740bbae039b46a106e530aace594d56a62cbdde5ef2ac1b83ffe16c33de4
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{i_used_to_code_in_notepad++_btw_004cb21}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

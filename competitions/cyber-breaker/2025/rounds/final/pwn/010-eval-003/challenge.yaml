@@ -1,0 +1,99 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-010
+name: "eval-003"
+slug: 010-eval-003
+original_name: "eval-003"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "eval again (2)\n\nConnect: ncat --ssl eval-003.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "ramdhan"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/eval-003"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: e4d5a5b7545900b30e977533910f19a7de29ab19815131f96bd4564104085152
+  - path: "dist/dist.zip"
+    algorithm: sha256
+    value: 4c07f0d83a4c12904d0819d9a5d4f5f21b6db6da1b5de34a4ebb23fd6bd1eb2b
+  - path: "dist/eval-003"
+    algorithm: sha256
+    value: 712fe9976bd1b9826c04dbb94d60dcad8bdd8cfbb36523a8bd3f62b7d36b4076
+  - path: "dist/eval-003.c"
+    algorithm: sha256
+    value: 1e41f4d21e2941535bf64dca4cbd7c740aa30890c72bbfec8324eb1d8352e828
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: 54581e64679ccdac91bc2760992e09664006ca4289502655fb3c7bc7e8ec3044
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 17642ff58f323ea63f5758bf7c54111aa440f1c076500cb26b668c6a063918cd
+  - path: "src/Makefile"
+    algorithm: sha256
+    value: 9a8ac908e56dd81a8ba76e69e32bcc57c24e13a7313606dcac61c31e3864f79b
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: ade7aa2aecdf45c4d1719b2896937feb2335417b54dac044fc1162010781a453
+  - path: "src/eval-003"
+    algorithm: sha256
+    value: 712fe9976bd1b9826c04dbb94d60dcad8bdd8cfbb36523a8bd3f62b7d36b4076
+  - path: "src/eval-003.c"
+    algorithm: sha256
+    value: 1e41f4d21e2941535bf64dca4cbd7c740aa30890c72bbfec8324eb1d8352e828
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 73e84c23e09bcd88a549749660c628f5c1e1bd479d803682ef3d8a034ebf7398
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 54581e64679ccdac91bc2760992e09664006ca4289502655fb3c7bc7e8ec3044
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{open_mmap_connect_send_8f23a}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

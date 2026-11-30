@@ -1,0 +1,114 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-002
+name: "SaaS Notes v2"
+slug: 002-saas-notes-v2
+original_name: "SaaS Notes v2"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "A new SaaS Notes version!\nURL: https://saas-notes-v2.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/SaaS Notes v2"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: ff93945a1781808a79976611b7329460e2bc460b774d870a2150387e3b721265
+  - path: "dist/saas-notes-v2.dist.zip"
+    algorithm: sha256
+    value: b19cd04f0e0b79dee4862df5b93d3070b06ef559b3616ce3b2628a8046ce649a
+  - path: "src/app/.env"
+    algorithm: sha256
+    value: 3539058a06d77fe9b3b74b528ff3802988ba133eff42de2fd0cc968fde1d946b
+  - path: "src/app/Dockerfile"
+    algorithm: sha256
+    value: cdf9c333863a68368e996efe8db51d641f14f1fb34635e60faf83ef7943e381f
+  - path: "src/app/auth.go"
+    algorithm: sha256
+    value: 402c6897e0f7a73b8e454d8b773d2485294f169c4b22c8d07fff1bf12bfa5132
+  - path: "src/app/auth_handlers.go"
+    algorithm: sha256
+    value: b0532f2a0d333a44c28bf280b75b53db169ff921c5957a354f45c2a5517cd388
+  - path: "src/app/database.go"
+    algorithm: sha256
+    value: c36f4ccf9eb67c697eab00f7c1a110f19f6f7ff7f879acce1c4f5bc9e049faea
+  - path: "src/app/flag.txt"
+    algorithm: sha256
+    value: 610bf679826f7cacc962aa254576f79199d6a56435e60dc34e2b84822de277c7
+  - path: "src/app/go.mod"
+    algorithm: sha256
+    value: 44755109ff947168a655939eda8e28cb78a0f6dd469c677f6f5105e7e430e0bc
+  - path: "src/app/go.sum"
+    algorithm: sha256
+    value: 3be97656e974415c3e27ed12a3deecc625f04c682d5f7a52ec09ac3dce924d39
+  - path: "src/app/handlers.go"
+    algorithm: sha256
+    value: 37eefde9e683ac453937b31ff308b145f42c23027f94800de4a7522dc487892a
+  - path: "src/app/main.go"
+    algorithm: sha256
+    value: 3f732544eb753d99af4fe8e1d49dec87e5dd989b38185d9020d7e3697c574cc9
+  - path: "src/app/models.go"
+    algorithm: sha256
+    value: 9800cbb9d434ff836c1f18cd813400489e0cb216bb2b33a0cd49cc72070577f6
+  - path: "src/app/static/app.js"
+    algorithm: sha256
+    value: 2858ea926ad22669ca53ed5d1e07ee591da9efdfad4952fa46535fcd4572f3f5
+  - path: "src/app/static/index.html"
+    algorithm: sha256
+    value: 3674aba210df4165e0bab3447c94c8170cf2b195b7a19336a300da8971d77b28
+  - path: "src/app/static/style.css"
+    algorithm: sha256
+    value: 0108f7630415021fc477c9e1e1a43342c58df70915c014919f5f7c6df48e2962
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: a29e8faec5e59a7bad312df07b98bca07053f50a6deb649b4098e84e5f4e3a53
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{congrats_for_solving_saas_notes_v2}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

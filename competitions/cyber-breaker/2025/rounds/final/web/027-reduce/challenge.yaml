@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-027
+name: "reduce"
+slug: 027-reduce
+original_name: "reduce"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Reduce? What is that\n\nURL: https://reduce.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "daffainfo"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/reduce"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: ca1237f2f26876cd89e771bf5c549120353447448adf62215a0e728e0288e7e9
+  - path: "dist/reduce-dist.zip"
+    algorithm: sha256
+    value: 5cf49748515171bea748b331677e9f26d1984e2420dd3ce0b6012939d2b9e2ff
+  - path: "src/app/Dockerfile"
+    algorithm: sha256
+    value: c5fdd183627bb04a14a11e854fce64ebf53373925a362bea5073e29ee6fb93ab
+  - path: "src/app/app.py"
+    algorithm: sha256
+    value: 83650a1ef0ab6b1edf0a13ade4d326b3d48d3798a5ccff03d44f4f6799c40077
+  - path: "src/app/requirements.txt"
+    algorithm: sha256
+    value: c0862201e27e10f591cc0e3fb8d1dd4f6a4af2559d04a71fb0cb142d59b2f6b7
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: d5dba7cabda37f507b70ec0c308b2ac839bb88b910cdcd7e988e4c2af1ca7977
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: b3e12065e4f3d1e6b75968e299994cef2f5c497c752ddbd8dd75c0b37af07c0e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{58f389c44298bda3bd2f53464000f111}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

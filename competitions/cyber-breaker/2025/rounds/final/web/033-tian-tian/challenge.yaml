@@ -1,0 +1,102 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-033
+name: "tian-tian"
+slug: 033-tian-tian
+original_name: "tian-tian"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "tian-tian\nURL: https://tian-tian.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/tian-tian"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 7ad0754d4c34616bfd8ee38825fcb1b4ddf6f7622a71a1ab19b9993d12ad2aa1
+  - path: "dist/tian-tian.dist.zip"
+    algorithm: sha256
+    value: 324a8edf712157c4a8d05f63e4f69919f9ce23628ff8bb9164e8785a05ac4ec8
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: 8f733d06cac1d1beb6aa2128942a1f82c19ce7d890dc2271da648273f8aa0242
+  - path: "src/src/Dockerfile"
+    algorithm: sha256
+    value: bda5c0b5c090133b2150566e6c2aa0ab97f76ef237a6a890bc28a61e775ffe7f
+  - path: "src/src/middleware/auth.js"
+    algorithm: sha256
+    value: 91800239904e67dae50b45ed00e50fbdee44c5e4936a6c2ce308e4016b43cd2a
+  - path: "src/src/models/User.js"
+    algorithm: sha256
+    value: 2ba0de5a505521bcf90f170ad6ffafc9be6ac085e33a321269a5a6f53d3f1e93
+  - path: "src/src/package-lock.json"
+    algorithm: sha256
+    value: 2f405efbb5996d64a6cab017e58e52acd20fb48028a63ae1ae1e92fc7a59f408
+  - path: "src/src/package.json"
+    algorithm: sha256
+    value: 05eab67bd27afa7256e37112754c63cfc5e2a0d732c0d3d93d24f4b44a56b6e1
+  - path: "src/src/public/app.js"
+    algorithm: sha256
+    value: 593d7e644bae1206483793254ad295afab45dbab712887f1fe1b4b9a8777788b
+  - path: "src/src/public/index.html"
+    algorithm: sha256
+    value: 8744d75012ee45209dba62ee2685182917e8cff0eb84d55e8f29c04def4c7e4d
+  - path: "src/src/public/style.css"
+    algorithm: sha256
+    value: 131bb7f93b725ba9b17f6d8c6ca2e2376dafe396bf85d1f5406dc106cac02900
+  - path: "src/src/routes/auth.js"
+    algorithm: sha256
+    value: afe05e0428865c0b19e82598903a32c243de893a4506f299fc3f30daf556f495
+  - path: "src/src/server.js"
+    algorithm: sha256
+    value: 507ca6d5130b3394946924e3948004c3b775704888ab2d5d7073c27f62702d42
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{tian_tian_tian_tian_tian_tian_tian_tian_tian_tian_tian_tian_tian_tian_tian_tian}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

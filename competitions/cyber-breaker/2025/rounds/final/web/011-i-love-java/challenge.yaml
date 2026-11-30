@@ -1,0 +1,132 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-011
+name: "i-love-java"
+slug: 011-i-love-java
+original_name: "i-love-java"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "i-love-java\nURL: https://i-love-java.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "bl33dz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/i-love-java"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 1888180c86ba419d1a5c40ae3cc1084003509b5de5bc2a2ec4af6003deb3c70b
+  - path: "dist/pass.txt"
+    algorithm: sha256
+    value: 8d5a9fb512a3bd3437481028cfa42dd8b89642b1843402b064d4a620a5f1b1c6
+  - path: "dist/src.zip"
+    algorithm: sha256
+    value: 57735c9a3b1d9d0a0f6d9601af401ad7390165e19b4f22322fde108b65b4fc0f
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 3c210ada924fac0c211dd744edbcf9ad1e060eccc568efe2d6230ef60848f278
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 31492e49b568b5319720fbfab97b1de5fd34b519df27ac3b6d6baaf402b48515
+  - path: "src/javana-greeter/Dockerfile"
+    algorithm: sha256
+    value: e6a937b98cb6671413527d672e801b594eded6f64f1ec492f13d9499801f9200
+  - path: "src/javana-greeter/pom.xml"
+    algorithm: sha256
+    value: 2d5321d0212bf32f26a1a2e3cf56201a9beb38808f84b01003e7cb8ab0701dff
+  - path: "src/javana-greeter/src/main/java/app/bgz/javanagreeter/Application.java"
+    algorithm: sha256
+    value: dc659dfc208cbfdf5c2f8bb500873f403ba3b5bb6b6a4eefe35a7999e8129ad8
+  - path: "src/javana-greeter/src/main/java/app/bgz/javanagreeter/HelloController.java"
+    algorithm: sha256
+    value: 51fa055e8975d11b9ecc5eecc43635227d56230b4ef9741603cd3ba393f98886
+  - path: "src/javana-greeter/src/main/resources/static/index.html"
+    algorithm: sha256
+    value: 8ed9978da6baf4dc8ab13534daea9f54a7ae962104351264da103bea213703e6
+  - path: "src/javana-greeter/target/javana-greeter-1.0.0.jar"
+    algorithm: sha256
+    value: 383dbbaf8124fc77401844a845256f87dba6a7cde4446d768549c8a4bce7e398
+  - path: "src/javana/Dockerfile"
+    algorithm: sha256
+    value: e9a40c60bb9dacb42024210cdc44c984012bd9142cfb3418a2ea4dd8fa842488
+  - path: "src/javana/pom.xml"
+    algorithm: sha256
+    value: 1c8e4d8b423a22e13f6d6447c055f9be2d8824e7cd2b266c42aecb87a1e17c1e
+  - path: "src/javana/src/main/java/app/bz/javana/DashboardPage.java"
+    algorithm: sha256
+    value: dfa50edfd64153786110b5f8b2eca9442cf3f38fb5e0cb497ab345c3feaf548f
+  - path: "src/javana/src/main/java/app/bz/javana/LoginPage.java"
+    algorithm: sha256
+    value: 9ada125bb8fc62c4dec3284b3bc59001b41a37f98c5a60487091ce02ddfd62e4
+  - path: "src/javana/src/main/java/app/bz/javana/RegisterPage.java"
+    algorithm: sha256
+    value: 8e09148424616c62390eaa9556f9a936d5f55dd5a2167876366172b26dd40ed2
+  - path: "src/javana/src/main/java/app/bz/javana/api/LoginApi.java"
+    algorithm: sha256
+    value: aaf140a758b9c1b37733d3e530fc0037fa7c6a76a095807b0d68696784bb32ac
+  - path: "src/javana/src/main/java/app/bz/javana/api/RegisterApi.java"
+    algorithm: sha256
+    value: bb803907de102a4e0ac7b635717ae3019796482860f182c72c74b79f527953e6
+  - path: "src/javana/src/main/java/app/bz/javana/api/UploadApi.java"
+    algorithm: sha256
+    value: 77ce8f85a337abc11dac2fd81ca212b6891f0fac517c40bb0c237501dca60389
+  - path: "src/javana/src/main/webapp/WEB-INF/jsp/dashboard.jsp"
+    algorithm: sha256
+    value: 14ac42a25fe961b352ab678d3ef066d13774746d72476d98409db5b21e055b0e
+  - path: "src/javana/src/main/webapp/WEB-INF/jsp/login.jsp"
+    algorithm: sha256
+    value: ca449bd48c5463c19007a06cfebcbb4d54e5e2f3cc004c5c24dba0a549dbebf4
+  - path: "src/javana/src/main/webapp/WEB-INF/jsp/register.jsp"
+    algorithm: sha256
+    value: 5b3ac099fd58690d2db8651013b58fd40e323a960a4e2093c673d23bd5fd9fc2
+  - path: "src/javana/target/javana-1.0-SNAPSHOT.war"
+    algorithm: sha256
+    value: 0419f1a69ea365923dee3b5a0be274b8abb84e79c736d02b104c340229c1ce4b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{i_hope_this_is_easy_enough_for_finalist_a0c29d}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

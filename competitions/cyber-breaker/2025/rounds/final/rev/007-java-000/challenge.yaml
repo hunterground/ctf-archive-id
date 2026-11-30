@@ -1,0 +1,93 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-rev-007
+name: "java-000"
+slug: 007-java-000
+original_name: "java-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: rev
+original_category: "Reverse"
+description: "I love jawa language \n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Reverse/java-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 4667147094b2b4cfed9b601e40f4e84d712d9a8190ec4d1e4885e5fefa087fed
+  - path: "dist/java-000.zip"
+    algorithm: sha256
+    value: 1292b2db74f054ab0aec86e1e29e69bf4959be8401cafa76631044046016cbf1
+  - path: "src/A$aa.class"
+    algorithm: sha256
+    value: 9017eddbefb42b0ac334ebeb9adafefb9e27a554dfd8978172f6f5bbef22eca8
+  - path: "src/A.class"
+    algorithm: sha256
+    value: 6b9a3a1e5143dc2883270224b66e44978be3078000455a0710d77cc5a7f10da9
+  - path: "src/A.jar"
+    algorithm: sha256
+    value: 290a4c02b5436d9a3b2ff49d09481a6545674ff9461ed9d9beb8f7a65d40e99e
+  - path: "src/A.java"
+    algorithm: sha256
+    value: b5385d4063073ef0f2c22a2e023e7533d74e2d51cb14f5e3798570775e958a42
+  - path: "src/kek.py"
+    algorithm: sha256
+    value: 8fe2c1d6a15d15cc15064dbfbb57299355309e39a46277b1fcfa42104a796a70
+  - path: "src/manifest.txt"
+    algorithm: sha256
+    value: ca82906257083e7401463e65d3859bf9b76143a4b59f2d623735b13940d33bcc
+  - path: "src/sol.py"
+    algorithm: sha256
+    value: 8df6d28ea57fe3439a84a8c99373e2f4177fc80ecc5ee4d69af012f445df64be
+  - path: "src/sol2.py"
+    algorithm: sha256
+    value: e48763e514ca4a14e922a16542586899b6d57a6160ce5a174811346c45761f7c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{1048840794624136146456260272312098311007367935727105708103833326418620587219077403791627000915209376172976011261792815612093722456570209822952503906432116}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

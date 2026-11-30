@@ -1,0 +1,75 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-028
+name: "secret-function"
+slug: 028-secret-function
+original_name: "secret-function"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: "My friend and I created our own cryptosystem. We agreed on the same key and secret function. However, I can't decrypt his message. Oh no! Maybe I used the wrong coefficient for the function. :(\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/secret-function"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 6c3c4a4b91861971849410a3071b29b55cc4a369ed7b9b15592d21486224fcd6
+  - path: "dist/secret-function.zip"
+    algorithm: sha256
+    value: ede9ef51ecbf2b13de04d792ad1817e74e9d024920b9a1b89ff09d2e8d702430
+  - path: "src/chall.py"
+    algorithm: sha256
+    value: ea3858cfd771947bee80c60ff3157941e3522b9b2687c9de72222452497fbd17
+  - path: "src/output"
+    algorithm: sha256
+    value: cd4289df7ac9d1bfaf67c66c1603884bf5f4a4bc0cd356470ef2d6cc9c7ebd04
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{O0Pps_0ur_FunCt1oN_iS_n0t_th3_s4m3_H4h4}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

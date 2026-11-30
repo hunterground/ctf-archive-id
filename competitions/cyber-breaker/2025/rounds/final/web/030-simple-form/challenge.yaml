@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-030
+name: "simple-form"
+slug: 030-simple-form
+original_name: "simple-form"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "I have a very very simple form\n\nURL: https://simple-form.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "daffainfo"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/simple-form"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 30c23f79bafa0fc3432f09815416d2b65281e2bb2a489e68f053a57b5e8706b1
+  - path: "dist/simple-form-dist.zip"
+    algorithm: sha256
+    value: 7e95fb7efac947574487a2f151d71e9fd0bed351644a0e93640174ca73cab750
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: d6be9bd2711ff9259a7e06070bcb79c20ceca25d59fb81162107ae5af64b2111
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: 8137c9453303dbccdc22146a16e5ba737db8b1123dc27a19a08b9b2533048288
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 65379e9df06b1cd3b6b17edb155db6cb670670e3d73a5fb3f3a863da050ea6f9
+  - path: "src/src/index.php"
+    algorithm: sha256
+    value: 5def350cc1acebda5a645014d9c502d88d9a4d7bd2351350a41418efea898668
+  - path: "src/src/uploads/index.php"
+    algorithm: sha256
+    value: c81acbe81ae8f05abae6cf1bd187db6ee3a2ec0fe7320400af16776322676987
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{e6166d363587dc03a199fded40fdfd03}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

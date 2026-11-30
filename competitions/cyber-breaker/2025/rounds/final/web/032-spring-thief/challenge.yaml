@@ -1,0 +1,99 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-032
+name: "spring-thief"
+slug: 032-spring-thief
+original_name: "spring-thief"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "spring-thief\nURL: https://spring-thief.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/spring-thief"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 24e76f7579c75dac220d0a9a366790295642dc7853ad7ef77c3952a0199e9207
+  - path: "dist/spring-thief.dist.zip"
+    algorithm: sha256
+    value: a0285c747ea76c3ad4be98a0155514af00fd6d29e02b6ca9fa0cf5eaf22607f9
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: af52a88f7867404692ee7c32305357734ba3052cbd1b7e81ac08602a7846b2a6
+  - path: "src/app/pom.xml"
+    algorithm: sha256
+    value: 13d24585d315515a9bda0644f2987a36095c38c798b4aaf4edf695146942beb8
+  - path: "src/app/src/main/java/com/example/springthief/App.java"
+    algorithm: sha256
+    value: 4cbc2bf61d74aa46bd9e52a85a28b6f81929e7f54413f4583cc143a3f3a7c1b4
+  - path: "src/app/src/main/java/com/example/springthief/Note.java"
+    algorithm: sha256
+    value: 3c819104cb92a977013e3127bccfd655dd779ba0ff4f051ed367b6e865a15c6c
+  - path: "src/app/src/main/java/com/example/springthief/NoteService.java"
+    algorithm: sha256
+    value: d4170fd8ecb7afe5f22d6371971917ba13eb18de568067b0bf346ee154dd4ef9
+  - path: "src/app/src/main/java/com/example/springthief/User.java"
+    algorithm: sha256
+    value: 3677e56fe60bf52e30a6820313cec513bf24c44a7dc44a0d73c04d91bab0a8ac
+  - path: "src/app/src/main/java/com/example/springthief/UserService.java"
+    algorithm: sha256
+    value: 39d0ef3321bb447049c04861aaefe9d8278f921bbe4d6281142e04e08be61fa9
+  - path: "src/app/src/main/resources/static/index.html"
+    algorithm: sha256
+    value: 2ccdc998f16e103f3c98b3c14f4bbc75c711b222c96268bec44d7641fb470ab7
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 3e5508269709b2e0ad68c6042075cd519b89bbe86ef8452ec7cd13950990d85c
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: e303be2e2d9dda685aeaec80bccc91723db36bc10b772b8d993fbb147d9650e3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{ender_lilies_quietus_of_the_knight}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

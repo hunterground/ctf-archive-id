@@ -1,0 +1,129 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-004
+name: "balalaika"
+slug: 004-balalaika
+original_name: "balalaika"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "balalaika\nURL: https://balalaika.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/balalaika"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: b82362134bd446cb1531477ae817f47c98baf17c2f76245c936ec527bbb033a8
+  - path: "dist/balalaika.dist.zip"
+    algorithm: sha256
+    value: 3d6d15d2971ee985b4c798eab3cec3d438e446ffc49c5f5306447e60d158066c
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 809dd2a41c9be56f3dda63d5c090c72e4fd1156edd37057eabe2472385c891ab
+  - path: "src/LICENSE"
+    algorithm: sha256
+    value: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+  - path: "src/build.gradle"
+    algorithm: sha256
+    value: 8cca458914d140cf76085401a9585d1dd929f9a43d1b62facc2157c98b8c83ad
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 40bb3432cef9e723431860f7ea099450db052e1c88dba3a57e77454f01127ceb
+  - path: "src/gradlew"
+    algorithm: sha256
+    value: f96a757581fe5292465e3f3393380bd11fd8086d450b92e7c693da6513f583fe
+  - path: "src/gradlew.bat"
+    algorithm: sha256
+    value: af835f98787e9269af5a046edcb821a592fed372139df7b947b471a63cfc236b
+  - path: "src/settings.gradle"
+    algorithm: sha256
+    value: ae593e1a43aa96db8976edce8ffcbe0547796bf2103a8978dcfe87a0cf41bf3d
+  - path: "src/src/main/java/com/cbc/balalaika/AuthController.java"
+    algorithm: sha256
+    value: afdd96630ef4cec2d24421d5821174cd017a2a04d2edd39a40bdd030078b8bcc
+  - path: "src/src/main/java/com/cbc/balalaika/AuthorizationService.java"
+    algorithm: sha256
+    value: bb0962a4028d4e4968c99f36cbe6a1b9b0a3c96bd807e279ab3472aaff00d38c
+  - path: "src/src/main/java/com/cbc/balalaika/BalalaikaApplication.java"
+    algorithm: sha256
+    value: 2336d710e5f2bd321f21b4899a642274cf255e71d74a4c40fefb2944033c6963
+  - path: "src/src/main/java/com/cbc/balalaika/MainController.java"
+    algorithm: sha256
+    value: c43dadee3f83f1d3c70862ef55081c511580d4642735036c0d5356ef45731c72
+  - path: "src/src/main/java/com/cbc/balalaika/Note.java"
+    algorithm: sha256
+    value: cef9b222111d097e9e59afcf764c3c795d9e5ca416e0377dd88b5eb3d528ed6f
+  - path: "src/src/main/java/com/cbc/balalaika/NoteService.java"
+    algorithm: sha256
+    value: 995b6841d5fa7ffaa6ccfafa3bb1987c7da34936594e391a80e6ea1625940a1b
+  - path: "src/src/main/java/com/cbc/balalaika/NotesController.java"
+    algorithm: sha256
+    value: 78e495d453fffd9a991b0ea3ed72dd8d970c824f3be47db439d34cb2607e687a
+  - path: "src/src/main/java/com/cbc/balalaika/UnauthorizedException.java"
+    algorithm: sha256
+    value: 64d9d93867b9c1dd4958f0d672569aea35817eb10dee4182a048b9bf9ea62eab
+  - path: "src/src/main/java/com/cbc/balalaika/User.java"
+    algorithm: sha256
+    value: 1fcd6117e47c37c51f39ea5021d8a808eef1e5fc59dac6706f7f7ec5809c51a9
+  - path: "src/src/main/java/com/cbc/balalaika/UserService.java"
+    algorithm: sha256
+    value: d259187fddad61f53406c582b7f482966378c7609bbfc688de45f4c142519c57
+  - path: "src/src/main/resources/application.properties"
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: "src/wrapper/gradle-wrapper.jar"
+    algorithm: sha256
+    value: 575098db54a998ff1c6770b352c3b16766c09848bee7555dab09afc34e8cf590
+  - path: "src/wrapper/gradle-wrapper.properties"
+    algorithm: sha256
+    value: e61999a08411464e6f6c35fae696548f42b00396817da4149a5114bf9c540633
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{balalalalalalalalaika}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

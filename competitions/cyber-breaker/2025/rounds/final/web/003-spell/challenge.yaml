@@ -1,0 +1,135 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-003
+name: "Spell"
+slug: 003-spell
+original_name: "Spell"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Graveyard.\nURL: https://spell.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "Linz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/Spell"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: f8d4643bfb70709a3a247a89207b8957ba8717d74363397f30fd719a8860b8e3
+  - path: "dist/spell-locked.zip"
+    algorithm: sha256
+    value: 2882fcef8c6d191b10371305290e8a23029f6c7efebe5d2faf55ac4387282e35
+  - path: "pom.xml"
+    algorithm: sha256
+    value: bf3a19035b64f13b5f3259e91cf25d13483b20fea028bf5d93892f1f61adece4
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 07da4c206ac8473a6981000e0157be83ab7cbca411d7ee4552035b482ee99143
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 4968b636c7e268ea11720f70d6cf5ce3d5b26b17c2571d5e5e4715ad633fd777
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 334876927bd88759cbb48a29e6ecf1db55e1ad5ea91b2e914ac05f5f39d7c9e1
+  - path: "src/main/java/ctf/spel/Api.java"
+    algorithm: sha256
+    value: 0c76d6be97b4c8cae8183280780ef417f1842e2980d569555f0db38be3f06081
+  - path: "src/main/java/ctf/spel/App.java"
+    algorithm: sha256
+    value: 9281008eacdabf6432410efd859b1c6047e0429a4afcf3d33fa7bfed99539ed6
+  - path: "src/main/java/ctf/spel/Bootstrap.java"
+    algorithm: sha256
+    value: ee7e6a70e337ed0c048e90cc008535108045db5af60cf840183162e58c0c4ad6
+  - path: "src/main/resources/application.properties"
+    algorithm: sha256
+    value: d8a555e518d1b19ba6c46411566d495cb86acfd57649bd30033701afa5d18cd4
+  - path: "src/main/resources/schema.sql"
+    algorithm: sha256
+    value: 4fa992dd204e63b9e21e6518c9a05413ec4f5183bc0e8be32ebe3c1e139b87d9
+  - path: "src/target/classes/application.properties"
+    algorithm: sha256
+    value: d8a555e518d1b19ba6c46411566d495cb86acfd57649bd30033701afa5d18cd4
+  - path: "src/target/classes/ctf/spel/Api$LoginReq.class"
+    algorithm: sha256
+    value: 156db56b2799f57efef1c5a35600c8eaa524e45ade0ee99ab4594eae98bdb83a
+  - path: "src/target/classes/ctf/spel/Api$NoteReq.class"
+    algorithm: sha256
+    value: 9e73ec5ebe51c8554d373f7dc58e97b5a5e817a4665aad0d595a081efaf1f542
+  - path: "src/target/classes/ctf/spel/Api$NoteResp.class"
+    algorithm: sha256
+    value: c2d200e92a02d2e176eb79eff5fa682f1c6e7bcc7e72092ab8571a5dfc7cf1e7
+  - path: "src/target/classes/ctf/spel/Api.class"
+    algorithm: sha256
+    value: 3c79b568ee1cea6413b7ce27c62bf57102531491a8af7823a8711ecabf4cf27b
+  - path: "src/target/classes/ctf/spel/App.class"
+    algorithm: sha256
+    value: 1d3bbfb2136e0995c940f6d170fc60789abd7489a9af1c5c1db6938cf98608e0
+  - path: "src/target/classes/ctf/spel/Bootstrap.class"
+    algorithm: sha256
+    value: 82c5b66625bc09dd5fd0eef1b455d22109e3891109e27f379c2250de76abf599
+  - path: "src/target/classes/schema.sql"
+    algorithm: sha256
+    value: 4fa992dd204e63b9e21e6518c9a05413ec4f5183bc0e8be32ebe3c1e139b87d9
+  - path: "src/target/maven-archiver/pom.properties"
+    algorithm: sha256
+    value: 0b6d110de4e7ebfc66f1049d9ad6a156800bd8fa23d0e3694ca0deb34f456aaf
+  - path: "src/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst"
+    algorithm: sha256
+    value: aedfebf4f0f59a23d5f480734f0d3c3ad4cbf8b60824b88bc6a772ab4ab8ffb8
+  - path: "src/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst"
+    algorithm: sha256
+    value: 3c7eeb2982aec1fff7ac5f5c1e0b46dbad70fc6799329a6b5db87b1c8920db01
+  - path: "src/target/spell-1.0.0.jar"
+    algorithm: sha256
+    value: c72f7faaaeeb3b6911edc1e584d30545d5782122d859674d39686a12823656df
+  - path: "src/target/spell-1.0.0.jar.original"
+    algorithm: sha256
+    value: 1b5ef0e32b53b152dba6e0900642972449aaf37233d331338a530f4ec74f78cc
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{YOU_ARE_THE_GREATEST_MAGE_EVER_SPELLLLLLL_LINZ_IS_HERE}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

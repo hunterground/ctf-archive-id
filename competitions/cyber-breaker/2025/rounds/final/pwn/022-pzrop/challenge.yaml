@@ -1,0 +1,102 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-022
+name: "pzrop"
+slug: 022-pzrop
+original_name: "pzrop"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "just rop\n\nConnect: ncat --ssl pzrop.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "ramdhan"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/pzrop"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 40e3c4907c010131216412e30074424a12c3a02c6cc0630fd2b2ef6320425055
+  - path: "dist/dist.zip"
+    algorithm: sha256
+    value: bb020f4643f330333d188b038ff8339b6d47ac2c588dc0ad47a8410a198c8334
+  - path: "dist/puzzle-rop"
+    algorithm: sha256
+    value: 5b5a4f835836d6659e42c7aff19f5813ab6ea20a1341754ed1f1f99ef5fd0f15
+  - path: "dist/puzzle_rop.asm"
+    algorithm: sha256
+    value: cbfa3e51cc44610d6d4265b12e733cc02ded34c0ce0b001c7e8dadbd3eb735cc
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: 3e3f120119ea07c5ce8285aa1ef6145b7486901d65ded0d96b9cdeedb58c0b8a
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 726ed31ee49b5e7117b89ed3edb9cd08eacb1c759e01101800e143e87ec04f1a
+  - path: "src/Makefile"
+    algorithm: sha256
+    value: 3662cf4506a63677a284aa6b979df39acfd0519f741fa38e635160828919bbf0
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 6e5de98bd2cbfaaea925e1f86fc1918f6bda795a311ec451e308e3d7201c74d2
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 120aca8b4c26e6730b2f7c4f83131c75f47715aa30cfb5ff8f79eae3f5bfd769
+  - path: "src/puzzle-rop"
+    algorithm: sha256
+    value: 5b5a4f835836d6659e42c7aff19f5813ab6ea20a1341754ed1f1f99ef5fd0f15
+  - path: "src/puzzle_rop.asm"
+    algorithm: sha256
+    value: cbfa3e51cc44610d6d4265b12e733cc02ded34c0ce0b001c7e8dadbd3eb735cc
+  - path: "src/puzzle_rop.o"
+    algorithm: sha256
+    value: 3b771718a23fb3acc276e5919a9ced9759a8b74e367d5cc30893aa9c75c9fc20
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 3e3f120119ea07c5ce8285aa1ef6145b7486901d65ded0d96b9cdeedb58c0b8a
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{pop_pop_pop_flag.txt_rop_v1_af43d}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

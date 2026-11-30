@@ -1,0 +1,102 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-012
+name: "lagtrain"
+slug: 012-lagtrain
+original_name: "lagtrain"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "A lagtrain\nURL: https://lagtrain.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/lagtrain"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 92f00653552ec5a7c72b88a8ebe3475765323fed5557d091c4f9b1d6cb9af402
+  - path: "dist/lagtrain.dist.zip"
+    algorithm: sha256
+    value: 6e1095869ccfaaac7e6261c04401bdf477f9470ed4d6e709493228d9828499ac
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 6afcf95507c80ed31012ffefd8561a5b5a349431b2ed8dd158923a312db82518
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: ba74ce00e78d3b5b1ef39b424fcc8601ca32f46ab5288b60162fd9b7fe03f809
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 0b462fa0f84a86568c521ba062e04d7dd2106152a094115b7f69e6f4e23f07a9
+  - path: "src/proxy.conf"
+    algorithm: sha256
+    value: 5a815bcd56126864569127fec2788bebabf991d58f4533b3da40b72b768be894
+  - path: "src/src/controllers/BlogController.php"
+    algorithm: sha256
+    value: 0c9ba70165a23afd447f307587d3ae0277d1d90610c980dee384061805773e48
+  - path: "src/src/html/index.php"
+    algorithm: sha256
+    value: 2828370a8312716702bab5593d708e3188c99e2a21710aa037b158f5f66d937c
+  - path: "src/src/models/Blog.php"
+    algorithm: sha256
+    value: 748113a71720df9a3955ed3368abed6045e0ad6803246539d7254e1fe7dc89e0
+  - path: "src/src/models/Database.php"
+    algorithm: sha256
+    value: 6386123e05282ef3eef5336d7f196676df584423d5ca857b1537b5979e568a44
+  - path: "src/src/views/404.php"
+    algorithm: sha256
+    value: 3703944c42ffbd16dba459b0bc309f975d82d732f357a05bb996ec0b4734c5e2
+  - path: "src/src/views/post.php"
+    algorithm: sha256
+    value: 7bf42df7778ae619f06fba05bbb487b14459a30681817038e36f557b6879b622
+  - path: "src/src/views/posts.php"
+    algorithm: sha256
+    value: a6c039d202d05affd8024e0e40b3f3ba1999047ad35b11101dcb6a3612efb44e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{1d39203ca7c97ce40d7163adc894e3de}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

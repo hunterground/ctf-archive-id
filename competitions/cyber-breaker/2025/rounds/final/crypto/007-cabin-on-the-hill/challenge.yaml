@@ -1,0 +1,72 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-007
+name: "cabin-on-the-hill"
+slug: 007-cabin-on-the-hill
+original_name: "cabin-on-the-hill"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: "My friend and I found a cabin on a hill. Inside, we discovered a mysterious note. We studied it, trying to make sense of the jumbled letters, but nothing made sense. It wasn't until I saw the back of the note.\n\nFormat Flag: CBC{`plaintext all in uppercase`}\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/cabin-on-the-hill"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: a14c1bbe0f78177b1ae4118317d91d7536f21562b21c43577a2d04e2569e1951
+  - path: "dist/cabin-on-the-hill.zip"
+    algorithm: sha256
+    value: f7edc684926c53ad9eb0adea02fdb48fa6ce9fd3a45266ca5c9854c9bdeea336
+  - path: "src/chall.sage"
+    algorithm: sha256
+    value: 26d8b26c1f0143b50dc95c0dd4f3fcd1331c52182d172c09e4b32fb3f048fc9d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{WARNINGIFYOUCANREADTHISYOUSTILLHAVEACHANCETOLIVEWALKFASTERANDDONTLOOKBACKIREPEATDONTLOOKBACK}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

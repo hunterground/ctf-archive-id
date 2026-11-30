@@ -1,0 +1,90 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-017
+name: "mspaint-000"
+slug: 017-mspaint-000
+original_name: "mspaint-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "mspaint.exe\n\nConnect: ncat --ssl mspaint-000.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/mspaint-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 1e905764a905771260ae8450b720b4fda439a5c49dd5b071574dd8a2907e2a36
+  - path: "dist/mspaint-000-locked.zip"
+    algorithm: sha256
+    value: 613ba812b487fc7b2c8b215e1644e3b14bea694577d202f727e282dcaa5388a1
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: 9b1250d262e78ec007d2026c5453de0d72b12b798116262089ded7e948eec5f7
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 6e1addf83fd37357238997965707ae6182d83dc538a99eca193ee067f27475b2
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 2f53b949b08a24949e60c9cc33d22ae77c5e6624dfbe78ee3c44ce735a44cc29
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: c236dc25cd01e31886c962bd0415aca773a5cb00c082d11d48b59cd58cd49b6f
+  - path: "src/mspaint-000"
+    algorithm: sha256
+    value: 6a03f6b44fe47250e6e135b7b9ed21c55e498bb5eeb3eaf3fc256fbe79e67524
+  - path: "src/mspaint-000.c"
+    algorithm: sha256
+    value: 2342f82d52281712b9da7a01b779e45363d2c85008ced9ceaebd37dbbab02f2b
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 2c4c99ec86f113d233092ac8b6fb98aec3f0375b4dfdb6ce8b08a9f564905e4b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{mspaint_is_probably_one_of_the_best_things_microsoft_has_made_219acc1}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

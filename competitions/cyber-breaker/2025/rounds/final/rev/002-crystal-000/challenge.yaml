@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-rev-002
+name: "crystal-000"
+slug: 002-crystal-000
+original_name: "crystal-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: rev
+original_category: "Reverse"
+description: "Crystal Bad Cryptor\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "vidner"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Reverse/crystal-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: cad8dccd6b0e724f2e28857acbe9bf6f3b4df0abdf12cc9247da0ef14ec2e1cd
+  - path: "dist/crystal-000.zip"
+    algorithm: sha256
+    value: d293d8f53e2a3ac9cad936c5fae4ef66fa904cf7aa8ee153c2770dcb7f7a42a4
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{f696a5dc9bb58e46298123dcb91ce5fb}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

@@ -1,0 +1,175 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-web-002
+name: "safety-notes"
+slug: 002-safety-notes
+original_name: "safety-notes"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: "Web"
+description: "Safety Notes, your notes is safe with us.\n\n- Bot will be at `/visit`\n- Please solve it locally first\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Web/safety-notes"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: be1065d4996616c56f9ee1342615ce5d7a11e0b69df7d9f64e0cc4db31ad5806
+  - path: "dist/safety-notes.dist.zip"
+    algorithm: sha256
+    value: 030c46bd2bcc4f2e633fc62a2928b2faded70ca634beb44bf96c629ec7d974cf
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: ac872d98afda1ff66a79c7b8ade45a7bcb44e9a1f7e659315dd8313bf4489cb2
+  - path: "src/app/composer.json"
+    algorithm: sha256
+    value: a74ef5bb944a485ad3a002c8480ffd8f8dd80d102f1feebe23c44decf3971e7e
+  - path: "src/app/composer.lock"
+    algorithm: sha256
+    value: ad1cd64c4a8fb545efe94453843020467cb48ba1dc4386b799994c1a3aeb1d13
+  - path: "src/app/config.php"
+    algorithm: sha256
+    value: 6ae88205337aea7891c3b7e19c052fccde9bb3b961cdaea8986f725b85b0e8ee
+  - path: "src/app/database/schema.sql"
+    algorithm: sha256
+    value: 1b2894761f66e27a55270bd99c99a2b2a296e0db2459f521a4dcd0738d871eb6
+  - path: "src/app/public/css/login.css"
+    algorithm: sha256
+    value: ffa0f7ca4d99a7677968ca018286bec91d36a7cfb8672af07d00e289cc56e90d
+  - path: "src/app/public/css/notes.css"
+    algorithm: sha256
+    value: a8c6f1dd0565f0ffd39d96cc840fa905acb474b35a6f5b485913496fd44b1d85
+  - path: "src/app/public/js/login.js"
+    algorithm: sha256
+    value: 0e4b24cac305a69ec73e72864d86c6d82e2530f921f11d40afe18b8e841e9b06
+  - path: "src/app/public/js/notes.js"
+    algorithm: sha256
+    value: ea5dd2209655f17637c7863139a7fde9299e1f18383f3ff75f87f401d6e14701
+  - path: "src/app/public/js/register.js"
+    algorithm: sha256
+    value: 55caf6abd3c5cb07efef11932933b403fd3ccd59de02c331d68ec84d2e89e6b1
+  - path: "src/app/routes.php"
+    algorithm: sha256
+    value: fa612e94919ad6fd814d825945077b7607c8ec961c42444d61ab0de886d7b29f
+  - path: "src/app/server.php"
+    algorithm: sha256
+    value: b0fb6fef4200f2587cbbb1f7b2cd746090d2421a941990dff61fe66ec7a5e792
+  - path: "src/app/src/RequestHandler.php"
+    algorithm: sha256
+    value: 265510c9f871b96327dcd7e0b669129277a2200e73269362ced4e692302cb0f2
+  - path: "src/app/src/autoload.php"
+    algorithm: sha256
+    value: 8fdb2ccec35393fcc1a20e2cf6c8735d1a76d38d70befd6ea241ad15060f9989
+  - path: "src/app/src/controllers/AuthController.php"
+    algorithm: sha256
+    value: 92d6c9b4d37ef48bebbbb85450056b8c65aaa2792aa9113d9bbcccd6d903421d
+  - path: "src/app/src/controllers/HomeController.php"
+    algorithm: sha256
+    value: 9f7fecc732f4d25684ed048f76232aa153f4e768036d0706347a3635448d8ebd
+  - path: "src/app/src/controllers/NotesController.php"
+    algorithm: sha256
+    value: e66b0eb5e492ec895c00ed3d1d1f5fdc111c7c962e0206064a7f6fd799a14d9e
+  - path: "src/app/src/http/ResponseHelper.php"
+    algorithm: sha256
+    value: d0c14d26287aededee8ce624403f1bdf3b930e7ffb22610b995d0036a5d52462
+  - path: "src/app/src/http/Router.php"
+    algorithm: sha256
+    value: e31a1efc8ec45acde21554d7bdcdbfa329a2aeeed0388d638026b634e24e547e
+  - path: "src/app/src/http/StaticFileHandler.php"
+    algorithm: sha256
+    value: 7d5bcd0be8c264624e7dd139d21d7efdd845e6826c88fb5b10eca2c90332757f
+  - path: "src/app/src/models/Auth.php"
+    algorithm: sha256
+    value: 0af1f7857c9238e960b2e5f583dc7c8c5ddaa0007ad0e44df1f75115e0a9075f
+  - path: "src/app/src/models/Database.php"
+    algorithm: sha256
+    value: d0b928c5a1624e9f611a0bcb1efcda4129a7bc00ae7e62240abe001a2c258bf1
+  - path: "src/app/src/models/Note.php"
+    algorithm: sha256
+    value: b346210c12201a285611a424b332f0b10bb1a8675fd387b54f449ca33541c411
+  - path: "src/app/src/models/User.php"
+    algorithm: sha256
+    value: 6057b51722343bfcc420b3884fd2ae305a005f3c9dc6c92765370dd16ecfc93a
+  - path: "src/app/src/security/CsrfProtection.php"
+    algorithm: sha256
+    value: 1bba1ec913babf13ba0dbcd4b5fdf012be7892d6c806be5fc54c0e89cf856464
+  - path: "src/app/src/security/SessionManager.php"
+    algorithm: sha256
+    value: faca52d71a76d38a76d9f036b9d99606f024e44f79eb4f30ed95d581ae2a47a4
+  - path: "src/app/src/views/TemplateRenderer.php"
+    algorithm: sha256
+    value: d10a6dc34e694ab2d951b758cfdfe83975de20a8f62605898c5fed3fed986790
+  - path: "src/app/templates/login.twig"
+    algorithm: sha256
+    value: 7a4b28279fb1dc3bfa3631012d260aee26dcb74a17267a22d3cfaaab93292eef
+  - path: "src/app/templates/notes.twig"
+    algorithm: sha256
+    value: 3ba9ecacb467e5ef8258f1d5abadf3383fbc87b1dee2be372836bee190f92bde
+  - path: "src/app/templates/register.twig"
+    algorithm: sha256
+    value: b638dbb8e1d373629457f6478e56dfcc7a0aa50caba03eefa20c510aabe7828c
+  - path: "src/bot/.dockerignore"
+    algorithm: sha256
+    value: dba27c31aad935787bb275c3e5e4e957708f15386de599eff1db476022cd7e4c
+  - path: "src/bot/app.js"
+    algorithm: sha256
+    value: 8a3f8f5d3107cfca95f95910f7661d541d52570af5fa59c5d0bb4aa5b7d4edc4
+  - path: "src/bot/package-lock.json"
+    algorithm: sha256
+    value: 922e51e7330ed044e4912adea7d633351181588eced6a70437c24ac4da0a3c26
+  - path: "src/bot/package.json"
+    algorithm: sha256
+    value: e5eb5c05e6a14e6687d707c8d5f9f9a1cd0a866928e1bd087c6531d4830bc8af
+  - path: "src/conf/apache2-debian.conf"
+    algorithm: sha256
+    value: b35ce22f13874edbc94f1932c8f20d387ee47ef42a6efe95a0a8267274138f42
+  - path: "src/conf/supervisord.conf"
+    algorithm: sha256
+    value: cc740b1ce54541352f7d37e4354993d360fa82015ca373927bdf3d2bebdf1115
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

@@ -1,0 +1,75 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-misc-002
+name: "crab.death"
+slug: 002-crab-death
+original_name: "crab.death"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: "Misc"
+description: "sudden death"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "bl33dz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Misc/crab.death"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: f17ad642d7bd16d66cf91f7dc1af12a7639732c96483015e437e95c6229d3e2d
+  - path: "dist/crab.zip"
+    algorithm: sha256
+    value: a43b28b35c161a179a7343b21495944f689b0f4502bb555d88479825370adf24
+  - path: "src/cipher.txt"
+    algorithm: sha256
+    value: d2f8f3ffdc7b42b07a8892816174a5cf6b94a4f84b2ebf56eaea1ff191d0f873
+  - path: "src/crab.py"
+    algorithm: sha256
+    value: 81db9caafedb20a189ee647f1c865799fdd7897d359f01ae6c41328d87969579
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{ea5y_cr4b_dr1g}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

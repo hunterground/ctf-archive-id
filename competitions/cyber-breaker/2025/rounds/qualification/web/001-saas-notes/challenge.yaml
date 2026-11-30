@@ -1,0 +1,112 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-web-001
+name: "SaaS-notes"
+slug: 001-saas-notes
+original_name: "SaaS-notes"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: "Web"
+description: "I am happy to anounce I made a Notes App. (This app is so buggy)\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Web/SaaS-notes"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 1344582a37e1150275f67b693a73e4592b3aaa7baab8f32c40ba37e5ab2063d6
+  - path: "dist/chall.py"
+    algorithm: sha256
+    value: 8de997513099015bdb329bfdff13c200f2bae55c21ca0028acf118e4a05bf579
+  - path: "dist/saas-notes.dist.zip"
+    algorithm: sha256
+    value: 4acd4bb36e8bc01e3bf805f02e11b876948ed03364db03f1f5f8df8f31ec2490
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 3d57eab7240281fbf47a3ebd31692b79979116af5b33d70ac8331da5d7cbd9dc
+  - path: "src/database.go"
+    algorithm: sha256
+    value: df0c684ccd150e72dbffa64db39214498ddc88e76456764656078e559c7cbcef
+  - path: "src/formatter.go"
+    algorithm: sha256
+    value: 96d08df380c6adf4fdbb8f14c83a2efb0f321885c98124106a9b2673d4a1a297
+  - path: "src/go.mod"
+    algorithm: sha256
+    value: cc46aa4397db1700a4e85683c372568b77ba38370ef305705c1e83607f6264c4
+  - path: "src/go.sum"
+    algorithm: sha256
+    value: d39353c09bf471dbd0b5ef73c54658a782ad55aad471a53c1d94e6210a0da8a9
+  - path: "src/handlers.go"
+    algorithm: sha256
+    value: b050033f4d0c2ced3ba344cf30c60da6776d4af43f69e974f5774340d20fa6fa
+  - path: "src/main.go"
+    algorithm: sha256
+    value: af139c32f74e2c56300a2c9e39ae1ec5afb60463b9fb25a2070dc9a53650e7a4
+  - path: "src/models.go"
+    algorithm: sha256
+    value: fd3c98689bfa84a5403b58dc6ba1ff94b79c26c7d65898b5dbb048cc4c1a796f
+  - path: "src/notes.db"
+    algorithm: sha256
+    value: 0a24e81afc32340caf850977d47a749faa838a97846d2bb7bce2c86cca2cd3f4
+  - path: "src/renderer.go"
+    algorithm: sha256
+    value: 2ff2752e31ea30cd4f38177ffcc1784ccd1ec2e4eb0b9e25a6eff37ab52153ea
+  - path: "src/temp_storage.go"
+    algorithm: sha256
+    value: 33aca3bcb2fc35d7582181beb5fbd33b303b47acccd505f3b05eb0a1d7850413
+  - path: "src/templates/dashboard.html"
+    algorithm: sha256
+    value: 00dd2bff05544523599fc684d4306783e94889161dccecbd141b69113160f27d
+  - path: "src/templates/home.html"
+    algorithm: sha256
+    value: d2759810e3008df4fd40c321107e703ba11cfa37f559bc9b239a52d112b3966b
+  - path: "src/templates/register_success.html"
+    algorithm: sha256
+    value: 21b2b80ecb4bb4d165f480945a29c307500c4ebd0243716f068bffc0aafe2442
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

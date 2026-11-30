@@ -1,0 +1,120 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-020
+name: "mushrooms"
+slug: 020-mushrooms
+original_name: "mushrooms"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "mushrooms\nURL: https://mushrooms.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/mushrooms"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 61b39372f4c374c1bb408c620731ee5a7bd06af6ebc092993fca66c5890aee7c
+  - path: "dist/mushrooms.dist.zip"
+    algorithm: sha256
+    value: d94002c6981ccc8bf958c8bd88d9be57ea9ec45681fd50bfb635e3f31e312daf
+  - path: "src/.dockerignore"
+    algorithm: sha256
+    value: a4d9c55d20bdde7a18a29c34885c89d762ca273ec82509fa591a84a20273e65a
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: b4ecc546c7d5bcd92f7af78397d2df86dc06ff457aafa2a0ab85d592a2a834fc
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: c325828fed5b0facc21f32253d490d92509d62a6511ba7259d9f90e28615ac5a
+  - path: "src/main/java/com/example/springapp/SpringAppApplication.java"
+    algorithm: sha256
+    value: e4dfa4ad102281696159c4a4126e16891d9e57d44484a3f260faa16e46f92521
+  - path: "src/main/java/com/example/springapp/config/DataInitializer.java"
+    algorithm: sha256
+    value: 91d9720213a845322cd25f2a0b1a0328edb25fec4b8ad9d004f9bafd572f9304
+  - path: "src/main/java/com/example/springapp/controller/AuthController.java"
+    algorithm: sha256
+    value: ec1afb248459452d3b3f0a161910e74acb4bf00f936db5af2d52118a224b9d12
+  - path: "src/main/java/com/example/springapp/controller/HealthController.java"
+    algorithm: sha256
+    value: f7cc6dad1082d588c6b1ebf237a2520fbdf61fc390c8c9158d78691f1fb9c34d
+  - path: "src/main/java/com/example/springapp/controller/NoteController.java"
+    algorithm: sha256
+    value: 274d58778136c149458e25e0baa4f2e7fe1e39403c7262b8df3901b84d1538cb
+  - path: "src/main/java/com/example/springapp/model/Note.java"
+    algorithm: sha256
+    value: c4bf39daeecb990da100843eecaab00844e359b7c436867ea842d355436cc4a9
+  - path: "src/main/java/com/example/springapp/model/User.java"
+    algorithm: sha256
+    value: c07f15533d2f6d97564e1d42a4859d8c09b3e4ade801d18037ae775e4f4d68f4
+  - path: "src/main/java/com/example/springapp/repository/NoteRepository.java"
+    algorithm: sha256
+    value: be6f4871c0f2effacf5f7d87a9d01f35ac44c44cc922cd89ba181adccda8fbd4
+  - path: "src/main/java/com/example/springapp/repository/UserRepository.java"
+    algorithm: sha256
+    value: 4881253df74f8b4e81f5972b7941ec92779326fed5187374939acc47150c7102
+  - path: "src/main/java/com/example/springapp/service/AuthService.java"
+    algorithm: sha256
+    value: 41c4a241cb3422872e54064e12b2c695a2d77a1cad06c90deaaaedaba31ba7b2
+  - path: "src/main/java/com/example/springapp/service/NoteService.java"
+    algorithm: sha256
+    value: f04fa48a4fcb7f38e55a835665fa106b55e40fbbe46bb1446af4bf004c86ed72
+  - path: "src/main/java/com/example/springapp/util/BasicAuthUtil.java"
+    algorithm: sha256
+    value: 4aabd43d705988a2af9c3c2ff0ef5d9af77f4d99ce558bb869c3f2926e7a9972
+  - path: "src/nginx.conf"
+    algorithm: sha256
+    value: ffaed3e480652d2aa45a9d921efc76b7c380ce401b14638240b7439a3cc25e4e
+  - path: "src/pom.xml"
+    algorithm: sha256
+    value: d70632f5f1cedc97efe00050ad33fd07826791770119681240485e32170d620a
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{all_the_mushrooms_surround_me}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-027
+name: "nito"
+slug: 027-nito
+original_name: "nito"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: "A man pursuing two rabbits ends up with none.\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "minaminao"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/nito"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "Makefile"
+    algorithm: sha256
+    value: 142c857394f0565dce796e94d258b062a18970b31d7677cec2f3c2c8f2610f93
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 8d523d4f70f6f6f05d17d1a4015aaca31f7d327dd3026885de44769be650be37
+  - path: "dist/challenge.sage"
+    algorithm: sha256
+    value: 7e16e237b1916fe4592f50841e3734e1ca12d0338002a2bb80e972e5639a63c5
+  - path: "dist/nito.zip"
+    algorithm: sha256
+    value: a2490f4512f31363722b7dd80f5ed5a5710ac355ca83cd73ad2fddb579368953
+  - path: "dist/output.txt"
+    algorithm: sha256
+    value: 637dfd183b5b7deb57800aecddf34ed1929a74485e87b3b3853938210fce9a91
+  - path: "src/challenge.sage"
+    algorithm: sha256
+    value: 75e0ac8db8f2bd1eb99833c7c960b4604acdb0f459fc5906a0c6e379df607350
+  - path: "src/output.txt"
+    algorithm: sha256
+    value: 637dfd183b5b7deb57800aecddf34ed1929a74485e87b3b3853938210fce9a91
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{cryp70_i5_ju57_AI_5p33drun?}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

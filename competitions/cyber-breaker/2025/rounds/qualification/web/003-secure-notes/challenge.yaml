@@ -1,0 +1,163 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-web-003
+name: "secure-notes"
+slug: 003-secure-notes
+original_name: "secure-notes"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: "Web"
+description: "A Super secure notes, I am confidence i made a super secure notes. \n\n- Bot will be at `/visit`\n- Please solve it locally first\n\n\n- The attachments contains two zip:\n- new-secure-notes.dist.zip is the same with the remote container\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Web/secure-notes"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: c4216b56db5a1acefcac7610e61b094fb27c08c0201f6e882be4d7ebdd26fc17
+  - path: "dist/.env"
+    algorithm: sha256
+    value: ee6e11b340daeed7f84152330259a01a0b677cf50434033aa9bcfce47a2a69ad
+  - path: "dist/new-old-secure-notes.dist.zip"
+    algorithm: sha256
+    value: 62c352971a82fa59715210bb501e13608f0b73214d04d7c5c9687acdd6effa57
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: c496946c7680ce45114311307a8ff4e29c8c957b56066fce314c30c2df53b76b
+  - path: "src/app/index.js"
+    algorithm: sha256
+    value: b320f8465616cbb12e8672d36cdc4ad7f30e1caf99f6296ae44b7610bcff8b8a
+  - path: "src/app/package-lock.json"
+    algorithm: sha256
+    value: 8dec99bb03d6cd1fc989606a7bb42080bb7ddab7c306ef173551f1a6605fb02d
+  - path: "src/app/package.json"
+    algorithm: sha256
+    value: 7afb351b5c72e5edab1175b2a3af85d53c0a2a1360ad25612a4c2b357c34a74e
+  - path: "src/app/routes/folders.js"
+    algorithm: sha256
+    value: 4a415d5c4b1e69ce75946d09f443d3ad6bcef283dc62f8633cd31fec6c14c96d
+  - path: "src/app/routes/index.js"
+    algorithm: sha256
+    value: cbfe5ec8b3a00f1394e0ce1613c699dd31c4d286cb475088969809288e850aae
+  - path: "src/app/routes/notes.js"
+    algorithm: sha256
+    value: 6cafe80649cf29f270c29d6fe54f1c987e4f224d98b78c2de7140d26b3873516
+  - path: "src/app/routes/user.js"
+    algorithm: sha256
+    value: 359906671bfcfc1a4c480a4178851cb2b5509bde471e55bdec64b372c780b7fd
+  - path: "src/app/templates/login.html"
+    algorithm: sha256
+    value: f392b93309aff44983c3b316f435c951510487f2af43e7f3c3d2bb33a765dfb5
+  - path: "src/app/templates/notes.html"
+    algorithm: sha256
+    value: b3218d5dd974c17dbee5f0733fea0e0d5307903c0a59664c68921f2f45f41d42
+  - path: "src/app/templates/register.html"
+    algorithm: sha256
+    value: 983f8e8b1c9b97b5be130dcc2877eba9d9faa149aa97034543ce5771cc646bd9
+  - path: "src/app/templates/static/js/folderManager.js"
+    algorithm: sha256
+    value: 5b5b121bfb6896a5204add5917e848461e1b6e3a1b526389ba032ba166e46684
+  - path: "src/app/templates/static/js/noteManager.js"
+    algorithm: sha256
+    value: b24510b77278726709474ce65785d9a15ab7b0dd2b5c2a1f67c8a86f98ed6dc8
+  - path: "src/app/templates/static/js/searchManager.js"
+    algorithm: sha256
+    value: a96962d8999d2fe4709408543123e6cd98ff8ab6d3daec39183651054274412d
+  - path: "src/app/templates/static/js/utils.js"
+    algorithm: sha256
+    value: 946f028209a86901a2fae52674648ed5a8cf2d24bb02d10b362a5e56d7c40319
+  - path: "src/app/utils/database.js"
+    algorithm: sha256
+    value: 6026c3285ccfa4df60ed3971d84b04b00dacffaecef874da3f598450ab9633b8
+  - path: "src/app/utils/db/connection.js"
+    algorithm: sha256
+    value: 42481c82a8a6b152ffa30686c5e65c27d7c29b2a82ce781c137ddbac0dec70b0
+  - path: "src/app/utils/db/folderManager.js"
+    algorithm: sha256
+    value: 44ace0bc12413a9b12b9b3038ae50c4e2d11bf60696e6fa557201b5eaafad87a
+  - path: "src/app/utils/db/helpers.js"
+    algorithm: sha256
+    value: 7107b070e61aefc5b68a1cb2a11beba306e499da8cc41230d686059bd8628905
+  - path: "src/app/utils/db/migration.js"
+    algorithm: sha256
+    value: 355f90344ea957e3985ab73b0d9340cbf484f5728dd77d5ed846a7e534ceecfa
+  - path: "src/app/utils/db/noteManager.js"
+    algorithm: sha256
+    value: aab1f0b4c59727179e800baa7b34fdccbf09273510ec5132b03b2deb1c90306a
+  - path: "src/app/utils/db/searchManager.js"
+    algorithm: sha256
+    value: d277eddff2e41122c6e1de0535a7986037aa875c9e7a61db464d880675b61617
+  - path: "src/app/utils/db/userManager.js"
+    algorithm: sha256
+    value: 85199201f38f33d54d6122f8936eee395597d5178288a7c0fca697531865fc08
+  - path: "src/app/utils/sanitizer.js"
+    algorithm: sha256
+    value: d5a05aa8e9d3cf1d820f9326bef0fd259d758f4c9a7978ee280d35c2460d2d05
+  - path: "src/bot/.dockerignore"
+    algorithm: sha256
+    value: dba27c31aad935787bb275c3e5e4e957708f15386de599eff1db476022cd7e4c
+  - path: "src/bot/app.js"
+    algorithm: sha256
+    value: 8feea61b3dadc55eac6ea98ba5c5a05eec85c5723e53bdb518fbf322a21a7e12
+  - path: "src/bot/package-lock.json"
+    algorithm: sha256
+    value: 922e51e7330ed044e4912adea7d633351181588eced6a70437c24ac4da0a3c26
+  - path: "src/bot/package.json"
+    algorithm: sha256
+    value: e5eb5c05e6a14e6687d707c8d5f9f9a1cd0a866928e1bd087c6531d4830bc8af
+  - path: "src/conf/nginx.conf"
+    algorithm: sha256
+    value: 417b3066fa1af57b62d0c753483b0a93a500a232e3ea9877e10822d43e579bdd
+  - path: "src/conf/supervisord.conf"
+    algorithm: sha256
+    value: c5d39d1496a7da3538ec5704333f613d5f8dc79da830d63c85a7d57007fbfc4b
+  - path: "src/docker-entrypoint.sh"
+    algorithm: sha256
+    value: 5cedf8ec7438cb9193d0db19c6e88a6ae51dc1a1f7ee1c227b6ea6d75cfa10e3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-misc-011
+name: "xor.death"
+slug: 011-xor-death
+original_name: "xor.death"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: "Misc"
+description: "test"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "bl33dz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Misc/xor.death"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: e969dba186e1e2703a0c8216e3dd8e9ab5d227f1e4ca87352ba789a0d464fe98
+  - path: "dist/dist.zip"
+    algorithm: sha256
+    value: 98f2e915d56fc1976e24cd789278a9bd2d04bb6f815d346d84b77c598ca343b4
+  - path: "src/enc.py"
+    algorithm: sha256
+    value: 6d424ad82f1b5f7476bbaebf1e860efc2f80733439d8209e96333f281852f12d
+  - path: "src/flag.enc"
+    algorithm: sha256
+    value: a870f74fd6f5419edb618897d937bf59f1c4a2db1b960269d9c85824542cb613
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 87d18f5d394ee3153bfeb93c619fc9b0a0df40ba58165b476e44845e0658a4ec
+  - path: "src/keys.txt"
+    algorithm: sha256
+    value: d4467601cafe12c54acfadb4338d8426429b643c0f8d0cf9cc5f6ce576ac7d95
+  - path: "src/pass.txt"
+    algorithm: sha256
+    value: 05cc3da0f05e263a1aeb105fe040b2454977e9855e71426cd1a9ec0f40b2a110
+  - path: "src/xor.death.zip"
+    algorithm: sha256
+    value: 98f2e915d56fc1976e24cd789278a9bd2d04bb6f815d346d84b77c598ca343b4
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{sudd3n_death_x0r_000000}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

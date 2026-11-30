@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-015
+name: "markdong"
+slug: 015-markdong
+original_name: "markdong"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Graveyard.\nURL: https://markdong.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "Linz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/markdong"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 31875effb1d56650b2e2695ae8e5e8e64d2d2742d2679c15f6fe6d93b1438e8e
+  - path: "dist/markdong-locked.zip"
+    algorithm: sha256
+    value: dca1c607c2950eeda917bd15edfd998697c87920bedc8fcf1bcb8ff941c7edca
+  - path: "src/app/Dockerfile"
+    algorithm: sha256
+    value: c5fdd183627bb04a14a11e854fce64ebf53373925a362bea5073e29ee6fb93ab
+  - path: "src/app/app.py"
+    algorithm: sha256
+    value: 759d746755cb6fa8655cdf4095e7f35f41e6689d7fb92949beb651d4ea49d511
+  - path: "src/app/requirements.txt"
+    algorithm: sha256
+    value: 3563f16aba271b7a42e2dec789d38f6c8cebf26550cf18a5c14f20b561103f67
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: ec310f874ad9157c727df8f239dd9c2d0d26d0712a37c75236086e4d535f5f42
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: ac07fe4ccbd0172edc80cef032cbb895be54d2480f69fac898e52fbc1d9f73fc
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{markdong_template_with_vuln_nana_LINZ_IS_HERE}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

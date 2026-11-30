@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-011
+name: "getpass-000"
+slug: 011-getpass-000
+original_name: "getpass-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "getpass\n\nConnect: ncat --ssl getpass-000.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/getpass-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: fdee7a6592fc6555f663f25e087769de21ad172abdd5768c430d0b9bde9cf29f
+  - path: "dist/getpass-000-locked.zip"
+    algorithm: sha256
+    value: cfc8362dcadbc788d051fd53a8fc080c0fb209c0bd3f1e129cf3dcecca743ad8
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 4f873619f78139623fedbdf90ea5cd53a4d0b5c52a247fd6e7d24d915855b4e7
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 206078c292b7b9d0be901e002bc6194ff85b78995907ae3ab7e4a5680e7fb681
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 7ea567aff2cfec9d18082eb70727434acd7f99553ff30af22271d6d3aece7975
+  - path: "src/getpass-000"
+    algorithm: sha256
+    value: 46433c66d2736aaced97d01b14446fadb1c844bc4b6aff586a4309fbbb73abf9
+  - path: "src/getpass-000.c"
+    algorithm: sha256
+    value: 4a17766dded968034615492bb1efb5e9764754f8a768fd13e34e6dfb2b0fe866
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 634aada8bd9eecb2d2f5389554dac59f466e4e5c9603c9511f58d449cdef9519
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{getpass_is_obsolete._do_not_use_it_828bb1a}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

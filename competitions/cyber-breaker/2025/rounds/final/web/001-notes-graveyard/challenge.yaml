@@ -1,0 +1,114 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-001
+name: "Notes Graveyard"
+slug: 001-notes-graveyard
+original_name: "Notes Graveyard"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Graveyard.\nURL: https://notes-graveyard.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/Notes Graveyard"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 72e6c52143212d23a53af9f60a40bd73c4c9d49140a6ef508ec7a55f22ccab9c
+  - path: "dist/notes-graveyard.dist.zip"
+    algorithm: sha256
+    value: 754c633a4c2c06ead5bd411603ef3e7b5465a32189170b5ef106dfb0e0984bd6
+  - path: "src/app/Dockerfile"
+    algorithm: sha256
+    value: 45ccff12906e702fabf33eca0ad50ef55261424062d98d4ae4d8e7a31fd98e8e
+  - path: "src/app/__init__.py"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "src/app/app.py"
+    algorithm: sha256
+    value: a5c35d3ef2cced3c88b22209e6ed9d4a620c4955d4e45a8dd9e293802124895d
+  - path: "src/app/instance/notes.db"
+    algorithm: sha256
+    value: 9eec101f7ffe0aeac7e50c710213ae2201c325df1ae5b7659da6f437ab97ee01
+  - path: "src/app/migrate.py"
+    algorithm: sha256
+    value: 677b63bad91d544a97722c4c56550521c72bfc323a3cf36dee3e52fd8aa7133a
+  - path: "src/app/requirements.txt"
+    algorithm: sha256
+    value: 0e98f62744a1eb6212b618a30f8e00e203700812a9cbb733f86388c3949e14be
+  - path: "src/app/templates/add_note.html"
+    algorithm: sha256
+    value: ddd26de5e61dba28e5e0ddaedcf5ddda87375ea73f3f721ff311c4c2dd28aae7
+  - path: "src/app/templates/base.html"
+    algorithm: sha256
+    value: 5bb916710cdaf0cd2720e8a261a482ae97bbdceff4031d4db0b2b565209e2ed8
+  - path: "src/app/templates/edit_note.html"
+    algorithm: sha256
+    value: 8f4c5e9bbc124cdf0fab8cfa8eb47680f74f50f9ba0db92ca78cda6b0cbdc2a4
+  - path: "src/app/templates/index.html"
+    algorithm: sha256
+    value: 6aed89b9be28ccc221994e594eb9a6a332ccddf89aaeadc730942789b7099e08
+  - path: "src/app/templates/login.html"
+    algorithm: sha256
+    value: 517a739a3021b57cb96e96f5454204b1470c0949dd803cd6a579632523cfd16b
+  - path: "src/app/templates/login_history.html"
+    algorithm: sha256
+    value: c40e5892375b927385dcf24774a2aee9d1ff23914a1fdaf684647317ef697b76
+  - path: "src/app/templates/register.html"
+    algorithm: sha256
+    value: 0c74b982d4863a2b942127940a70e9f2bb30cee49a0ae116304cabfa278717a0
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 72ca87015cf9a9215e49390c66c726f2a17cf16804ec1f80146e64ae96d431de
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: bba7216291b1865c33ce8fdf3b9c9bc77846f793cc5d8cafa020aac2962bfab8
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{a_graveyard_of_notes_or_something}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

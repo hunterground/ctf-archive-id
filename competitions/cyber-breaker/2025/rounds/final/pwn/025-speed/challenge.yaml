@@ -1,0 +1,93 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-025
+name: "speed"
+slug: 025-speed
+original_name: "speed"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "Fast!! can you get the `admin` user?\n\nConnect: nc 157.245.146.21 9992\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "Linz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/speed"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: af9951bd61312c9c9bf91670ddb3b0e4f3cd20bace985f19403bf0191caf75d2
+  - path: "dist/speed-locked.zip"
+    algorithm: sha256
+    value: 540e9f46c2da858aee40b8e0de931b03deab3cb6cc8467cce1b081f9b777a14c
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 4690f1294895d42d4d2c9a930d28a50b06f273ce28efe661660b70cf7d028002
+  - path: "src/accounts.txt"
+    algorithm: sha256
+    value: 003372e9b7aaaba9c76fcab2a3033b2179ce2dd4ba5767c14d3cb26aad9d2387
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 648e66193e96c11ed966fb89cd76eacb21b4376ac3a4351787cb6228efa3887d
+  - path: "src/exploit.py"
+    algorithm: sha256
+    value: 26d25c31c5a9ac5ff939d85700b2bb962850a40466bc208b994948ce2d285237
+  - path: "src/exploit.sh"
+    algorithm: sha256
+    value: 389106edf5e25193e53109a55e6d49ee8aaf31a008f12c188e081b9e18b0b11e
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 3112618dcb3a667633b651edee67b31665cf5318589e28c79676c507c85aaa77
+  - path: "src/speed"
+    algorithm: sha256
+    value: 747dafce0d9ababc1ba7e1218a81921cf9cbd31e933b03cf6c84ef00a1f71560
+  - path: "src/speed.c"
+    algorithm: sha256
+    value: cf81377439e957be5cc8720f577f06ef85b759f0bb2785fefca89ec9ef2dd6cc
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{you're_so_fast!_are_you_ROSSI?!!!_LINZ_IS_HERE}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

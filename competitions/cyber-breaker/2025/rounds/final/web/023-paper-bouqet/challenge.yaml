@@ -1,0 +1,147 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-023
+name: "paper-bouqet"
+slug: 023-paper-bouqet
+original_name: "paper-bouqet"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "A Paper bouqet\nURL: https://paper-bouqet.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/paper-bouqet"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 2c1e5b1822fae6e6656a4da0ae8c2f8dfbdce0083aadb2fc40d36ca20df996ea
+  - path: "dist/paper-bouqet.dist.zip"
+    algorithm: sha256
+    value: dc93bfcad53ec125c839ede8435922e2082dbdd5235c0c9ddf2b1124650027bb
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: ff596788377ad35969103e363c4b4980d6f3d82ff54adc25833d31507815d2aa
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 993829b47b7d0bee61fc5c06049d5f31c858138cfbed09adbbd8f25378d6ad76
+  - path: "src/proxy.conf"
+    algorithm: sha256
+    value: 5a815bcd56126864569127fec2788bebabf991d58f4533b3da40b72b768be894
+  - path: "src/src/backend/Dockerfile"
+    algorithm: sha256
+    value: cafdfb5f3d138a5c8bb0d33a950b9b5eb14820ec532eeb186cc3fc0b9fbe8c21
+  - path: "src/src/backend/manage.py"
+    algorithm: sha256
+    value: bcdb755aa7d3e08eea06cc9c20fae4a1a4e8cf1407181c1d8610f0936a7ea200
+  - path: "src/src/backend/notes/__init__.py"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "src/src/backend/notes/admin.py"
+    algorithm: sha256
+    value: b2e328e31f08dc907100505521d13ee6a9ea67a240655d051120011ce49cfaf8
+  - path: "src/src/backend/notes/apps.py"
+    algorithm: sha256
+    value: 8cc1eb0442b7ae1e631ef9a010154b6c5c8faa556fb89ad08277c62a942993b4
+  - path: "src/src/backend/notes/migrations/0001_initial.py"
+    algorithm: sha256
+    value: 96974f772bce848500a1872e473aee9a7c6055016d7235cdb9dbc46dad72f573
+  - path: "src/src/backend/notes/migrations/0002_remove_note_attachment.py"
+    algorithm: sha256
+    value: 0b0c584b5898f0ab5a43c04ee934058fdd66fc731a2224327d55ad41b8eacb26
+  - path: "src/src/backend/notes/migrations/0003_adminuser.py"
+    algorithm: sha256
+    value: bf6667f817bb4662fd51afd4a3e49b54d373e05ebfa6e33c7bd3188bfdb3021b
+  - path: "src/src/backend/notes/migrations/__init__.py"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "src/src/backend/notes/models.py"
+    algorithm: sha256
+    value: 360918fadf45b50f6089c058a1488ae625f778b5f35a3911c8afc2f93d08a2ab
+  - path: "src/src/backend/notes/tests.py"
+    algorithm: sha256
+    value: 9ab6c6191360e63c1b4c9b5659aef348a743c9e078be68190917369e4e9563e8
+  - path: "src/src/backend/notes/urls.py"
+    algorithm: sha256
+    value: eb53c07ddd19c309cd72240a0076b3b49f8301b3c0a9877bd526f6bfada4ed40
+  - path: "src/src/backend/notes/views.py"
+    algorithm: sha256
+    value: a0ce8ab3151d364a84bcd1688c0d7613ed440fe054ff614014cbe39abc0e2612
+  - path: "src/src/backend/notesproject/__init__.py"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "src/src/backend/notesproject/asgi.py"
+    algorithm: sha256
+    value: c3ac128e980049b7fbac8c120ad92f728d961c0bee6a543a3e9ae427c072de0c
+  - path: "src/src/backend/notesproject/settings.py"
+    algorithm: sha256
+    value: 15b56bf6be65772c12d9c5023e0f237d819884a2923cb9ddc34efa3289e30248
+  - path: "src/src/backend/notesproject/urls.py"
+    algorithm: sha256
+    value: 44844cdc53ac945190c6e85b5928a5aeb3f0f95396ea6c8af422822aa2ccd548
+  - path: "src/src/backend/notesproject/wsgi.py"
+    algorithm: sha256
+    value: 819fe45443325314a1aa8cf2a54a48a564755f5b6bf49d2b89d5622018a6db38
+  - path: "src/src/backend/requirements.txt"
+    algorithm: sha256
+    value: 5acdcc49c71f449a785cc7415d3448820c37fe490d5d12877261dce9fa70a197
+  - path: "src/src/proxy/Dockerfile"
+    algorithm: sha256
+    value: 95013a7ed4789075ee7516ae6ba4cddb55a008d7a6bc08244bcd622b6b4024e5
+  - path: "src/src/proxy/go.mod"
+    algorithm: sha256
+    value: 82e20bf973f6158d025a82776bade4ec3df7ab8534da4b8ec29ab88c84babba1
+  - path: "src/src/proxy/go.sum"
+    algorithm: sha256
+    value: 94fdcd3b74e6ebe2f5c97cd0190bbc046721cf5cc1b4f417c7dc86771fb10739
+  - path: "src/src/proxy/main.go"
+    algorithm: sha256
+    value: a8769505de27cc474e6f4f73e67604af196d0daa33ded4c02b9ca8d022ade8d8
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{a_paper_bouqet_for_u}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

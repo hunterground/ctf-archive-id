@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-029
+name: "serenade"
+slug: 029-serenade
+original_name: "serenade"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "A Simple Notes!\nCookie is at http://proxy/\nURL: https://serenade.cbc2025.cloud/\nBOT: https://serenade.cbc2025.cloud/report\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/serenade"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: cd05d74437b350905a40a2a17500f428812ed9dcdea138247cd89de37d74a712
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 9458184c1b95013af1792ec549c3bc6e44554923508c11631d684262a824878e
+  - path: "src/bot/.dockerignore"
+    algorithm: sha256
+    value: 16d30e4462189fb14dd611bdb708c510630c576a1f35b9383e89a4352da36c97
+  - path: "src/bot/Dockerfile"
+    algorithm: sha256
+    value: 5b4cfb8e1544a2d687e4410979a4c6273e4db6488d2ec7e73451bb043cc698d2
+  - path: "src/bot/bot.js"
+    algorithm: sha256
+    value: 84ab5d6dc4f7a09b7dea17155041e2283a6fbdd5d3e182a2fd331bf7a53ddb48
+  - path: "src/bot/index.js"
+    algorithm: sha256
+    value: 02ea0011c9ebaf8423fd0bcbe43712e08e6e2abecb393bff884cd86f3e63a42a
+  - path: "src/bot/package.json"
+    algorithm: sha256
+    value: e66cf7ece1715058e7838829d9beba0cf357609631987e95d2260c83f2ad8d38
+  - path: "src/bot/views/index.ejs"
+    algorithm: sha256
+    value: a1064ac3870a9c885053c24d0abf1769c04889101e6aecc4d796eb1811b42da0
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: 7e6d31cfb58901ff43da1fba2331dcf6b0058439f7f43c16fa3567758cadc6b7
+  - path: "src/proxy.conf"
+    algorithm: sha256
+    value: dd66fdec34fbd66aa746ac9f6bb7b481e333558bfffa337bc0b8ad7597c867ff
+  - path: "src/src/html/index.html"
+    algorithm: sha256
+    value: bf6c9f960adda880abaad8b4ade0d5601944414785fe7dd8d5688ba25bdde5a1
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{a_serenade_for_you}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

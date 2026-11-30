@@ -1,0 +1,111 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-012
+name: "getpass-001"
+slug: 012-getpass-001
+original_name: "getpass-001"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "getpass again\n\nConnect: ncat --ssl getpass-001.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/getpass-001"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 798044b320f44945175419bfce5bf2d98cd3a969a24dc1f2243828b57655718f
+  - path: "dist/Dockerfile"
+    algorithm: sha256
+    value: fd0ee2e3c33de4ce29a6953597f0244ac18b38cb4f90d2054d1b4f20126e0a8f
+  - path: "dist/flag.txt"
+    algorithm: sha256
+    value: 967e26cd5fa709c34ae8aa7da52c4bf97e2773d748b6919733a7c245af0fb328
+  - path: "dist/getpass-001"
+    algorithm: sha256
+    value: 77959394ec27e4aef1126c17cfbf28030377ddb146ccaa742ddb9de949c150b9
+  - path: "dist/getpass-001-locked.zip"
+    algorithm: sha256
+    value: f965f1b5dc9dd054a600f8e8e6cab0389eb6b874b9cb3f35d3b532cbcc771e85
+  - path: "dist/getpass-001.c"
+    algorithm: sha256
+    value: 180e98669f8dba144ffdfb0a6b82a648261a6db7e5077dee8ed381a3014573de
+  - path: "dist/ld-linux-x86-64.so.2"
+    algorithm: sha256
+    value: 6c5e1b4528b704dc7081aa45b5037bda4ea9cad78ca562b4fb6b0dbdbfc7e7e7
+  - path: "dist/libc.so.6"
+    algorithm: sha256
+    value: e7a914a33fd4f6d25057b8d48c7c5f3d55ab870ec4ee27693d6c5f3a532e6226
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: 1a46c021d174e1dcd8df621d1629650d47d73896e7f5bb5917341b84a64239a3
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: ad66817fdbeccb661bfa8cc98d5f5f4459eb199a0420dc0d5939522ec2f6ba37
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: fd0ee2e3c33de4ce29a6953597f0244ac18b38cb4f90d2054d1b4f20126e0a8f
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 5f197b654b4aa4e10e86afef46ab0dfbfd1c686bc370d3d1d0630ec71c751fe8
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 635ba80d174b3336bc480225a49e33eec45f6c357b6dbf39e5dc3ce30237c06f
+  - path: "src/getpass-001"
+    algorithm: sha256
+    value: 77959394ec27e4aef1126c17cfbf28030377ddb146ccaa742ddb9de949c150b9
+  - path: "src/getpass-001.c"
+    algorithm: sha256
+    value: 180e98669f8dba144ffdfb0a6b82a648261a6db7e5077dee8ed381a3014573de
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 1a46c021d174e1dcd8df621d1629650d47d73896e7f5bb5917341b84a64239a3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{https://max.levch.in/post/724289457144070144/shamir-secret-sharing_72cc019}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

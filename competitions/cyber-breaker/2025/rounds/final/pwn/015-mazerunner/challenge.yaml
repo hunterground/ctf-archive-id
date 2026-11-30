@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-015
+name: "mazerunner"
+slug: 015-mazerunner
+original_name: "mazerunner"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "A tiny grid painter with a sneaky write‑past‑the‑end.\n\nConnect: ncat --ssl mazerunner.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "Linz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/mazerunner"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 3fb1963ae026b2af4eff70e90eae5ebd437ac17d112bad275441d085d870a448
+  - path: "dist/mazerunner"
+    algorithm: sha256
+    value: 73bb2ab053584dbb50a64b863548c3477b82583fdb9d254c3937c19c74fa6994
+  - path: "dist/mazerunner-locked.zip"
+    algorithm: sha256
+    value: 5e29bda61516dbf150896211062483d01bc87f94629b524dd0392cedf7567e2e
+  - path: "dist/mazerunner.c"
+    algorithm: sha256
+    value: 98f3982d63774169bbec719c9700c36b591da7a20c97c4e0b21bcc696276aed8
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: cf30fc92e74a9248e9d7aa0390b4f9bc2a01464ee30bc3e2bfe28d7b42f6e619
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 5a3b13120ed34650a2a56fe61308847e5fceeeaa8a1ee680d25ffef0ebcc0325
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: b53488790c88ecc6b370357bef99ecde77229e6ac82b20f0772b8399c1b1d66f
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: b206c48132215ad8528f1b8bf038a564b13045c3953f6b2bc6920896bea16dfe
+  - path: "src/mazerunner"
+    algorithm: sha256
+    value: 73bb2ab053584dbb50a64b863548c3477b82583fdb9d254c3937c19c74fa6994
+  - path: "src/mazerunner.c"
+    algorithm: sha256
+    value: 98f3982d63774169bbec719c9700c36b591da7a20c97c4e0b21bcc696276aed8
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: f003f1e97b97d655ba7387ee8496fc17bbcf7394b4f45e1bc272864e6250a906
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{mazerunner_hope_fully_you_win_LINZ_IS_HERE}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

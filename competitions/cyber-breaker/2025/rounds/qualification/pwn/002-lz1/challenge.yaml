@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-pwn-002
+name: "lz1"
+slug: 002-lz1
+original_name: "lz1"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "Pwn"
+description: "All I can say is good luck!\n\nOriginal code by andyherbert: github.com/andyherbert/lz1/blob/master/lz.c\n\nConnect: ncat --ssl lz1.cbc2025.cloud 443 \n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Pwn/lz1"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: e2c624db6ce65be80232d0384518198d0ba51386383a4462d825c971b80df5c4
+  - path: "dist/lz1"
+    algorithm: sha256
+    value: 635456f9aee3180d66a93032a40951005d8deb91692543562c3ec05a5faaa2c2
+  - path: "dist/lz1.c"
+    algorithm: sha256
+    value: 4638cc41c746ef432f52f472cf9b0e84d431f9c4f0230be4b3affcf8914ca337
+  - path: "dist/run.py"
+    algorithm: sha256
+    value: 905c422d16d71ad2caf3b40c7e4cd476a420437dcc37dce6683c3fe369b448fd
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: efa394adfae6cce5f4a792a032e2a62f12a8644ebfbb6e160ae39b8aa8755cdf
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 7a12fb5afe8a7b56a409b159ca8a8cab512578f01dbfaad73d2548cac3584451
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 2ffc7ec078478b48c2ed272fa2a7ef9fe85e3ed5cafa3f4f27bf74c5c27fda6f
+  - path: "src/lz1"
+    algorithm: sha256
+    value: 635456f9aee3180d66a93032a40951005d8deb91692543562c3ec05a5faaa2c2
+  - path: "src/lz1.c"
+    algorithm: sha256
+    value: 4638cc41c746ef432f52f472cf9b0e84d431f9c4f0230be4b3affcf8914ca337
+  - path: "src/run.py"
+    algorithm: sha256
+    value: 905c422d16d71ad2caf3b40c7e4cd476a420437dcc37dce6683c3fe369b448fd
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 33ec11de408bcffbe20f5fd5dd41b20ca7e7b8d36c4f9f5c6f78bb5579a7e155
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{lz1_stands_for_leverse_zhell_oneshot}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

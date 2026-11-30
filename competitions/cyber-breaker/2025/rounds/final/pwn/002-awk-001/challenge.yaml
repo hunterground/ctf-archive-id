@@ -1,0 +1,99 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-002
+name: "awk-001"
+slug: 002-awk-001
+original_name: "awk-001"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "awk again\n\nConnect: ncat --ssl awk-001.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/awk-001"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 881feb8ba8237cdd54132181b6460813bb28465d508be023dac0dc162f765d52
+  - path: "dist/awk-001"
+    algorithm: sha256
+    value: 94c9d29cceb38659799ab17bf6309bd98ed748ee2c11e3b1af7b9088e7f340b1
+  - path: "dist/awk-001-locked.zip"
+    algorithm: sha256
+    value: 822b6ed4710148480f4d0e080f43ac165f843dc1c5f9ad5b7a851f7f9d827fee
+  - path: "dist/awk-001.c"
+    algorithm: sha256
+    value: 1864a17d9800f24114caf8bb361f7948ea78b56fdbd91d7d963ba72329d482f4
+  - path: "dist/flag.txt"
+    algorithm: sha256
+    value: 967e26cd5fa709c34ae8aa7da52c4bf97e2773d748b6919733a7c245af0fb328
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: c543324f2d842598ecbb251c2959645927b599940227a0199402185829c706d2
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: dc07f22c729214439fc2257f6df85334379131bda753bb2ec80559c1a3a9fdbf
+  - path: "src/awk-001"
+    algorithm: sha256
+    value: 94c9d29cceb38659799ab17bf6309bd98ed748ee2c11e3b1af7b9088e7f340b1
+  - path: "src/awk-001.c"
+    algorithm: sha256
+    value: 1864a17d9800f24114caf8bb361f7948ea78b56fdbd91d7d963ba72329d482f4
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: f79107cc769aa2b362ab01cc088ab35d428a6f0144fe306bf0a2f3402085f11c
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 1717c77337877678613196bdd185827f65c98dc3fbc4884cb237f0a5d1511d96
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: c543324f2d842598ecbb251c2959645927b599940227a0199402185829c706d2
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{awkwkwkwkwkwkwkwkwkwkwkwkwwk_83641ca}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

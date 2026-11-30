@@ -1,0 +1,90 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-rev-030
+name: "wasmate"
+slug: 030-wasmate
+original_name: "wasmate"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: rev
+original_category: "Reverse"
+description: "starting today, you're a wasmate\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "minaminao"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Reverse/wasmate"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "Makefile"
+    algorithm: sha256
+    value: f954b082ff6d3478841038e8231a4bdb41f884ca93472c091c83afd4e53cef01
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 5e4d0faae99ce681f29836ae2f639caacb2e8b8843f144c432c6184c28e2ccd5
+  - path: "dist/README.md"
+    algorithm: sha256
+    value: ca09f26e9fdf666b0aa9b86afdf9fab63af6469f50e2dbc1cc79d37efd191599
+  - path: "dist/flag-checker.html"
+    algorithm: sha256
+    value: 597c8446c1afac26d2275d742e2cd20635016a4a0f0410a4133b090d34d7198b
+  - path: "dist/flag-checker.js"
+    algorithm: sha256
+    value: 483b43ff04952f4c50e46fe57b0a834355c1de6c0514e2af681d52d66237dee2
+  - path: "dist/flag-checker.wasm"
+    algorithm: sha256
+    value: 2358f206b7d27348e0de8ca2c14f68bd3faa40384baefaa53622b28a9610f8e6
+  - path: "dist/wasmate.zip"
+    algorithm: sha256
+    value: cbdc86cb5bd44206b85ab22359b461925c5a13fb4b51f893357a6979804dc8ce
+  - path: "src/README.dist.md"
+    algorithm: sha256
+    value: ca09f26e9fdf666b0aa9b86afdf9fab63af6469f50e2dbc1cc79d37efd191599
+  - path: "src/flag-checker.cpp"
+    algorithm: sha256
+    value: 20432e33963c57adba02f57ce39b7fc4ac980da5c95c4cd6669e2f9721a120a2
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{subdermatoglyphic}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

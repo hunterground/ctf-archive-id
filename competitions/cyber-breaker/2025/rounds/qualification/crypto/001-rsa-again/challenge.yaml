@@ -1,0 +1,78 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-qualification-crypto-001
+name: "RSA-again"
+slug: 001-rsa-again
+original_name: "RSA-again"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: crypto
+original_category: "Crypto"
+description: "Ugh, really? RSA again?!\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "quals/Crypto/RSA-again"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: a91b9b156ea2903f6849a8b96c754bd912745c4beeba60a28cad7c8d192567e2
+  - path: "dist/crypto_RSA-again.zip"
+    algorithm: sha256
+    value: 70df368ff6255312772a60e58b6467b7365f173ab8c59ea272555ae4c68e9b3f
+  - path: "src/chall.py"
+    algorithm: sha256
+    value: 38a37b6b3cff82ef078f8fe1b01f670b33ad51c3bfca797af0cb75b384e12839
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 7a28d6ce5cfe5bc405cc2a715f1d2d2a737941b1b73f5c852277e521f8cdb141
+  - path: "src/output"
+    algorithm: sha256
+    value: 5b94c24cbafc13e965576d276a08d67beb75d42edee487a0da6887f317e74b5a
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{hmm_a_l1ttle_fun_g4m3_w1th_b1n4ry_search_6bf5d042156d5955}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

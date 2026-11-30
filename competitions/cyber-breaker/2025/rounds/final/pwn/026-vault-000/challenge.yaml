@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-026
+name: "vault-000"
+slug: 026-vault-000
+original_name: "vault-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "vault \n\nConnect: ncat --ssl vault-000.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "morre"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/vault-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: a758cc05fdfb61323b2162c7fc3418f6b7f744bfc21bb92eac150023850128e9
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: 14d03acfbf9a5a2463364f490ead823c1cc3fc4e4d6c0f3ee7dbb91571431d07
+  - path: "dist/vault-000"
+    algorithm: sha256
+    value: 4170a4c6e6bc62b1c77f697ea25adddc5172870550611026047162ac84c82107
+  - path: "dist/vault-000.c"
+    algorithm: sha256
+    value: 3ca7f3614988a7e1cf43bc74ceddccb648245449ed76338f244b156b68c25db0
+  - path: "dist/vault-000.zip"
+    algorithm: sha256
+    value: 77a96f2182d4adc75ed863447205bcfc0ad50c0fb713df4f577496a6f30d163d
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 1d5461ca9b5a154b11d3af209755a41321eaf190e5947b8457a3346f00e6a26b
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 312cda4b9c93a734d509e36657b8bd6985b03f8fda8c766c2fae7d62c4afc0a9
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 654dac82361c3818ebe6d76d9db66edd909341e08ac53564a55d55105640dbe5
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 14d03acfbf9a5a2463364f490ead823c1cc3fc4e4d6c0f3ee7dbb91571431d07
+  - path: "src/vault-000"
+    algorithm: sha256
+    value: 4170a4c6e6bc62b1c77f697ea25adddc5172870550611026047162ac84c82107
+  - path: "src/vault-000.c"
+    algorithm: sha256
+    value: 3ca7f3614988a7e1cf43bc74ceddccb648245449ed76338f244b156b68c25db0
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{any_idea_to_create_speedrun_challenge?_a6df19}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

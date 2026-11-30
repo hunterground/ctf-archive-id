@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-022
+name: "nyanyanya"
+slug: 022-nyanyanya
+original_name: "nyanyanya"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "A Colorful\nURL: https://colorful.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/nyanyanya"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 870e3385d6b8bb709daec7b1cb50e7a350c8dc8e6d9fa87b1d5a0b4964edbca5
+  - path: "dist/nyanyanya.dist.zip"
+    algorithm: sha256
+    value: bbc1f8748dff48cd32114a3045ec55c5929b88eb4379cb858512ca6609b53e3a
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: e17daa33058d9140c50c4f0bc9c7f0119e3c6cfce527ec0a2274d32c9dad8192
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 87c0bd47c4bbe833ccb30cf51e74add38b0dd69cd13b055cbf104bc0e4830e1d
+  - path: "src/proxy.conf"
+    algorithm: sha256
+    value: 5a815bcd56126864569127fec2788bebabf991d58f4533b3da40b72b768be894
+  - path: "src/src/files/welcome.txt"
+    algorithm: sha256
+    value: 2864044aed8b7b90025c9a95a3ac10a24427af2e3dd2e6838a6aa4a9a5da40b2
+  - path: "src/src/index.php"
+    algorithm: sha256
+    value: b36e556cda254b172ed17fb32bc9e3df0cd32e71797f39bc2afe49baeb05f1eb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{nyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanyanya}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

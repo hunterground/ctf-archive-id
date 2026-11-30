@@ -1,0 +1,102 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-005
+name: "bulbel"
+slug: 005-bulbel
+original_name: "bulbel"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Bulbel\nURL: https://bulbel.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/bulbel"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 132f1d2cb900aa53f0936b43b1793e3bf23e5fb89246567d5aee49407f9bad5b
+  - path: "dist/bulbel.dist.zip"
+    algorithm: sha256
+    value: aba5f90c04affb36f9c18f552c0c178da9e8dcb7457f8d3e5cc568151385d25a
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: 0cf122088dcc100d75b3a65cb343507ef7b487b793d27ba1d58bce169251a65b
+  - path: "src/src/Dockerfile"
+    algorithm: sha256
+    value: bda5c0b5c090133b2150566e6c2aa0ab97f76ef237a6a890bc28a61e775ffe7f
+  - path: "src/src/middleware/auth.js"
+    algorithm: sha256
+    value: 555a76098831ef30b8102a3499c3ef678beccf5a1a1a27488b8c1e4de848652b
+  - path: "src/src/models/User.js"
+    algorithm: sha256
+    value: e5c50b0c0cd5d6a5132ae740ad489ca4dad5010bf343bf790aeaef2e37a471aa
+  - path: "src/src/package-lock.json"
+    algorithm: sha256
+    value: 23c3eda6b3ca5f5261471290286d645e030ec9bc31f90edefe063e7008a328f3
+  - path: "src/src/package.json"
+    algorithm: sha256
+    value: 9865fdc5faea926ec1dd59b5cb9c35c730fd21377caea62f5c79e89e88266ef5
+  - path: "src/src/public/app.js"
+    algorithm: sha256
+    value: 0fa1413f83fa52e413afad45dbebad71100ca98a06c87a87a265337757413e15
+  - path: "src/src/public/index.html"
+    algorithm: sha256
+    value: 0c9e3ce168722c5c63ce29632cf136dc0dd733c392e06bedabb5ea7b0e3240b7
+  - path: "src/src/public/style.css"
+    algorithm: sha256
+    value: 131bb7f93b725ba9b17f6d8c6ca2e2376dafe396bf85d1f5406dc106cac02900
+  - path: "src/src/routes/auth.js"
+    algorithm: sha256
+    value: e4002b3aa6d0ad3f020dea521c82906b8f472ccfb218b3707a48d179b9bc1331
+  - path: "src/src/server.js"
+    algorithm: sha256
+    value: 62d3f87e9f0f54abddb727f4853c63d415add8731ce2ff70b58c6e8b16e18f43
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{fee613d4901abc011fe7a3df1a58533b}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

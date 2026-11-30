@@ -1,0 +1,90 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-pwn-004
+name: "calc-000"
+slug: 004-calc-000
+original_name: "calc-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: pwn
+original_category: "Pwn"
+description: "calc.exe\n\nConnect: ncat --ssl calc-000.cbc2025.cloud 443 \n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Pwn/calc-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 589d73791ad07eb07ed82f149acd2425d92f924b9c47adb0d361237e1d273f6d
+  - path: "dist/calc-000-locked.zip"
+    algorithm: sha256
+    value: 0ca6061132f261bd22254e5e98b60a393b93e6341663e38f1c33b88845c493a4
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: 8c74f2fcb64381ed764bf35cbac9579b4307d2e91b12df5e5b8a9f5c3a7b8bc8
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 266ca7fc963e312c4a0d98931f773a827b66583db0db65a4be7856493ca8b883
+  - path: "src/calc-000"
+    algorithm: sha256
+    value: 22c8d68b4f2055ec5081f0d98b9defae70e3f94f1d5e84ce3276df672422cab5
+  - path: "src/calc-000.c"
+    algorithm: sha256
+    value: 3528fc2fa4fcd14ced5d6229ffb1dd416df686e99e91f21c6e39e0a8676301fb
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: f23deae2b4c6f74bcf1bfe86df78d701e10620eb9b43ebc8eddc4963687519fc
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: d9ca34e69592aef842a3530902950f85804d38c596bc5a9e1304991eedd01147
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 1f58e67c8a14b9d45a898a7b8d84ca308330d50f7c354015505894f071057371
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{pop_calc_or_pop_shell_you_tell_me_6c7aab0}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

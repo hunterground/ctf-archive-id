@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-034
+name: "translator"
+slug: 034-translator
+original_name: "translator"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "JS Translator\n\nURL: https://translator.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "daffainfo"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/translator"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 080f1efb03aa9d736a83b843e62fa45fdd5ce7e9b8d2daf3b95eb234152b81b5
+  - path: "dist/translator-dist.zip"
+    algorithm: sha256
+    value: 57256aec9f4991d20595397f4c94237c0b544d605d689f0641ff354f2fa9ef5c
+  - path: "src/app/Dockerfile"
+    algorithm: sha256
+    value: a316c669fa367420a6e8dcd722501c22b9da7f3a9085c0ee2587c89bbc299dbf
+  - path: "src/app/app.py"
+    algorithm: sha256
+    value: e382a37c0435096200fe1d0f0a34a6dd54b950d8b01b15f15552bbd4c862eed6
+  - path: "src/app/requirements.txt"
+    algorithm: sha256
+    value: 25219df9869bb12042db1819fd80be39d256848a529efc43a998b453d2d25718
+  - path: "src/app/templates/index.html"
+    algorithm: sha256
+    value: 0ded0d7be0a8f07ee9b41afebdf0275eeca710a8242bcad525b225eded624d39
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 5fe9cd80ef60957f777b10494abce1ed0706478f18acba1cff4de6d27c420eb0
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: deb831dc3c00225daf109f38366fb13592533644cd3714c6017de98287268203
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{5185e668301fe4cacf163d2887b5c028}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

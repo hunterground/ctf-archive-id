@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-024
+name: "php-v1"
+slug: 024-php-v1
+original_name: "php-v1"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Is PHP really that insecure?\n\nURL: https://php-v1.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "daffainfo"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/php-v1"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 843c27d99f691f5987237dab73767ad9d55104360403ec01a3e932d6b5fab6ce
+  - path: "dist/php-v1-dist.zip"
+    algorithm: sha256
+    value: ed8c61538c0e366d8b21b3e25bc04de4d7223663122a06fa470555d88562e755
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: f4296e3546688072be1d9f4ebb766b37184b96c10b7f0aa8f01960efbfdd021d
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: f43b201d326429d536e5c50d7c89ba2483888e2f2adb0da709922aca692fb23f
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 81805c13745b12dd62506158a4936faf3bae4dab69612bf84a61225064ae6193
+  - path: "src/src/files/php.txt"
+    algorithm: sha256
+    value: e8c314736cce30fde277c347d4b155a5f4f21dcbca45327dda2b93dd8028e00a
+  - path: "src/src/index.php"
+    algorithm: sha256
+    value: 91b27571b899254e7df5fd217ece58d664b8d35236c49a7a6d402e68daef7f9e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{6d3bde41afcfe4d61e8e7781c0112874}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

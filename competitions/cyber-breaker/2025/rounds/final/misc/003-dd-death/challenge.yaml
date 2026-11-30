@@ -1,0 +1,105 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-misc-003
+name: "dd.death"
+slug: 003-dd-death
+original_name: "dd.death"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: "Misc"
+description: "dd\n\nConnect: ncat --ssl dd.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "zafirr"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Misc/dd.death"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 4eec6fcd88ccb20d43991c673972d9898f39f081a3d010252015443365d15662
+  - path: "dist/Dockerfile"
+    algorithm: sha256
+    value: af399032c5f8cfa43ec8d09dc6008d5da333364d826addcc8829a7d84acf51f1
+  - path: "dist/dd.death"
+    algorithm: sha256
+    value: dab3cc479a0a4c950780b1e5d92164711cde5b81c6f0ab3b0305d6c18e1d7396
+  - path: "dist/dd.death.c"
+    algorithm: sha256
+    value: 0dc29a8806b274e54bd2d0fa3dd9f17ac6bba08a59bef36ba3d833661262e7b4
+  - path: "dist/dd.death.zip"
+    algorithm: sha256
+    value: 12f9fbc8682f32eaf2ff7963cda9d49c1e453b6478a203cc5ad3e3225ba16991
+  - path: "dist/flag.txt"
+    algorithm: sha256
+    value: 967e26cd5fa709c34ae8aa7da52c4bf97e2773d748b6919733a7c245af0fb328
+  - path: "dist/run.sh"
+    algorithm: sha256
+    value: 8a478554db83bfb0093d9cb5f527e90c8f8303e9a6e27223fc70cfdb4c71dfea
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: cfbbbb0ff6f98fb59f79fc02896df86735b846fc74f592c9829896065f3ed636
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: af399032c5f8cfa43ec8d09dc6008d5da333364d826addcc8829a7d84acf51f1
+  - path: "src/dd.death"
+    algorithm: sha256
+    value: dab3cc479a0a4c950780b1e5d92164711cde5b81c6f0ab3b0305d6c18e1d7396
+  - path: "src/dd.death.c"
+    algorithm: sha256
+    value: 0dc29a8806b274e54bd2d0fa3dd9f17ac6bba08a59bef36ba3d833661262e7b4
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 1489a7f32a68340b6301d241fec2fa985b57386a04f0c114aabfd05a17d07825
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 9b3bc861b89a16d383f284192e6c7f425f5f34a583bf7eacea7d02e728851ba6
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 8a478554db83bfb0093d9cb5f527e90c8f8303e9a6e27223fc70cfdb4c71dfea
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{can_start_calling_www_bugs_kusa_bugs_please_cc3daa1}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

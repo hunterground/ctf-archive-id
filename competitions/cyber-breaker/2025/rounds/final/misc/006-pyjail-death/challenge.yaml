@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-misc-006
+name: "pyjail.death"
+slug: 006-pyjail-death
+original_name: "pyjail.death"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: "Misc"
+description: "pyjail\n\nConnect: ncat --ssl pyjail.cbc2025.cloud 443\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "Linz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Misc/pyjail.death"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 079d229adbb76b4c728936cfc717a5288c8f98b9b5bb3704d02d2070d426508e
+  - path: "dist/pyjail-locked.zip"
+    algorithm: sha256
+    value: c80d7079ac6675bc0989af4a2efc3d8e8a20ba7a1239a558345e814bc50b6bb9
+  - path: "src/.gdb_history"
+    algorithm: sha256
+    value: cfbbbb0ff6f98fb59f79fc02896df86735b846fc74f592c9829896065f3ed636
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: e928376e27fd18668442fd8f069e16b056ad7d0bed40c3a45b90addbe136b43c
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 2f4e7425f4eafc79e46d0958e6d67fd6930a8e6ac2b2b460b2b06248a10e67b8
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: af01f260a75b5d6fd7ce2b6a2302a9368dd2d2b8887951d85b4bdeb0c6bd2560
+  - path: "src/pyjail.py"
+    algorithm: sha256
+    value: ec47d7faf8a9c60e749d607b5b3da265661029d9be4224655b4b9156dc5e13d8
+  - path: "src/run.sh"
+    algorithm: sha256
+    value: 024ea5a28baa90f516178d6e9e33543aebac11c0c47c9858d66111ae41c08e9c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{deathadeathdaeath_LINZ_IS_HERE}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

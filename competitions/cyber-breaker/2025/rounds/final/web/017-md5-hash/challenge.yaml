@@ -1,0 +1,81 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-017
+name: "md5-hash"
+slug: 017-md5-hash
+original_name: "md5-hash"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Hash checker (Just MD5)\n\nURL: https://md5.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "daffainfo"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/md5-hash"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 2e646db2c37bd4edcefe833bb799c5c04f2682b5399256ed6f8e3122698dcd73
+  - path: "dist/md5-hash-dist.zip"
+    algorithm: sha256
+    value: 333c00c939bddaa3ac03aa80b1bb1b2ea5033c5aeca13a6f5580ad3a0bdb35fe
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 816947bd4007daf288b600d876dea321c2fb7613853772e6ee7b0d95dad72e32
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: 2524887bc73302620d1a8854624e38054d273586b53dfdfdd25c496c73a5e89f
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 22eeb582b3219cc036d377bcded3d2eaa61b17ef935b50d427119d25727da5a8
+  - path: "src/src/index.php"
+    algorithm: sha256
+    value: fbb4ca1390032f9947b3998a311949773a0325104a079965937de4593aac389e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{b1bcf2a58848e6fde0bd013d886964b1}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

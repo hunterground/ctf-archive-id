@@ -1,0 +1,105 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-036
+name: "try-to-login"
+slug: 036-try-to-login
+original_name: "try-to-login"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "A lagtrain\nURL: https://lagtrain.cbc2025.cloud/\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "nyxmare"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/try-to-login"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 50b7b0f27c8d7782c3899c924e5d61fd70378915846e0cd4fa4dca4afb3d5aa5
+  - path: "dist/trytologin.dist.zip"
+    algorithm: sha256
+    value: a725d10f6f38cc32cdb31d4e1ddf69c277f58867f5866452c6d2dff5165ca703
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: e8bb8f33d99a31f1ab1ea04fa7ae977a2524685d2c123ae531c33d787e09544f
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: 05ae71ee97f04a8cfbd59dfb4eba9e06541d70b51db8e58ba27aa3f9688d635d
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 22eb99bf93e26ba738e5d7c720297484e1f9d526cd5c28652a330f15a24c3dfb
+  - path: "src/proxy.conf"
+    algorithm: sha256
+    value: 5a815bcd56126864569127fec2788bebabf991d58f4533b3da40b72b768be894
+  - path: "src/src/controllers/AuthController.php"
+    algorithm: sha256
+    value: 787466cb4687bb99d4325b4696b710043aaefa1691b546cd156db278b5272b08
+  - path: "src/src/html/index.php"
+    algorithm: sha256
+    value: 3013c7643844ae8335d3601a0711123902c41cfcac5017f34d4c4d0f0ab0ccd6
+  - path: "src/src/models/Database.php"
+    algorithm: sha256
+    value: 8dc1c481e27ee8aeb316d93af21fff23076e2889324a3b931ba6ea28b2889bd0
+  - path: "src/src/models/User.php"
+    algorithm: sha256
+    value: dd6ba5f8bdc412c6a6c9ee52cd3b30c4f8d3f78894f29a867723bc7c60f4ca44
+  - path: "src/src/setup_mysql.sql"
+    algorithm: sha256
+    value: c876d8b4b4595e0001df113097eb589f117601340c3295963a426ca081e74a92
+  - path: "src/src/views/404.php"
+    algorithm: sha256
+    value: 3703944c42ffbd16dba459b0bc309f975d82d732f357a05bb996ec0b4734c5e2
+  - path: "src/src/views/dashboard.php"
+    algorithm: sha256
+    value: f5c51e189d8796aadf22321bd3a28d948df17e89c13e3a56e52feeeec090c9d3
+  - path: "src/src/views/login.php"
+    algorithm: sha256
+    value: 3deb53f773c8a56632d4653adc0879d5c6542fbdb0a57d619dc04a3fb61aa7a0
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{nice_you_successfully_login}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

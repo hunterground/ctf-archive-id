@@ -1,0 +1,111 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-035
+name: "travel-finder"
+slug: 035-travel-finder
+original_name: "travel-finder"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: "Travel search with interactive maps :)\n\nCookie is at http://proxy/\nURL: https://travel-finder.cbc2025.cloud/\nBOT: https://travel-finder.cbc2025.cloud/report\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "daffainfo"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/travel-finder"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 06ffe0de9d8f247233cc311ead79f4a4bff3f1f668ad4c48a2da23f0b753e46f
+  - path: "dist/travel-finder-dist.zip"
+    algorithm: sha256
+    value: b66b09289d79e7ea4b5851b30433a78c0be27b758fbde0669a3f1c9db0a0f9c2
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: 9458184c1b95013af1792ec549c3bc6e44554923508c11631d684262a824878e
+  - path: "src/LICENSE"
+    algorithm: sha256
+    value: 77317957ecccaab7e1f2fdace916477e09b75c999f6d240806eabf5501ce0ae8
+  - path: "src/README.md"
+    algorithm: sha256
+    value: c8c955d983fea12278b1b9303d699d37a90fda69324a65f2da42690a726c16d5
+  - path: "src/assets/bothome.png"
+    algorithm: sha256
+    value: eeb15d9ee24b433c1fa99bf74d4f10918fcd47209b082c60d0f081d1ceffdc8b
+  - path: "src/assets/deploy-wdocker.png"
+    algorithm: sha256
+    value: 4069e4cf8d5d76bd90cee348917d48f01b44c8f528e96a8318f67eb0eb350986
+  - path: "src/bot/.dockerignore"
+    algorithm: sha256
+    value: 16d30e4462189fb14dd611bdb708c510630c576a1f35b9383e89a4352da36c97
+  - path: "src/bot/Dockerfile"
+    algorithm: sha256
+    value: 5b4cfb8e1544a2d687e4410979a4c6273e4db6488d2ec7e73451bb043cc698d2
+  - path: "src/bot/bot.js"
+    algorithm: sha256
+    value: 84ab5d6dc4f7a09b7dea17155041e2283a6fbdd5d3e182a2fd331bf7a53ddb48
+  - path: "src/bot/index.js"
+    algorithm: sha256
+    value: 02ea0011c9ebaf8423fd0bcbe43712e08e6e2abecb393bff884cd86f3e63a42a
+  - path: "src/bot/package.json"
+    algorithm: sha256
+    value: e66cf7ece1715058e7838829d9beba0cf357609631987e95d2260c83f2ad8d38
+  - path: "src/bot/views/index.ejs"
+    algorithm: sha256
+    value: a1064ac3870a9c885053c24d0abf1769c04889101e6aecc4d796eb1811b42da0
+  - path: "src/docker-compose.yaml"
+    algorithm: sha256
+    value: f974fd6f048b4b907f82742b45944848e46f1c69d32a54bfd18e6d15e71c862c
+  - path: "src/proxy.conf"
+    algorithm: sha256
+    value: dd66fdec34fbd66aa746ac9f6bb7b481e333558bfffa337bc0b8ad7597c867ff
+  - path: "src/src/index.php"
+    algorithm: sha256
+    value: d7fa70a49b86c2c22d153e7726c6f7ad27a913dc0f1761fa403b3c2f0ca87aaa
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{95df808c52b6753bacfa6ac9566fcd24}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

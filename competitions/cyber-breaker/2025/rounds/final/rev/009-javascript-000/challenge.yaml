@@ -1,0 +1,99 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-rev-009
+name: "javascript-000"
+slug: 009-javascript-000
+original_name: "javascript-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: rev
+original_category: "Reverse"
+description: "Can you Beat the Cactus?\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "vidner"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Reverse/javascript-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yaml"
+    algorithm: sha256
+    value: 26950a8228522a2efdc4d61245ca2b90561ea50db448b2e7980ca3111b568dc1
+  - path: "dist/javascript-000-locked.zip"
+    algorithm: sha256
+    value: 26752bae45db5809ab201364b6b9e1085dc878ed85255119e0601a090cc39f52
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: 4ad2f0f4b493a58aec274e253c08f4daa3bb6fafd16ede6d4eb66688c69ef36f
+  - path: "src/html/assets/cactus.png"
+    algorithm: sha256
+    value: d6f9547632c995cc87d39a0262e424a52509d9c62de70b1ebb92d047df002b73
+  - path: "src/html/assets/dino-lose.png"
+    algorithm: sha256
+    value: 46c995ddf2dcf2214d0ffe0aebc4451d7a8347b249e111f93f30d4f7b6a39663
+  - path: "src/html/assets/dino-run-0.png"
+    algorithm: sha256
+    value: f662d4c4fdb6daf5561173dcb141245d48260cd9533e927ff960f38517ad199c
+  - path: "src/html/assets/dino-run-1.png"
+    algorithm: sha256
+    value: 88ce35c597c5f60a97e92a83dd0ac27185ae21e3f9b35a89d63efc5a9720ea26
+  - path: "src/html/assets/dino-stationary.png"
+    algorithm: sha256
+    value: 997a5dc656115cbe74f442fb0d48383b09126a053356556f1f7b5b568bc15ee2
+  - path: "src/html/assets/ground.png"
+    algorithm: sha256
+    value: 59a43988efd8a9decc20b30986a6c34a13f90c0aab5a502eaca865b9b52aa734
+  - path: "src/html/index.html"
+    algorithm: sha256
+    value: 94ced2d9caf3dfa3ae4e86db00c999e46334f556f2854d884755a2153001f267
+  - path: "src/html/script.js"
+    algorithm: sha256
+    value: d8a817925ceb04d4b7c682e3ffac351541844f26bfd689c77961446675f23166
+  - path: "src/html/style.css"
+    algorithm: sha256
+    value: 1738fc1ec678a4345991282ae2f093ed8b2d2137b7c3e7298f35dc87b3838720
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{38043db625111bd62715e3f106ed6c67}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

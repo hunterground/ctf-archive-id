@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-024
+name: "lcg-000"
+slug: 024-lcg-000
+original_name: "lcg-000"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: ""
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "amseels"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/lcg-000"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 39f4d6310d263aa03cc167d9986c920139e742c4071860d7526e31eb4d2c5eb1
+  - path: "dist/chall.py"
+    algorithm: sha256
+    value: 9a3fd990d10fa29d704c12b9dbbd9a571ac541469620514db5e614144262b00a
+  - path: "dist/lcg-000.zip"
+    algorithm: sha256
+    value: 57f3d0b932794225f78f92bab2618cf9fac05091dd102b8f60fc79c83ee3a6af
+  - path: "dist/output.txt"
+    algorithm: sha256
+    value: 5bf7210cb34499a17ca06dc13c0acfda9598692bbce490605a374a4c6df85f2d
+  - path: "src/chall.py"
+    algorithm: sha256
+    value: 9a3fd990d10fa29d704c12b9dbbd9a571ac541469620514db5e614144262b00a
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: 8522470329b6743dc29f4ae5db2dee46b7a895b791e49e23a34712c050facdaa
+  - path: "src/output.txt"
+    algorithm: sha256
+    value: 5bf7210cb34499a17ca06dc13c0acfda9598692bbce490605a374a4c6df85f2d
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{e4388b4fdb2aaaf311039815d689fb59}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

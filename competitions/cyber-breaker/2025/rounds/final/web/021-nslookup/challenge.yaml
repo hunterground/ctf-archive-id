@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-web-021
+name: "nslookup"
+slug: 021-nslookup
+original_name: "nslookup"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: web
+original_category: "Web"
+description: ""
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "bl33dz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Web/nslookup"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 51589eba686a65ae16ee1151bc03b42e2aea33f7794486a8697af3c413eeb91d
+  - path: "dist/src.zip"
+    algorithm: sha256
+    value: b1ad0d30703347c52244f44a2eaf4674796b9224bbc98a6243b602ef01a045d7
+  - path: "src/Dockerfile"
+    algorithm: sha256
+    value: f38e9ae35e7bc8e53cddc702f8fac3e16d676b790e2d8f90e23751b1d7244aff
+  - path: "src/docker-compose.yml"
+    algorithm: sha256
+    value: d6b450f1858a09e0894a49aca2b8fa08d937082b6821bc8f9f677ca99b0b7df5
+  - path: "src/flag.txt"
+    algorithm: sha256
+    value: ae50cf2b1154dfa2ccd88f08e7aa00e2bc00746d2d38245b29dece37c099cabe
+  - path: "src/pass.txt"
+    algorithm: sha256
+    value: 81d46259bedce21ac926c37cc0cd0a9c62fd1c86ec2fa9abd66077e39fe8332d
+  - path: "src/src/app.py"
+    algorithm: sha256
+    value: 0bbf478a441ca2e36a9e8407edabd259ccd1c764f849daa476c0a524a59dfbac
+  - path: "src/src/templates/index.html"
+    algorithm: sha256
+    value: 013f01b9b3e6906cd1fbac8ac74bc02c504741efea82870b61438579746d577f
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{2d31761b0ad10eae1d1c33c694d7eea5}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

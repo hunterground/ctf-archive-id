@@ -1,0 +1,87 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-crypto-022
+name: "i-wanna-cry"
+slug: 022-i-wanna-cry
+original_name: "i-wanna-cry"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: crypto
+original_category: "Crypto"
+description: ""
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "bl33dz"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Crypto/i-wanna-cry"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: 22f5b278a24417f9627eb0150a87a7205d10ce85eacafb56c28668c3f6f315a4
+  - path: "dist/i-wanna-cry.zip"
+    algorithm: sha256
+    value: f6a7d0cde13b678a8243c4a6dbd937f0def94ec2546c26be6f0b1b306b035c71
+  - path: "src/__pycache__/secret.cpython-312.pyc"
+    algorithm: sha256
+    value: 197f4cc1ea1ecaa7638886486b38f42b75913e0c1eca2ad8b628f19b733daad2
+  - path: "src/__pycache__/secret.cpython-313.pyc"
+    algorithm: sha256
+    value: 9fe6cf5600bcf3d9245d7ab7c4a0a05b0915ab7376f5ab9431a71c13572f2f73
+  - path: "src/gen.py"
+    algorithm: sha256
+    value: a5eaf9056ae6cd42c830289e13bb0733020676a46e0aecef9a9b5264047787ec
+  - path: "src/output.txt"
+    algorithm: sha256
+    value: d5a6b69a0956f30b80b801c316e9b84bcdac534526e66e1772cf0334cc5c279d
+  - path: "src/pass.txt"
+    algorithm: sha256
+    value: ea6fa012f3bdbbcda39f51d96ebd13254ec436e218e58065ba2c1e3300f1a39d
+  - path: "src/secret.py"
+    algorithm: sha256
+    value: 38f7ed8e72138268b9e5a28fe2f15a4c9587e22291a10525326f7d4e9aa57526
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{7e9f444e675417a54221e94a82970813}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.

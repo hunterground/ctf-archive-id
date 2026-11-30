@@ -1,0 +1,72 @@
+schema_version: '1.0'
+id: cyber-breaker-2025-final-rev-006
+name: "go-001"
+slug: 006-go-001
+original_name: "go-001"
+competition_id: cyber-breaker
+edition_year: 2025
+division_id: null
+round_id: final
+category: rev
+original_category: "Reverse"
+description: "Clearly Brave Concurrency\n"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: "vidner"
+  team: null
+organization: null
+provenance:
+  archive_id: cyber-breaker-2025-challenges
+  source_type: git
+  repository: "https://github.com/cyberbreaker-id/challenges-2025"
+  commit: "8a39de8ed494d59d89b50b3ef55a5249698b7c2e"
+  original_path: "speedrun/Reverse/go-001"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "challenge.yml"
+    algorithm: sha256
+    value: f97cea8c3665f8dd4d422bfa10c446d39423bec1e8469cb453f9aedf58459f7b
+  - path: "dist/go-001.zip"
+    algorithm: sha256
+    value: a0278cc64716e0dbef190c430e7721b9e055293eb2c138dd1e4cdb6d405bc7a4
+  - path: "src/main.go"
+    algorithm: sha256
+    value: 36ea37e95aa96dc463e7e5a5148bb55be1bef166d849bdf23c62e82dd7a79105
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-29 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "Cyber Breaker Challenges 2025 (Season 2)"
+  url: "https://github.com/cyberbreaker-id/challenges-2025"
+  type: official_repository
+  accessed: '2026-11-29'
+- title: "CTFtime — Cyber Breaker Competition"
+  url: "https://ctftime.org/ctf/1398/"
+  type: third_party_archive
+  accessed: '2026-11-29'
+verification: corroborated
+notes: >-
+  Imported from the official Cyber Breaker 2025 (Season 2) challenge repository.
+  The organizer-published challenge.yml carries the following flag value(s):
+  ["CBC{7db20d13508ff11c7c40370cf99ba0bc}"]
+  Organizer-assigned point value: 1000.
+  Solver material (the solver/ directory and any *-solver.zip) was moved from original/ to the solvers/ tree at the mirrored challenge path.
