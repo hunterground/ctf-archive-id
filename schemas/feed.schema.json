@@ -90,7 +90,21 @@
         },
         "challenge_count": {
           "type": "integer",
-          "minimum": 0
+          "minimum": 0,
+          "description": "Number of challenge.yaml files actually archived in this edition's tree (sum of category_counts)."
+        },
+        "category_counts": {
+          "type": "object",
+          "description": "Tree-derived count of archived challenges per category, e.g. { \"web\": 5, \"pwn\": 3 }.",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "rounds": {
+          "type": "array",
+          "description": "Tree-derived stage breakdown of the edition. For divided editions each entry carries a division_id.",
+          "items": { "$ref": "#/$defs/round" }
         },
         "refs": {
           "type": "array",
@@ -108,6 +122,41 @@
             "type": "string",
             "minLength": 1
           }
+        }
+      }
+    },
+    "round": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "enum": [
+            "qualification",
+            "final",
+            "semifinal",
+            "preliminary",
+            "warmup",
+            "practice",
+            "other"
+          ]
+        },
+        "challenge_count": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Number of archived challenge.yaml files under this round."
+        },
+        "division_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
         }
       }
     },

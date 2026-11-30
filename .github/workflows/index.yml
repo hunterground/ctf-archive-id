@@ -1,4 +1,4 @@
-name: Regenerate index
+name: Regenerate index and feed
 
 on:
   push:
@@ -8,6 +8,7 @@ on:
       - "competitions/**"
       - "tools/index.py"
       - "schemas/index.schema.json"
+      - "schemas/feed.schema.json"
       - "index/**"
   workflow_dispatch:
 
@@ -29,17 +30,17 @@ jobs:
       - name: Install dependencies
         run: pip install pyyaml
 
-      - name: Generate index
+      - name: Generate index and feed
         run: python3 tools/index.py
 
-      - name: Commit index.json if changed
+      - name: Commit index.json and feed.json if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index/index.json
+          git add index/index.json index/feed.json
           if git diff --cached --quiet; then
-            echo "index.json is already up to date"
+            echo "index.json and feed.json are already up to date"
           else
-            git commit -m "chore: regenerate index.json"
+            git commit -m "chore: regenerate index.json and feed.json"
             git push
           fi

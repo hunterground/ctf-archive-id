@@ -114,21 +114,14 @@ overwrite an existing solver file. Empty directories left behind under `original
 
 ## Archive index
 
-`index.py` generates `index/index.json`, the navigation-only summary of the archive tree that
-`fetch.py` reads instead of walking the tree. Run it after changing competition, edition, round,
-or challenge metadata:
+`index.py` generates both machine-readable summaries in `index/`: `index/index.json` (the navigation-only summary of the archive tree that `fetch.py` reads instead of walking the tree) and `index/feed.json` (the archive's public competition feed). Run it after changing competition, edition, round, or challenge metadata:
 
 ```bash
-python3 tools/index.py            # write index/index.json
-python3 tools/index.py --check    # exit non-zero if the file is stale
+python3 tools/index.py            # write index/index.json and index/feed.json
+python3 tools/index.py --check    # exit non-zero if either file is stale
 ```
 
-`feed.py` generates `index/feed.json`, this archive's public competition feed. Each edition includes `slug`, the archive path `competitions/<directory>/<year>`, and `archived`, which is true when that directory contains a `challenge.yaml`. Edition references of type `writeup` are stored on that edition as `writeups` and are left out of `refs`. The file does not include winners. The script writes only `index/feed.json`.
-
-```bash
-python3 tools/feed.py            # write index/feed.json
-python3 tools/feed.py --check    # exit non-zero if the file is stale
-```
+Each feed edition includes `slug`, the archive path `competitions/<directory>/<year>`, and `archived`, which is true when that directory contains a `challenge.yaml`. Edition references of type `writeup` are stored on that edition as `writeups` and are left out of `refs`. The feed does not include winners. Each edition also carries a tree-derived challenge count: `challenge_count` (the number of `challenge.yaml` files actually archived in the tree) and `category_counts` (`{ "web": 5, "pwn": 3 }`), the per-category spread whose sum equals `challenge_count`.
 
 `extract_attachments.py` is a one-shot bootstrap that built `archives/attachments.yaml` from the
 personal `missing.txt` notes. That YAML is now the canonical attachment record and is edited

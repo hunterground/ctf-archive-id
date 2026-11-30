@@ -9,13 +9,13 @@ The index maps `competition -> edition -> division (optional) -> round -> challe
 The index is generated from the canonical metadata under `competitions/` by:
 
 ```bash
-python3 tools/index.py           # write index/index.json
-python3 tools/index.py --check   # exit non-zero if the file is stale
+python3 tools/index.py           # write index/index.json and index/feed.json
+python3 tools/index.py --check   # exit non-zero if either file is stale
 ```
 
-Output is deterministic (entities sorted by stable identifiers, no timestamp), so a rerun over unchanged metadata produces no diff. Do not hand-edit `index/index.json`; it is reproducible from `competitions/`.
+Output is deterministic (entities sorted by stable identifiers, no timestamp), so a rerun over unchanged metadata produces no diff. Do not hand-edit `index/index.json` or `index/feed.json`; both are reproducible from `competitions/`.
 
-A GitHub Action (`.github/workflows/index.yml`) regenerates and commits the index when `competitions/` changes.
+A GitHub Action (`.github/workflows/index.yml`) regenerates and commits both files when `competitions/` changes.
 
 ## Schema
 
@@ -35,6 +35,10 @@ A GitHub Action (`.github/workflows/index.yml`) regenerates and commits the inde
 
 ## Public feed
 
-`index/feed.json` is a separate generated file: one public feed for this archive (`id`, `name`, `country`, `events`). `tools/feed.py` writes it from competition and edition metadata. It is not part of the navigation index.
+`index/feed.json` is also written by `tools/index.py`: one public feed for this archive (`id`, `name`, `country`, `events`). It is not part of the navigation index, and conforms to `schemas/feed.schema.json`.
 
 The Public CTF Tracker does not read this file. A tracker keeps its own copy under `sources/`. Each edition has a `slug` of `competitions/<directory>/<year>` and `archived`, true when a `challenge.yaml` is present. Writeups are edition references of type `writeup`. The feed omits winners, because this archive does not record them.
+
+Each edition also carries a tree-derived challenge count: `challenge_count` (the number of `challenge.yaml` files actually archived in the tree) and `category_counts` (`{ "web": 5, "pwn": 3 }`), the per-category spread whose sum equals `challenge_count`.
+
+Each edition may also carry `rounds`, a tree-derived list of the stages the event ran (for example qualification and final). Every entry has `id` and `name`; `type` is present when the round records one, and `challenge_count` is the number of archived `challenge.yaml` files under that round. Entries are ordered by each round's `sequence`. For editions with divisions, each entry also carries `division_id`, and the same round may appear once per division.

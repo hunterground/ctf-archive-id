@@ -4433,3 +4433,109 @@ repositories:
     Warmup, Unspoken Words, and METADATA EXTRACTION); those solvers were copied to solvers/.
     The repository carries no LICENSE file; per archive curation policy, unlicensed material is
     treated as MIT with attribution. The recorded commit is the tip of main at import time.
+- schema_version: '1.0'
+  id: cybreak-2026-challenges
+  name: CyBreak 2026 CTF Challenge Repository
+  source:
+    type: github
+    url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+    owner: arsitektur-jaringan-komputer
+    repository: cybreak-2026-ctf
+    branch: master
+    commit: dacb4c982f6489e60e3150fbcbec49ed20db9aa7
+    path: null
+  competition_id: cybreak
+  edition_year: 2026
+  round_id: main
+  maintainer:
+    type: organization
+    name: arsitektur-jaringan-komputer
+    url: https://github.com/arsitektur-jaringan-komputer
+  access:
+    visibility: public
+    access_date: '2026-11-29'
+  content_types:
+  - challenge_materials
+  challenge_count: 15
+  categories:
+  - crypto
+  - forensics
+  - pwn
+  - reverse
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-29'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: CyBreak 2026 CTF Challenge Repository
+    url: https://github.com/arsitektur-jaringan-komputer/cybreak-2026-ctf
+    type: official_repository
+    accessed: '2026-11-29'
+  notes: >-
+    Organizer repository for the CYBREAK 2026 competition, owned by the GitHub
+    organization arsitektur-jaringan-komputer. The repo is a probset-tracking
+    tree (per-challenge release/, source/, poc/, kona.yaml, README.md) used to
+    sync to the rCTF platform at ctf.cybreak.org. The recorded commit is the
+    tip of the master branch on import date 2026-11-29. The repository carries
+    no LICENSE file; per archive curation policy and the user's explicit
+    instruction for this task, unlicensed material is treated as MIT with
+    attribution, recorded on each challenge as declared_license MIT and
+    redistribution permitted.
+- schema_version: '1.0'
+  id: cyber-breaker-2025-challenges
+  name: Cyber Breaker Challenges 2025 (Season 2)
+  source:
+    type: github
+    url: https://github.com/cyberbreaker-id/challenges-2025
+    owner: cyberbreaker-id
+    repository: challenges-2025
+    branch: main
+    commit: 8a39de8ed494d59d89b50b3ef55a5249698b7c2e
+    path: null
+  competition_id: cyber-breaker
+  edition_year: 2025
+  round_id: null
+  maintainer:
+    type: organization
+    name: cyberbreaker-id
+    url: https://github.com/cyberbreaker-id
+  access:
+    visibility: public
+    access_date: '2026-11-29'
+  content_types:
+  - challenge_materials
+  challenge_count: 144
+  categories:
+  - crypto
+  - misc
+  - pwn
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-29'
+  licensing:
+    declared_license: null
+    redistribution: unknown
+  references:
+  - title: Cyber Breaker Challenges 2025 (Season 2)
+    url: https://github.com/cyberbreaker-id/challenges-2025
+    type: official_repository
+    accessed: '2026-11-29'
+  notes: >-
+    Organizer repository for the Cyber Breaker Competition 2025 (Season 2),
+    owned by the GitHub organization cyberbreaker-id and archived upstream.
+    The repo splits challenges into quals/ (the online qualification round,
+    12 challenges) and speedrun/ (the grand final speedrun, 132 challenges).
+    Each challenge directory carries challenge.yml/challenge.yaml metadata with
+    name, author, description, flag, and dist/, src/, solver/ subdirectories.
+    The recorded commit is the tip of main on import date 2026-11-29. The
+    repository carries no LICENSE file; per archive curation policy and the
+    user's explicit instruction for this task, unlicensed material is treated
+    as MIT with attribution, recorded on each challenge as declared_license
+    MIT and redistribution permitted. No external attachment hosts (Google
+    Drive, MEGA, etc.) are referenced; all challenge attachments ship as
+    dist/ archives in the repo.
