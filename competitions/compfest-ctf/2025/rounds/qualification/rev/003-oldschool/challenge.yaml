@@ -1,0 +1,97 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-rev-003
+name: Oldschool
+slug: 003-oldschool
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse-Engineering
+description: I found this file that seems to be compressed using this old school application but can't find the decompressor,
+  can you help me?
+difficulty:
+  value: hard
+  source: organizer
+tags:
+- compression
+authors:
+- name: Zanark
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Reverse-Engineering/oldschool
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: b8abd623733b2084c319a2487c2e9765b339dd64af65443c6b8ab4249f27c277
+  - path: public/compressed_flag.dat
+    algorithm: sha256
+    value: 042a19f00ee302aa9edf9b1eaee5146747a71fdcfd43d61cdb993c0589ffe6de
+  - path: public/oldschool.exe
+    algorithm: sha256
+    value: 60bc8dc3c7d73bbcca916c1497ccef8fd7f11e28085d6260ff67ba4c76e4973f
+  - path: src/.gitignore
+    algorithm: sha256
+    value: f61c42065f048ea8fa74560cdb2ce376ca780b0904950df8b77d7a1156185c7f
+  - path: src/Cargo.lock
+    algorithm: sha256
+    value: b9a1e6aad4225d7b3e9e4c01f64cb086a4991da2c2b499f76783e83f72ee5d84
+  - path: src/Cargo.toml
+    algorithm: sha256
+    value: 678e5424ba50561da26bdc29caa5c15a1687d8085c7e1a0e89d765f76492441c
+  - path: src/before.dat
+    algorithm: sha256
+    value: ec3d7d7c6f43fbe6bcbd1f39d61e45e0edecb70b3fb9609271827dcd15dcabec
+  - path: src/compressed_flag.dat
+    algorithm: sha256
+    value: 3e569c0d235b9d817f7a23d546f54f96f217a236f8e2c41d137ec6c08b12ccd8
+  - path: src/compressed_flag_mirror.dat
+    algorithm: sha256
+    value: 042a19f00ee302aa9edf9b1eaee5146747a71fdcfd43d61cdb993c0589ffe6de
+  - path: src/flag.bmp
+    algorithm: sha256
+    value: 00ac17f32a295474734a3525a472ceab4471cb5ba216cbeba4be5eac28c413b1
+  - path: src/flag_mirror.bmp
+    algorithm: sha256
+    value: 72113d81fcb8e6ff2c6650c2885cd68561a5554038e1cd70037cf472230b6746
+  - path: src/out.txt
+    algorithm: sha256
+    value: bc9efb68757908ddb9eb5fd3071338ec85cd7fb256c262948f3a53f3102462b9
+  - path: src/out_planes.txt
+    algorithm: sha256
+    value: 5bf45dfaf3772cde954a90e2cc0a84317ec93dac8ba865b33398cbe8100414ad
+  - path: src/src/main.rs
+    algorithm: sha256
+    value: 968f3651e2ea14fc0cdeda4ef32cea2a953dc58ccab1f659ea989c66e5aa827b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

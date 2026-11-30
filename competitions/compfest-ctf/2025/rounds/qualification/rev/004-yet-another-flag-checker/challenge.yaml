@@ -1,0 +1,88 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-rev-004
+name: Yet Another Flag Checker
+slug: 004-yet-another-flag-checker
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse-Engineering
+description: 'Is it really a CTF without a flag checker challenge? Note: password matches the following regex: ^[A-Za-z0-9]+$'
+difficulty:
+  value: medium
+  source: organizer
+tags:
+- c++
+- flag checker
+authors:
+- name: AdamRayyan
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Reverse-Engineering/Yet Another Flag Checker
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 3eee7ecf8a5c949fa9ee5936c2e855dc0909b2f89ab4364a01e78cb7c27e0a90
+  - path: challenge.yml
+    algorithm: sha256
+    value: f32b5b7ce1ade0a64447f2a9cb00bee3552092932972315b84c1fe11a650a48c
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/main.exe
+    algorithm: sha256
+    value: da04189102f85f49ef186bcceed5fa6e298c8d79902a1f95ca01b674a700ad30
+  - path: src/chall.exe
+    algorithm: sha256
+    value: 966b2ee1a84dd11479a89ab592a8dee4b5f3a6dcf25b86bae37def0af99c61e0
+  - path: src/challenge.cpp
+    algorithm: sha256
+    value: 2181aea2cff67dbeb750af82e2f1a3d1ad7ead0c2586c68cd4f6d81916405d45
+  - path: src/compile.bat
+    algorithm: sha256
+    value: bd40d00a86b371e84ef2e2350cc892460b2b61c99ab3fa4f02275a927cab9f79
+  - path: src/gen2.py
+    algorithm: sha256
+    value: bbcd52fadc8c4e76808652333985541acfcceb445e89f1690e10433b4c208df3
+  - path: src/gen_nerfed_gemini.py
+    algorithm: sha256
+    value: 399c7ede5e60c8d1e1afac006d493249657e86757c4c41abceac49d31f29e3c3
+  - path: src/ida_scripts/func_dump.py
+    algorithm: sha256
+    value: 64d71c90c8a5e58ad1de4c6d123eab316dca9ac97f9c9dc7c4fdf342b71dce5a
+  - path: src/password
+    algorithm: sha256
+    value: 26c97faea55c19918ed4d02dcc57ccd5c906a6008c637c4727bd8a53fcd2fa95
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

@@ -1,0 +1,79 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-forensics-003
+name: Mr & Mrs Smith
+slug: 003-mr-mrs-smith
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: forensics
+original_category: Forensics
+description: A couple in our office has been rather suspicious these past few weeks, though I cant do much as the guy's father
+  hold an authorative position. A few days ago he asked me to help back up his phone, and I managed to keep several information
+  just in case I find something to prove my suspicions. Hmm, what does he usually do with his phone?
+difficulty:
+  value: medium
+  source: organizer
+tags: []
+authors:
+- name: ultradiyow
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Forensics/mr&mrs-smith
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Dockerfile
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: README.md
+    algorithm: sha256
+    value: d77b8cd93696bbecc43d2505c33883d0f2d7c185cc8457b6286cb69ef46b62e9
+  - path: challenge.yml
+    algorithm: sha256
+    value: 82b25a4fff6f245d819a86f9881b4df2ffdda900a1903de8f62c6566bf003d32
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/chall.txt
+    algorithm: sha256
+    value: 878160491f901cf6fa0e35c66983c5677c04f3e1e455f024e23d30b27576ee31
+  - path: src/classified.pdf
+    algorithm: sha256
+    value: ba47ad3e3b277c23c25c9a5e940108f120d77afcf6ff4f0f0447c16f67b9f7cc
+  - path: src/classified.pdf.gpg
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

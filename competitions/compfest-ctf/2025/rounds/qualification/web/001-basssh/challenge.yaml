@@ -1,0 +1,134 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-web-001
+name: Basssh
+slug: 001-basssh
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: Web-Exploitation
+description: A web challenge titled Basssh; the public distribution is a dist.tar.xz archive and the source is a bash-based
+  shell service.
+difficulty:
+  value: null
+  source: unknown
+tags:
+- command injection
+- lfi
+authors:
+- name: PapaChicken
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Web-Exploitation/basssh
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: 706a19870ffc5a0a4fa0cf2f959ac34a87286214a7b466000be0f179c6723081
+  - path: README.md
+    algorithm: sha256
+    value: a205882beee74a1dccee7005dc353085b570002429db896ec9670ba5f61298d5
+  - path: challenge.yml
+    algorithm: sha256
+    value: a22bc050fe991871dc70bbaeb259d484e56e6b9f436aec6c8e8f35320766cc30
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 7c7f0889328b267fac34df860abce8752328fae521f712de7389984d9086d4ad
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/dist.tar.xz
+    algorithm: sha256
+    value: 852c8941e236041b024737c16fa2618f990cf170e5c5d53440e591e734d8a7b4
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/Dockerfile
+    algorithm: sha256
+    value: 63cc0b2dc7fb192d99cb1aaae3b89e629e0f6161547b454df72fb676de5a9b46
+  - path: src/config.sh
+    algorithm: sha256
+    value: 9c2d1148bfe7790b0fae6ac058d69c8fad9374b691e9f9a457d55f4c3c98cbaa
+  - path: src/core.sh
+    algorithm: sha256
+    value: c2fb381ca025f3986fc064d9421b2dbe97179e1facca61f8c0aef08abe0a399b
+  - path: src/data/count
+    algorithm: sha256
+    value: 9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa
+  - path: src/flag.txt
+    algorithm: sha256
+    value: ac2e0d45d094f6ebdc0a311639a8beb6b17e7d6ed38b01cbebd87e5189763d56
+  - path: src/package-lock.json
+    algorithm: sha256
+    value: b2331d4f584706d0de6d037f5119e0c9ef0759d73f337c8c3a072d466cbc99d8
+  - path: src/package.json
+    algorithm: sha256
+    value: 4d4d814ef2d2aedf24c758aa986f8c071da7b1b71c222091d28cdaf3e9b3a76a
+  - path: src/pages/exec.sh
+    algorithm: sha256
+    value: 1cb6f51ceb88edf69600114d3b496c92b411b60f9704430816043c14d409a744
+  - path: src/pages/index.sh
+    algorithm: sha256
+    value: 6fb5e14e8c9cd1ab05034914200cda2c1d6943de12742f81b791eaca95ffd230
+  - path: src/problems/add2num.txt
+    algorithm: sha256
+    value: 188698a272d04a725127d763a214e1a989564db91a03e12d415df7e7302eff5d
+  - path: src/problems/int-to-roman.txt
+    algorithm: sha256
+    value: d99fca3b5eca49a217b93afd415fe9a646a3ce0a1b8b2ca590bf5cdc21cb2614
+  - path: src/problems/pal-checker.txt
+    algorithm: sha256
+    value: 67720a35e2dd5fbbe83b400999c8b89a40658f6da029fa7c3eb48a6104fca297
+  - path: src/programs/add2num.py
+    algorithm: sha256
+    value: e89eaefa7eb1f1afd1b9db82fefc05e04b19db82a1314ccb212adeb931231d50
+  - path: src/programs/int-to-roman.py
+    algorithm: sha256
+    value: 2807b55575f68abe278e95205824bf48ddceba0c12fe79572cc521449592a06a
+  - path: src/programs/pal-checker.py
+    algorithm: sha256
+    value: fe835f4d9ce770bf8c9029ea4739070a72215ee13559056e9f0ac8dfc081f6a7
+  - path: src/start.sh
+    algorithm: sha256
+    value: f31d2c9839742776ef5e5b43ac6d2e031f2237607d807fed30f6696ea1118cad
+  - path: src/static/style.css
+    algorithm: sha256
+    value: 56c5c7fbdbc99d804b1c59ec99eb75b020368450124bf743f39508700a953940
+  - path: src/static/tailwind.css
+    algorithm: sha256
+    value: 4d529e30d1610b3cc60b784305229b146265c346b7b7a5930215b0deddcf0008
+  - path: src/tailwind.config.js
+    algorithm: sha256
+    value: 35f94b5f2743235c0407a487134f4a36b5ee23215a2f627d67d78b02aff9ac37
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

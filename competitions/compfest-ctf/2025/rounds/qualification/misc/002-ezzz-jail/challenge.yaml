@@ -1,0 +1,95 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-misc-002
+name: ezzz jail
+slug: 002-ezzz-jail
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: misc
+original_category: Miscellanous
+description: just your normal ez jail
+difficulty:
+  value: easy-medium
+  source: organizer
+tags: []
+authors:
+- name: tipsen
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Miscellanous/ezzz-jail
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: .gitignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Dockerfile
+    algorithm: sha256
+    value: b727fd7226da61423ab2a37425f37d04afae202979275a5a05d91e74a29ccac0
+  - path: README.md
+    algorithm: sha256
+    value: 3795ea6134ca76857272bbb79d6711f7c8531c127c3b6b6c9f1220130593cd45
+  - path: challenge.yml
+    algorithm: sha256
+    value: f32b5b7ce1ade0a64447f2a9cb00bee3552092932972315b84c1fe11a650a48c
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: fe37e2df3b4171b7f080b95f743af501ff2259651a1c7c08b7216fd219450e17
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/Dockerfile
+    algorithm: sha256
+    value: b727fd7226da61423ab2a37425f37d04afae202979275a5a05d91e74a29ccac0
+  - path: public/chall.py
+    algorithm: sha256
+    value: 1e268d84bb832fb1303ec27b31749d6b0c7eae2a571256848313ecfe581791dc
+  - path: public/safe_exceptions.py
+    algorithm: sha256
+    value: bac9ea029623f8b709dfa878321f46e3bf44dc84c59a92e680f3e5f207dcbf92
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/chall.py
+    algorithm: sha256
+    value: 1e268d84bb832fb1303ec27b31749d6b0c7eae2a571256848313ecfe581791dc
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 7c04d919d8fd62cfd8b360662c72eb933c4ec0dca134a183bc779fcb67762d40
+  - path: src/safe_exceptions.py
+    algorithm: sha256
+    value: bac9ea029623f8b709dfa878321f46e3bf44dc84c59a92e680f3e5f207dcbf92
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

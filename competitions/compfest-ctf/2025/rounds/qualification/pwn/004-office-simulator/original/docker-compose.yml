@@ -1,0 +1,14 @@
+services:
+  office_simulator:
+    build: .
+    image: office_simulator
+    container_name: office_simulator
+    restart: always
+    ports:
+      - 7003:1338
+    read_only: true
+    deploy:
+      resources:
+        limits:
+          cpus: '0.25'
+          memory: 256M

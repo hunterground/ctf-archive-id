@@ -1,0 +1,282 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-web-003
+name: Gift for the Tifosi
+slug: 003-gift-for-the-tifosi
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: Web-Exploitation
+description: '''5th position this season? Signs of Charles Leclerc winning World Drivers'' Championship.'' Creating an account
+  shows that you support the statement above. LET''S PROOF THE WORLD THAT A TRACTOR CAN WIN THE F1!!!'
+difficulty:
+  value: medium
+  source: organizer
+tags:
+- XSS
+- IDOR
+- Improper Access Control
+authors:
+- name: PapaChicken
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Web-Exploitation/gift-for-the-tifosi
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 98bd22a59f198765001908264ab249b24b59ba205453d840b667159a49b5e822
+  - path: challenge.yml
+    algorithm: sha256
+    value: cb6706cd470c7745694894b3c7a2f1c7295e8b0db22fb042d402703d9088c43b
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 553e88b0573c0aa39eadb04d389b90c501964fea15fb23fb0e88c9a9f1b4d116
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/dist.zip
+    algorithm: sha256
+    value: 0cd3f9e7fcf28ab1712565ada6ea5ae8cf92cb51ff0345f93f8e266dd5739feb
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/backend/.gitignore
+    algorithm: sha256
+    value: a9b21893bff1083a602b344882734b356dd5b21a5c0a75df106b2d834bac7908
+  - path: src/backend/Dockerfile
+    algorithm: sha256
+    value: c864450f16afe34e45e7867c0dea075f1c20f83b831b2423eb153faad8ef0d6e
+  - path: src/backend/app/__init__.py
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/backend/app/core/blacklist.py
+    algorithm: sha256
+    value: 4a19fed8a3f81477c4846b1dd06c7a39e9cd514cd34746f19107b1a69d010296
+  - path: src/backend/app/core/config.py
+    algorithm: sha256
+    value: 171a341e2ca472cb8fc61df60c963d1ba511545e152a030c08302391d6faae9e
+  - path: src/backend/app/core/exception_handler.py
+    algorithm: sha256
+    value: 791315a01223b9f32f00c0bcf8bade4752dd28b01997e0e14d1a4d77d0b39a03
+  - path: src/backend/app/core/security.py
+    algorithm: sha256
+    value: eb6a9bb0fb3577064d3396f39b3ae34bb4a7d23df6512db171470e6512aa4dc2
+  - path: src/backend/app/db/mongo.py
+    algorithm: sha256
+    value: 0edcb99ce161be41f70bcc04fc7137b0c21382a85a9a850b21d579d41841475e
+  - path: src/backend/app/middleware/jwt_middleware.py
+    algorithm: sha256
+    value: 7ce4972f25545f548b7bf805eae2755617cc8bb3127edf353b6af99c901b5434
+  - path: src/backend/app/models/user_model.py
+    algorithm: sha256
+    value: 1a085d582bb2f962471a382138e8b30d2740f81906932fabb74048f305ae324a
+  - path: src/backend/app/routes/auth_route.py
+    algorithm: sha256
+    value: 5b70ef02a91eb98c5eb1a6d1924844903e4a9fdd9ef10e28451c7670acec59e8
+  - path: src/backend/app/routes/dashboard_route.py
+    algorithm: sha256
+    value: e3272106e93705d47376c346ac6b369d4acf6493f5a867749111ebf6bac04662
+  - path: src/backend/app/routes/profile_route.py
+    algorithm: sha256
+    value: 1cf31f7537fffdda3569d3e80511f4e3ce9cf96d6d2e8181b18a82081b02f9a0
+  - path: src/backend/app/schemas/response_schema.py
+    algorithm: sha256
+    value: 755e69bff8464ae3ed27e2a4388da49becce3d751b4ddb881890d82c87282f32
+  - path: src/backend/app/schemas/user_schema.py
+    algorithm: sha256
+    value: 99af93518ef9375147d50da0bda7eb97fc7f2d57a4df98c3cc35fa9b16607273
+  - path: src/backend/app/services/user_service.py
+    algorithm: sha256
+    value: fdd825bb33937bfb0ffe5206e8f454d8198d098dd641f41f0aa06a266e9aaa21
+  - path: src/backend/app/utils/response.py
+    algorithm: sha256
+    value: 1540103ee4f4d0cfbde19693381e3e61622d662d1434644536a29c6ef6212a87
+  - path: src/backend/main.py
+    algorithm: sha256
+    value: 202df41ff4c2a69974c5ec579a7a8244499514283ef2b5b6ec8a98c0b1670842
+  - path: src/backend/requirements.txt
+    algorithm: sha256
+    value: 05836010381fc4bee4cf78842d2d8acf0609a604b8449ef502b0b19a670fa631
+  - path: src/bot/.dockerignore
+    algorithm: sha256
+    value: dba27c31aad935787bb275c3e5e4e957708f15386de599eff1db476022cd7e4c
+  - path: src/bot/Dockerfile
+    algorithm: sha256
+    value: 1cca575fd813456227f267ff41ff0e09e39ef1750c51b28bb61660f9fea1674e
+  - path: src/bot/bot.js
+    algorithm: sha256
+    value: d7a32a437f5cf8b26fc47f0bad05dd880c7010fbb63ec888688c566bc5d81d39
+  - path: src/bot/index.js
+    algorithm: sha256
+    value: 6d791ea392ff02cb6dc2c4265d53a157981b06b9e3748f6ccb27584e320eaddf
+  - path: src/bot/package-lock.json
+    algorithm: sha256
+    value: 1c6cd9e8dafb3b77ec4d916002286cb9a5ed31ed9f172f9a3458309d37039319
+  - path: src/bot/package.json
+    algorithm: sha256
+    value: d111c50eb5568c4711fcdb02137d3eec5b0ab0e403ad4da4f799b9dc2803fb9c
+  - path: src/bot/views/index.ejs
+    algorithm: sha256
+    value: cfb4a277cad85ec312df535cf22a0187c146da1d6f2a6d901534b93744300433
+  - path: src/default.conf
+    algorithm: sha256
+    value: b6611b040f0c34b7a1513f5f73e698e66715a4b5d2ce0c1507d3f506dfe82c4b
+  - path: src/frontend/.dockerignore
+    algorithm: sha256
+    value: 8be85bfe517addb8321318070277b2aa5e0d3edb6d20a32cfa6093aa66d1134a
+  - path: src/frontend/.gitignore
+    algorithm: sha256
+    value: 207e265ff4901f9ad9f96d8ce08530e04f9fc600815472a66d0a446096d654cd
+  - path: src/frontend/Dockerfile
+    algorithm: sha256
+    value: 3369ce00f4764b484310b19b5a261c1b57f3dc66789e0fbb4c38d9eac4946a0f
+  - path: src/frontend/README.md
+    algorithm: sha256
+    value: 60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f
+  - path: src/frontend/app/dashboard/page.tsx
+    algorithm: sha256
+    value: 5aaedcbfa370cf01f570a64491f91a47c91f790e02f8d5938e4bf074c073b51f
+  - path: src/frontend/app/favicon.ico
+    algorithm: sha256
+    value: 4974a05a9cc83bb52f265a9a730fc76a61b89a71b0a2c037b72a7823bcd49a7b
+  - path: src/frontend/app/globals.css
+    algorithm: sha256
+    value: 42fd06cb5ccf12227e18c48913da993317f8548aed1bbc8305a273c26dfba422
+  - path: src/frontend/app/layout.tsx
+    algorithm: sha256
+    value: 205474b9ecf204146a649dddf92b6ab03149244eede7569794ededbd3d5c0de4
+  - path: src/frontend/app/login/page.tsx
+    algorithm: sha256
+    value: 92fefaf5583c28687e26facff9324bf48fc785abadbe4e6b50dcc3b00ee30af6
+  - path: src/frontend/app/register/page.tsx
+    algorithm: sha256
+    value: deabc6c4ebbf57aa7271bafa915c43479306b5de463f0c3f8d121f065490c415
+  - path: src/frontend/components.json
+    algorithm: sha256
+    value: 14fa3cd5351177123b96afcb9b74fb38df977cc8bbf1defccfefaa4b69af3002
+  - path: src/frontend/components/NavBar.tsx
+    algorithm: sha256
+    value: d97cda4af37413f65e10bba63ac3066254b13ebd19f3ce4f4b62b905ce1ddab7
+  - path: src/frontend/components/auth/LoginForm.tsx
+    algorithm: sha256
+    value: 1faef8672ba26bbcdf75db52e7dc972db23158e6a66954baf1c015c87a885bc0
+  - path: src/frontend/components/auth/RegisterForm.tsx
+    algorithm: sha256
+    value: 2ae5a2c0d8c0e4226822fc3b2bc57938fb702f11c864ed98590f7bc91260d8c6
+  - path: src/frontend/components/dashboard/UserTable.tsx
+    algorithm: sha256
+    value: 71aad33d7a4c5f812eba25f2fefefe3face2c9f8d7e602cef9c7a2f5ae70b6c8
+  - path: src/frontend/components/modals/EditProfileModal.tsx
+    algorithm: sha256
+    value: 702bbca80e61d1df86f904e156afa0eaa2d48e4d49c61ffa22ca25fe35b4062b
+  - path: src/frontend/components/modals/ViewProfileModal.tsx
+    algorithm: sha256
+    value: c3e74072309f730eb5c51f05567beda0aa553eca38c0fa4727c0628d3f519459
+  - path: src/frontend/components/ui/button.tsx
+    algorithm: sha256
+    value: 82403231e33fd3d45b111e5e819df194cdfa7cef9a726770185724a60bd20932
+  - path: src/frontend/components/ui/card.tsx
+    algorithm: sha256
+    value: 78cdb63dff3ec7ef074ada630ff20a5d8004768b6cbe24ed134a8bfba12bafbb
+  - path: src/frontend/components/ui/dialog.tsx
+    algorithm: sha256
+    value: 491a87bfae8f28773624d353bf56b9288d0852413e814d508e0d086dc7b06edb
+  - path: src/frontend/components/ui/dropdown-menu.tsx
+    algorithm: sha256
+    value: 9b346378821ba06f9501e4571fd7678cd8819d6833f833daff72bec699565c06
+  - path: src/frontend/components/ui/input.tsx
+    algorithm: sha256
+    value: 6628e8fde207857b9ba08910d386eeea8213d7d745b4e0ae8b95332b52730db9
+  - path: src/frontend/components/ui/label.tsx
+    algorithm: sha256
+    value: 9ec42c8a57e82311118b794318409ee02b2cebfa49ba6cce8457cff6448cd471
+  - path: src/frontend/components/ui/sonner.tsx
+    algorithm: sha256
+    value: 958d33cd8a85293728acad21c1f3881da56b805bc11a3ec862d6aa355c152d90
+  - path: src/frontend/components/ui/table.tsx
+    algorithm: sha256
+    value: 7b8c7a952cf49e78aafe5f628c3bd90f7e01bd5602eb5d3650bef5727a8186d7
+  - path: src/frontend/components/ui/textarea.tsx
+    algorithm: sha256
+    value: de4e9fb0fd8e8ed10ea2e475ffe202a922ffe77e3f3edb2c517b0781447ad1b4
+  - path: src/frontend/lib/fetcher.ts
+    algorithm: sha256
+    value: e26d3580ee2eeac97ef501bfbc0cc178bff8988cfe699637ad9627ff6291e1fd
+  - path: src/frontend/lib/utils.ts
+    algorithm: sha256
+    value: 7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d
+  - path: src/frontend/middleware.ts
+    algorithm: sha256
+    value: 6c12d61652019a139ddcea64696857fb7670f53741b6711d277156ef4bc4f1f9
+  - path: src/frontend/next.config.ts
+    algorithm: sha256
+    value: ad5907cae333c7eb46844b7c8f931cb1cec7270ea231ef8092e9b14adebe1e2c
+  - path: src/frontend/package-lock.json
+    algorithm: sha256
+    value: b1fd1aca6e8b2d67bf326915cc5594f33b4dbe3cd010bf5a5cbf3c9cc678a2c5
+  - path: src/frontend/package.json
+    algorithm: sha256
+    value: 41b9bb4cce48795d16e3b8c17036cfc443a47a0f7d2d5201a6cc5fe277b5e993
+  - path: src/frontend/postcss.config.mjs
+    algorithm: sha256
+    value: 141ef24ca27a99d08962210fdf20212d3435fdcfa21b46cd88b44d22f751dfae
+  - path: src/frontend/public/ferrari/leclerc.webp
+    algorithm: sha256
+    value: 0867b6efe33ce3695596a7d83464f961d37077d0d021b3bdd953fd695262dc1b
+  - path: src/frontend/public/ferrari/logo.svg
+    algorithm: sha256
+    value: fb5d40fcdb27669085fab2c34fe89ab600d1dedabf85e607010ea98f69f498bb
+  - path: src/frontend/public/file.svg
+    algorithm: sha256
+    value: 2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4
+  - path: src/frontend/public/globe.svg
+    algorithm: sha256
+    value: b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf
+  - path: src/frontend/public/next.svg
+    algorithm: sha256
+    value: 55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc
+  - path: src/frontend/public/vercel.svg
+    algorithm: sha256
+    value: f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4
+  - path: src/frontend/public/window.svg
+    algorithm: sha256
+    value: 644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1
+  - path: src/frontend/tsconfig.json
+    algorithm: sha256
+    value: ed2bc19510589ae5c0940b5e4504c6c0413ba285ae35a3d4ad9db5f5d3a8eb51
+  - path: src/nginx.conf
+    algorithm: sha256
+    value: a2989e5f922ef59c3d8646a30148a0cf1de7b8e84e771478fe930f948e9ac87b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

@@ -1,0 +1,90 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-pwn-003
+name: Neutral Evil
+slug: 003-neutral-evil
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Binary-Exploitation
+description: What? Is this DnD?
+difficulty:
+  value: easy-medium
+  source: organizer
+tags:
+- pwn
+authors:
+- name: SeeStarz
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Binary-Exploitation/neutral_evil
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: d512d2d9d555ff98959063befdbd4cb0ab767f12a013e2d99b05aed25ceb5bab
+  - path: README.md
+    algorithm: sha256
+    value: 09cc2fcdb2a949d85666182d320b1392ce5655ceb84d35ace98d1b92b6e11af7
+  - path: challenge.yml
+    algorithm: sha256
+    value: d428b92445174b070970f2283ed54f2a21ba42ab4924b126e4f2d14e410c6b82
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 960dcf08d0f69ae52a4dd8e8bc49552551835efc9e0e6ab01a5fb28df2f79069
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/chall
+    algorithm: sha256
+    value: be52d265ff872d27e602662c36c2d2f02e61260b60d53d4642268f4c84e5035b
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/Dockerfile.compile
+    algorithm: sha256
+    value: 69dbd0f50467684aa68d70064fbb29072ac36b3f69dec2c94ecfad7bd883e377
+  - path: src/build.sh
+    algorithm: sha256
+    value: ba10834e3059da39064a32418bfbd064784aa4f13f814006a0b4251cbf82c9c6
+  - path: src/chall
+    algorithm: sha256
+    value: be52d265ff872d27e602662c36c2d2f02e61260b60d53d4642268f4c84e5035b
+  - path: src/chall.c
+    algorithm: sha256
+    value: 18fcfc2bd480bdef446c37e1a5fa7136b8ad83796c2780e7fb718796bea437fa
+  - path: src/log.txt
+    algorithm: sha256
+    value: d9f4e913d71e7962c05d66c0c109d3567c2534a163e996bf84918e67e55e2b62
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

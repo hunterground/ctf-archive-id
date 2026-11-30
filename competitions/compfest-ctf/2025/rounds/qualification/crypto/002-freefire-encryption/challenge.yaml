@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-crypto-002
+name: Free Fire Encryption
+slug: 002-freefire-encryption
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Cryptography
+description: have u played Free Fire (also known as FF)? btw try my new encryption scheme! it used 17 keys because right now
+  it is COMPFEST 17!!!
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: tipsen
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Cryptography/freefire-encryption
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: .gitignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Dockerfile
+    algorithm: sha256
+    value: 562962709280e7caf1ed3c03a140fdf15fe0c753009daffa408231119756a663
+  - path: README.md
+    algorithm: sha256
+    value: 3b6751121fc95b5fb24477e2fcd05c7a3023a3f5fe86ee40cba1f033dffd1966
+  - path: challenge.yml
+    algorithm: sha256
+    value: f32b5b7ce1ade0a64447f2a9cb00bee3552092932972315b84c1fe11a650a48c
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: c32d08fe82d5e07078ca067e2fc4abce9f86e2e514e3d14dcbb75cb9636b20e2
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/chall.py
+    algorithm: sha256
+    value: a5abc220f55df51167619528a5441602efd2c9f2e60b2104b333f80a8eb9ca3d
+  - path: requirements.txt
+    algorithm: sha256
+    value: e27a288120bbd0d6ff65ed98af8c24d918e8bb509355d3e99acc2860a78d1597
+  - path: run.sh
+    algorithm: sha256
+    value: 82a437033c40571b2b4527712b24705fc18242d1af3d07e36d62ea068893d46e
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/.python-version
+    algorithm: sha256
+    value: 9eec28886f411e97b83706b08ee7d886d0de99dd2b8498ecea86208e10cfc712
+  - path: src/chall.py
+    algorithm: sha256
+    value: a5abc220f55df51167619528a5441602efd2c9f2e60b2104b333f80a8eb9ca3d
+  - path: src/flag.txt
+    algorithm: sha256
+    value: d86a133125c44aade6ddea5c50e66f7cba49e9ba173f28669a07e120e6f03d07
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

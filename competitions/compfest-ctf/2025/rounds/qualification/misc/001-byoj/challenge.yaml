@@ -1,0 +1,114 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-misc-001
+name: Build Your Own Jail
+slug: 001-byoj
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: misc
+original_category: Miscellanous
+description: 'Create your own pyjail by just providing characters to be whitelisted! Note: The remote server enforces a Proof-of-Work
+  to mitigate bruteforcing attempts. Note2: The remote server does not have internet access.'
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Zanark
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Miscellanous/BYOJ
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 05060e16304ea07c54c528af75871f75ef734a62bc3a86b9a3f01c5846479d81
+  - path: README.md
+    algorithm: sha256
+    value: 83298136761c3dccf4505c92bf76267d32873ad5bfbc926eb76f5f723ee943fd
+  - path: build.sh
+    algorithm: sha256
+    value: 6b3632bb94b9a7f2e13ea8fec17f83eece657d5575e21f68eff15c8597b8d8a1
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 8ad625353e5bb864457516f1abf801f676fa0197ecc5a54421ceaf36bfab4182
+  - path: public/Dockerfile
+    algorithm: sha256
+    value: 98f5dca578664d90c5fe1d1f860f6092ad4db0395683bd49c61d4f9d08f1a799
+  - path: public/build.sh
+    algorithm: sha256
+    value: 6b3632bb94b9a7f2e13ea8fec17f83eece657d5575e21f68eff15c8597b8d8a1
+  - path: public/byoj.zip
+    algorithm: sha256
+    value: a2d73bf30fd0b5301eef4c3098032ef434c25c278cf7c355ee9af67c3786832d
+  - path: public/docker-compose.yml
+    algorithm: sha256
+    value: 38f6b97348e7d121f99854bbc77682b2cba7290af79a3feff1730caed654a486
+  - path: public/src/bltinmodule.c
+    algorithm: sha256
+    value: 28ca1ddf6b00bb7cf267e036b82fa249953e15524edd1fe71cc955979408f4ca
+  - path: public/src/chall.py
+    algorithm: sha256
+    value: b6fa28511eb0471b06de6344e77cc07341dcd057be2a375528e7fdd745e49cdd
+  - path: public/src/flag.txt
+    algorithm: sha256
+    value: 1b25a43f3fe3c1ea311dd1f81294b195fa938758cdab11e10f4717f3468b39dc
+  - path: public/src/freeze_modules.py
+    algorithm: sha256
+    value: 0848104d06d772377c13cc0119b44ecd5669f0fe8a6f48049ac2eb171ffec6ba
+  - path: public/src/funcobject.c
+    algorithm: sha256
+    value: 2d56a4f1b62be76ac04563f0bb6cbcac3bd89f760df67b7b3720002b66c949f0
+  - path: public/src/interpreters.py
+    algorithm: sha256
+    value: e1186e545f0af3f1905417103daea0864f831f65b003824ff2713904698f191b
+  - path: src/bltinmodule.c
+    algorithm: sha256
+    value: 28ca1ddf6b00bb7cf267e036b82fa249953e15524edd1fe71cc955979408f4ca
+  - path: src/chall.py
+    algorithm: sha256
+    value: b6fa28511eb0471b06de6344e77cc07341dcd057be2a375528e7fdd745e49cdd
+  - path: src/flag.txt
+    algorithm: sha256
+    value: d6b569ae5c33e075b2904db32a7d2eaa24af7a24e2d565b1a018218c508b2a30
+  - path: src/freeze_modules.py
+    algorithm: sha256
+    value: 0848104d06d772377c13cc0119b44ecd5669f0fe8a6f48049ac2eb171ffec6ba
+  - path: src/funcobject.c
+    algorithm: sha256
+    value: 2d56a4f1b62be76ac04563f0bb6cbcac3bd89f760df67b7b3720002b66c949f0
+  - path: src/interpreters.py
+    algorithm: sha256
+    value: e1186e545f0af3f1905417103daea0864f831f65b003824ff2713904698f191b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

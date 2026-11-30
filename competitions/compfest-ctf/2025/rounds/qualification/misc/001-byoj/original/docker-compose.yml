@@ -1,0 +1,17 @@
+services:
+  byoj:
+    build:
+      context: .
+      args:
+        filename: ${FILENAME:-flag.txt}
+    container_name: byoj
+    restart: always
+    ports:
+      - 7601:5000
+    privileged: true
+    dns: 127.0.0.0
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M

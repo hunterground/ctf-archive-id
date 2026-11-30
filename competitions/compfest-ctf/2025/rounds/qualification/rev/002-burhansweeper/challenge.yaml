@@ -1,0 +1,223 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-rev-002
+name: Burhansweeper
+slug: 002-burhansweeper
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse-Engineering
+description: bur bur bur bur burhanpedia
+difficulty:
+  value: easy
+  source: organizer
+tags:
+- game
+- lua
+authors:
+- name: AdamRayyan
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Reverse-Engineering/burhansweeper
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 387d2658ce4c5edde119dc4254998a8a6e088435e1f24407b79a95ad4e11da3c
+  - path: public/game.zip
+    algorithm: sha256
+    value: b515faf90dcfb8f9203c478ba9e581504c586d8c182d0b2c5524e6be35d66dda
+  - path: src/bytecode/assets/burhan.png
+    algorithm: sha256
+    value: ae3dc924f7177b56c1a8886455fbfe1e6c2ce12115bec9d4579edf79ce499bf6
+  - path: src/bytecode/assets/icon.jpg
+    algorithm: sha256
+    value: 51709b26512d5d11fbce975c4ef8e5c966508b993a7209bd5f1e04b0eacce12a
+  - path: src/bytecode/burhan.lua
+    algorithm: sha256
+    value: bfa7bb32a1edcea05b37d2d8c6fe0630723da4d58189aad10d96a91c66f7a320
+  - path: src/bytecode/cell.lua
+    algorithm: sha256
+    value: b81938ae92a49dfc2bd7c0a6f3b9208d4710bfe737e5abcf2b0a3bd0f04a71d9
+  - path: src/bytecode/conf.lua
+    algorithm: sha256
+    value: c9aaed0ff8cdf0f0eb5372f6ae9d4a75313ab5e4ce9ece737a0f070153f6e344
+  - path: src/bytecode/crypto.lua
+    algorithm: sha256
+    value: cdf22b15acc2686f87893808e820f2499b774931dea115680b4afcdd80eaf33b
+  - path: src/bytecode/elems.lua
+    algorithm: sha256
+    value: 1d9575dd65eb444a125a21a8aebd5592061571df229e5aa6f0933e0fc7dcc8f1
+  - path: src/bytecode/enc.lua
+    algorithm: sha256
+    value: 644322dc7708f6a4f285115db33bea8912bb6db6866ec13b07426e3e14f2aa12
+  - path: src/bytecode/gameover.lua
+    algorithm: sha256
+    value: 1bc8d07910a68da442c47575027733f7282b883125b0e79be1f7bb03690cde1a
+  - path: src/bytecode/lib/bit32.lua
+    algorithm: sha256
+    value: 8a593bca379e66bebbc17a367d52ce4978fb17bafb0e9ceba20579f632ea9b79
+  - path: src/bytecode/lib/utils.lua
+    algorithm: sha256
+    value: 49123b0d70527d790a2032eada5669917385a89307b7fd13eaa5f91673aa6d8e
+  - path: src/bytecode/main.lua
+    algorithm: sha256
+    value: 5d74d2bb7fe2918d0decd3e326a950244c92deb656b92e689164412fd29bd3ae
+  - path: src/bytecode/minefield.lua
+    algorithm: sha256
+    value: e8b69e980964b7956b9ccbb768e7dd4ae5d22f612f2bc2e07b0fe77d3fbde664
+  - path: src/bytecode/shaders/bgshader.frag
+    algorithm: sha256
+    value: 2275da7843f677920423a1a5770a4c6a2c10bcd69e80d20726adfdc450a24eff
+  - path: src/bytecode/test.lua
+    algorithm: sha256
+    value: 7ecdcac3ac16d6558a3244241449e4a286a4bd42d3e4b8f70d3a116da0e4d68c
+  - path: src/compile.bat
+    algorithm: sha256
+    value: 00949b66f21db8ede9990fe394d394e9e5464a55bb11c47df1d8046177b1f864
+  - path: src/compile_and_run.bat
+    algorithm: sha256
+    value: e6606b5e9ee2ae92a2377bf7bdf1c098d8f9007998e47e077c7ddaa84620012a
+  - path: src/gen/bit32.lua
+    algorithm: sha256
+    value: 4b7a88cd0e60c9d3ec9428076b69939bac2b654da0ffe340ab1fa3eda72cc69f
+  - path: src/gen/coords.txt
+    algorithm: sha256
+    value: d914541a34a7c74dad2b056b6b41353f3115570e902077c1713b654d43560f76
+  - path: src/gen/main.lua
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/gen/obf.py
+    algorithm: sha256
+    value: 16e3a9ac3133a3d9a2a5936f63fa72ae80a506cba44b172fbbb1e30e4462d5d9
+  - path: src/gen/out.txt
+    algorithm: sha256
+    value: fb9ac781f1ccc5d3a1bdbf0cc49d6ecf24a13c63dc585c21bf257aaecf9ea732
+  - path: src/icon/game.ico
+    algorithm: sha256
+    value: a0e115ee6c6004897da40bd34fd3f88a009e0d5b786cb413243dfd55d0c94895
+  - path: src/love2d/OpenAL32.dll
+    algorithm: sha256
+    value: d328341339ed44cbbfc9203d4cb8110db0cca3ad8ce1247fe160cf411d130240
+  - path: src/love2d/SDL2.dll
+    algorithm: sha256
+    value: 986acccbab7c997da26c494868008b25ee829af215b55cdf467487e483fbe358
+  - path: src/love2d/changes.txt
+    algorithm: sha256
+    value: 5daaef4beb3207246f9b2c1f85e080465d949c21f41ed5ac342770fefde7e8e0
+  - path: src/love2d/game.ico
+    algorithm: sha256
+    value: 11377ae991f40deba9c145bc11376bd97ad9c3fd2ed2d8878144d115890adff2
+  - path: src/love2d/license.txt
+    algorithm: sha256
+    value: bcf1fdbd333df3555e034d57f45a1ad7da5fd5c55bc886c8c0863f3841230df1
+  - path: src/love2d/love.dll
+    algorithm: sha256
+    value: f8d5d7e976ecc0ecf1870b5fcf4d25cdf9bd3621445a8b8fea54cb4ad5d79816
+  - path: src/love2d/love.exe
+    algorithm: sha256
+    value: 6f97b94fb0193b0a04080a069af5c0c04a47d92886379a4cb85d8905ebff93ce
+  - path: src/love2d/love.ico
+    algorithm: sha256
+    value: d5493c2c418d76a7588ea4e2f439649368730871fd227642dfefabe0d9db2b2e
+  - path: src/love2d/lovec.exe
+    algorithm: sha256
+    value: 243a44e76504df3eaca801a60c8efe76b190eeb9b1aa444a7276fb33df1e0361
+  - path: src/love2d/lua51.dll
+    algorithm: sha256
+    value: 94fb3e3d4b1f6acce0110e46aadf1ecab1fa17c4ed1ab34caef3c5c2121c208e
+  - path: src/love2d/mpg123.dll
+    algorithm: sha256
+    value: 895664c5b5a7f4fe8dbd9e5ba8946296d0d42c2ef31b36a35bd9431c566fb772
+  - path: src/love2d/msvcp120.dll
+    algorithm: sha256
+    value: 2abf0aab5a3c5ae9424b64e9d19d9d6d4aebc67814d7e92e4927b9798fef2848
+  - path: src/love2d/msvcr120.dll
+    algorithm: sha256
+    value: ad32240bb1de55c3f5fcac8789f583a17057f9d14914c538c2a7a5ad346b341c
+  - path: src/love2d/readme.txt
+    algorithm: sha256
+    value: a1f7b1cc9d0bd8a72ef96ee71b119835d3451d96b4937e9de86316daf2c45b45
+  - path: src/main.lua
+    algorithm: sha256
+    value: ed41c0947fd3680cd3b1a2923121e645d1dff2664a3c573e4eb6a65c38311876
+  - path: src/obfuscator.py
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/script.ps1
+    algorithm: sha256
+    value: 38961b3b59a89bb7164ec17537269a1a5947611e4ecb8f9f8fd8064db90e14ad
+  - path: src/source_code/assets/burhan.png
+    algorithm: sha256
+    value: ae3dc924f7177b56c1a8886455fbfe1e6c2ce12115bec9d4579edf79ce499bf6
+  - path: src/source_code/assets/icon.jpg
+    algorithm: sha256
+    value: 51709b26512d5d11fbce975c4ef8e5c966508b993a7209bd5f1e04b0eacce12a
+  - path: src/source_code/burhan.lua
+    algorithm: sha256
+    value: 929bff96afac0f5e540201b0ec4e746fad33ffa673edba21acdcec6d0b96df08
+  - path: src/source_code/cell.lua
+    algorithm: sha256
+    value: 9caa6e60b02287ebd10b21368824c3de65b27b51a6648e7130eebb480b2086bc
+  - path: src/source_code/conf.lua
+    algorithm: sha256
+    value: 99cb9bdae965dbe228032d188cab5b6c3df2b243a67eedb54a838c8f12769880
+  - path: src/source_code/elems.lua
+    algorithm: sha256
+    value: 13f82d0d411a24111722e79d6499b93b761bdf33b38e7d63b98159364c3ff764
+  - path: src/source_code/enc.lua
+    algorithm: sha256
+    value: 8ea448ae3db5cc20000382dc53acf5efb95e24e713f52fd9c6baa12c6f5f9bf1
+  - path: src/source_code/gameover.lua
+    algorithm: sha256
+    value: f6ec5a53601bb2b1aeaa932813006bc3bbb1f91a3654e22b555b64ab3f237407
+  - path: src/source_code/lib/bit32.lua
+    algorithm: sha256
+    value: 4b7a88cd0e60c9d3ec9428076b69939bac2b654da0ffe340ab1fa3eda72cc69f
+  - path: src/source_code/lib/utils.lua
+    algorithm: sha256
+    value: 8ba063d703f1d0089457f28619e02b918ee1422c90d60d088c4076c7d9278ce3
+  - path: src/source_code/main.lua
+    algorithm: sha256
+    value: 0fd2d4ea901e601fd13a301776da7788cf0336a1c6cd4f9e17300afe083c53ba
+  - path: src/source_code/minefield.lua
+    algorithm: sha256
+    value: b53a8d30157dcf42c1f4d20a60d25bb3d0d91fa44a765f6f25882cba03854c0e
+  - path: src/source_code/shaders/bgshader.frag
+    algorithm: sha256
+    value: 2275da7843f677920423a1a5770a4c6a2c10bcd69e80d20726adfdc450a24eff
+  - path: src/source_code/test.lua
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

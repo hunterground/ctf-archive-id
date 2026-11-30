@@ -1,0 +1,130 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-web-004
+name: (Not) Simple Web
+slug: 004-not-simple-web
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: web
+original_category: Web-Exploitation
+description: '''Yo bro look at my app.'' ''It looks good and all but what is with you and all your custom apps?'' ''Nginx
+  is bloated bruh, real men process their own HTTP headers.'' ''Oh shut up. You still use hyper instead of your own in the
+  backend dummy.'''
+difficulty:
+  value: medium
+  source: organizer
+tags: []
+authors:
+- name: SeeStarz
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Web-Exploitation/not_simple_web
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .gitignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: README.md
+    algorithm: sha256
+    value: bf19502341495f9ccefd91f2846ca3dcc1e24334cf08578c4025e9ff3800f5a6
+  - path: challenge.yml
+    algorithm: sha256
+    value: 39408ced785682a439c26d0259206a094a3596f4539a603f6834c1e02dbaa850
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/dist.zip
+    algorithm: sha256
+    value: e78bb65737146bd47d763bfd85ac76b4f50a0f352892771e51b0044a0b6628fb
+  - path: src/dist.sh
+    algorithm: sha256
+    value: 659efbb2f6477c87699f22f0f0d0aed6df88473cc7d89aefd712bc986f7369a1
+  - path: src/docker-compose.pub.yml
+    algorithm: sha256
+    value: 2d0810f332372bbc2edfa5be537d1945baba3594c60a6eb780dc955082a62695
+  - path: src/docker-compose.yml
+    algorithm: sha256
+    value: b8ee90b8c9d4c5e2b15a82821928129d5feec66914270b0757e6ca57925a851f
+  - path: src/proxy/Dockerfile
+    algorithm: sha256
+    value: c61f8c58454fa6166c4dc4cb4406e8f2332ba04df5bf83b56323cda3c4997a04
+  - path: src/proxy/main.py
+    algorithm: sha256
+    value: f4c9fa29984a9f3653c7ba25388d362848d9a8d2d9c85fe75c0a8c7c15205afd
+  - path: src/server/.gitignore
+    algorithm: sha256
+    value: c97ecfda4d205190b973232dcfdb0c29748521c2534dd866bcc782f30b086738
+  - path: src/server/Cargo.lock
+    algorithm: sha256
+    value: 3dd4f34e1dca5c945282790ee2396ff40ee4229264d5c2d15b7dfabf6b720222
+  - path: src/server/Cargo.toml
+    algorithm: sha256
+    value: 59d7636ec7beaec270ed645358de15e4ba6c6f2e34cf735f4e77e5a6eac8a209
+  - path: src/server/Dockerfile
+    algorithm: sha256
+    value: 7c4b58c0c9a40ad3e06dbd6606bae8afbb06fe830711ac272d9eff800ee9bd62
+  - path: src/server/src/main.rs
+    algorithm: sha256
+    value: 46853a4b11ac5f6b34eadf59551b457067e1eaeab2af5984230b79fcf182d7a1
+  - path: src/server/src/static/chad.jpg
+    algorithm: sha256
+    value: b0850af23b097cac2f647ba918a9cb50da80eff368d98061fb87c704ddbe9a80
+  - path: src/server/src/static/favicon.ico
+    algorithm: sha256
+    value: 330723a75ed285feac866b8c8309a27d024a9ae9d0c8d43ebf82a89762bded56
+  - path: src/server/src/static/index.html
+    algorithm: sha256
+    value: 13d4c94c1f3056bfd09252cace1b83c9e470ba67eed2e238e40d97ec83fe3228
+  - path: src/server/src/static/kys.png
+    algorithm: sha256
+    value: bde7a35f999cb4c4486fd854bbe01698d19b4eb167571622cf20340601b096c6
+  - path: src/server/src/static/not_found.html
+    algorithm: sha256
+    value: 649a16431bd5c0f33a2e402076e34628a7db5ec10bc33435fce1c1e16811e16b
+  - path: src/server/src/static/reject.html
+    algorithm: sha256
+    value: 857cfdff96d60a6eb2656750ddc6a049f43a7a00c4e166a967e957a44f3ad825
+  - path: src/server/src/static/secret.html
+    algorithm: sha256
+    value: 35e2fa75c14161fa92306a840aaa0ef0251cf676db8cf7921a91bdb766c32ccc
+  - path: src/server/src/static/style.css
+    algorithm: sha256
+    value: c887988f58223794c94b226593504c1c3ba4f784deb2c42c2da73596e19d290a
+  - path: src/server/src/static/this_is_fine.jpg
+    algorithm: sha256
+    value: 2061e7427fc73780825feacebb12960720e8e2495ce94338441e5d312d354de5
+  - path: src/server/src/static/tighten_stare.png
+    algorithm: sha256
+    value: a3d6c44d44a7e1e806da9b227da297779f3683504d848a7de57bf85f535b48bf
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

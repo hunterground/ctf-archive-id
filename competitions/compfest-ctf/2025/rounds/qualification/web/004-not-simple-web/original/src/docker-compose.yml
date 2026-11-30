@@ -1,0 +1,38 @@
+services:
+  server:
+    build: "./server"
+    container_name: "not-simple-web_server"
+    pull_policy: build
+    image: "ctf_not_simple_web_server"
+    expose:
+      - 28015
+    command: "28015"
+    environment:
+      - FLAG=COMPFEST17{http_d3sync_1s_f4n_r1ght_ebf70c0f4b}
+    init: true
+    read_only: true
+    deploy:
+      resources:
+        limits:
+          cpus: "0.5"
+          memory: "512M"
+
+  proxy:
+    build: "./proxy"
+    container_name: "not-simple-web_proxy"
+    pull_policy: build
+    image: "ctf_not_simple_web_proxy"
+    ports:
+      - "7304:8000"
+    expose:
+      - 8000
+    command: "0.0.0.0:8000 server:28015"
+    init: true
+    read_only: true
+    depends_on:
+      - server
+    deploy:
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: "256M"

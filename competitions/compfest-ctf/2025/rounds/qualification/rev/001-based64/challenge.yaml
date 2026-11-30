@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-rev-001
+name: Based64
+slug: 001-based64
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse-Engineering
+description: 'base64.b64encode(flag) or is it? Compilation flags: -g -O0'
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: Zanark
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Reverse-Engineering/based64
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: c5b6a651bb38b57812b8b14a72c588d7ffe3cbfb3962952f981abeb55e1f9f46
+  - path: public/based64.exe
+    algorithm: sha256
+    value: 6d4aaac639aaeb8a65b64703d5351102840878dac97f08d054558f2a2a73c74c
+  - path: public/based64.pdb
+    algorithm: sha256
+    value: 9e73c80b46700413419f78dda670e3d52d6b55f77f2d831673648f7c89d9a829
+  - path: public/flag.jpg.enc
+    algorithm: sha256
+    value: a39fb97589b1abf2e47be21f8d49137ee623370336ca19bbebe615ae59e41f22
+  - path: src/Based64.java
+    algorithm: sha256
+    value: 15e22f5168c397db87213da48a39cd313db0748452f56714cf7f2a711780adc4
+  - path: src/flag.jpg
+    algorithm: sha256
+    value: 30adbd63e55d2ffec8cfd43396b62a23166c77ee0030daddc50d82926ef4c247
+  - path: src/flag_mirror.jpg
+    algorithm: sha256
+    value: f5747fec3d2ce614e4683d9a3a075a877ac97534f37123d9c141975b0447ecb6
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

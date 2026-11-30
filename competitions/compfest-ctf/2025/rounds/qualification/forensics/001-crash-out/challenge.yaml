@@ -1,0 +1,91 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-forensics-001
+name: crash out
+slug: 001-crash-out
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: forensics
+original_category: Forensics
+description: Evan installed and executed a supposedly safe file. It caused his laptop to hang, several data to become corrupted,
+  and new password-protected files to show up. The password popped up for a while, but I didn't memorize it. Can you get me
+  back my file?
+difficulty:
+  value: easy-medium
+  source: organizer
+tags: []
+authors:
+- name: ultradiyow
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Forensics/crash out
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: cfe10601d0ea049341cd72fa544b0cc2b30548128c429ee4ca36a9fd924e4b3d
+  - path: challenge.yml
+    algorithm: sha256
+    value: ad31377aa424212823991c7f2ce4555ec2d6756cd0e753be6ce2cb097800499b
+  - path: public/dump.ad1
+    algorithm: sha256
+    value: 744c63e8188477c0a50b6a8928ec1c860de3f398e94ef207f4ba7facb979ed3c
+  - path: src/89a0b289f0221.zip
+    algorithm: sha256
+    value: 654d353d1550ce11fbacea464365ac06b7d60d4719e36fd2ae017215784923e7
+  - path: src/Report.wer
+    algorithm: sha256
+    value: e020ebd1481d948532cb59f7b16e3186c8862eb6377a5dcc2af9366b03aa0ed2
+  - path: src/chrome_updater.exe.34368.dmp
+    algorithm: sha256
+    value: efe898507aef21a29a654f786b034c51b9bf9407900e310840d782a3de024a84
+  - path: src/dump.evtx
+    algorithm: sha256
+    value: dcd1243954aade0fe506632cca0ec18cd4ae86151b7be69a53fcc85ebeeec480
+  - path: src/encode.py
+    algorithm: sha256
+    value: eda955631686bbf510fb17d78967777ed73045525b9a35ca327ba53241fb95d0
+  - path: src/file.enc
+    algorithm: sha256
+    value: 07c67741bf49a5308b3e18b527c11b0fbaa98cf54570be3672513f9a170bcff7
+  - path: src/galaxy.jpg
+    algorithm: sha256
+    value: 0ff6fe2bff294c19f8a0a729f909bfb9a3f012a3d803133f81840c1ca1d0a97d
+  - path: src/galaxy_after.jpg
+    algorithm: sha256
+    value: c0c9770e6bcec39c3394e90c36b6c54401269c947429a5ddbc4388c0b916dc6a
+  - path: src/script.py
+    algorithm: sha256
+    value: 48b238aad44f437d837dde00bb13dc5819f04b67c4506b06a8470b407a923c22
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

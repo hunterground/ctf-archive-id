@@ -1,0 +1,122 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-pwn-002
+name: gumshoe
+slug: 002-gumshoe
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Binary-Exploitation
+description: Help Detective Gumshoe gather evidence and solve the case!
+difficulty:
+  value: hard
+  source: organizer
+tags: []
+authors:
+- name: nouxia
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Binary-Exploitation/gumshoe
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: Dockerfile
+    algorithm: sha256
+    value: 3c3b6abed6d1d2b4ef337c5f3938111710e66a095d07f90599b34d06c4c5a08a
+  - path: README.md
+    algorithm: sha256
+    value: c6c260df6c7303ac4c054ab65cac01480a2cb5effc65ad593fcaf776f5c72911
+  - path: challenge.yml
+    algorithm: sha256
+    value: 641fbd9401a470604e215e1d01ea543569b7d3995a4e2ceef86fdf09734d67ad
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 94853a2a5a148b9ee4c43adfcb33b11f1f6aaf760468ce793f4098f67931f1b1
+  - path: public/Dockerfile
+    algorithm: sha256
+    value: 0f65a472cffc7f4cf2a7cf35b6a96376800f788e8dafee9ec3d75326f6c14573
+  - path: public/chall
+    algorithm: sha256
+    value: 07a201dede1a4aa59df7e3eb4e72ae4a8eabdad3492f88459303d4f0af7e75bd
+  - path: public/chall.c
+    algorithm: sha256
+    value: 8e1c0fc96d99acf92853960c8f272571cf956f9fdd37087ac0a3a34d89850fc3
+  - path: public/docker-compose.yml
+    algorithm: sha256
+    value: 692f592015ae55edeac6c5fcddfbfb33448522ed76b43b02bb9ea15b677452ea
+  - path: public/flag.txt
+    algorithm: sha256
+    value: 5aecbded726771681107dfdd42e46611e2e4356171a37638e14814f31a71b6a1
+  - path: public/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 35611512d50a8a878e1c2989685dbbf11c1ca53394825fca5f7debaf18add552
+  - path: public/libc.so.6
+    algorithm: sha256
+    value: 6813de4f45796f58134ca3f06b3179344ddfea192cad73ea0af35375b1b66e76
+  - path: public/run.sh
+    algorithm: sha256
+    value: b1480f9af44189bf221e934fb6a2007032135d0fffc5f9ffc338b8b85380ea7f
+  - path: public/xinetd
+    algorithm: sha256
+    value: 85f80462ed9c883e526a76b116cde2951cb2226e1aab574aca58b7887dd4da46
+  - path: run.sh
+    algorithm: sha256
+    value: b1480f9af44189bf221e934fb6a2007032135d0fffc5f9ffc338b8b85380ea7f
+  - path: src/Dockerfile.compile
+    algorithm: sha256
+    value: a815d2e3277ed4005ff5c388c82a82e95779ad76789f7c2e121f6a5e605eeeb8
+  - path: src/Makefile
+    algorithm: sha256
+    value: 18e4d69154a77a536434030e61b967215d2153eada84cedb71b473a78fd7a0f6
+  - path: src/build.sh
+    algorithm: sha256
+    value: 0740f75ecf65d77d276d3149de9523ac3dffc27765f7024e044c73313f7188d1
+  - path: src/chall
+    algorithm: sha256
+    value: 07a201dede1a4aa59df7e3eb4e72ae4a8eabdad3492f88459303d4f0af7e75bd
+  - path: src/chall.c
+    algorithm: sha256
+    value: 8e1c0fc96d99acf92853960c8f272571cf956f9fdd37087ac0a3a34d89850fc3
+  - path: src/flag.txt
+    algorithm: sha256
+    value: 98e7176281ac4ea1453b8b92b4f383612548f039594c0b9dc342385ebe7aed80
+  - path: src/ld-linux-x86-64.so.2
+    algorithm: sha256
+    value: 35611512d50a8a878e1c2989685dbbf11c1ca53394825fca5f7debaf18add552
+  - path: src/libc.so.6
+    algorithm: sha256
+    value: 6813de4f45796f58134ca3f06b3179344ddfea192cad73ea0af35375b1b66e76
+  - path: xinetd
+    algorithm: sha256
+    value: 85f80462ed9c883e526a76b116cde2951cb2226e1aab574aca58b7887dd4da46
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null

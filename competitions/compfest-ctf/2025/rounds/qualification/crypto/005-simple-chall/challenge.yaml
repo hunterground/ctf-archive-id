@@ -1,0 +1,93 @@
+schema_version: '1.0'
+id: compfest-ctf-2025-qualification-crypto-005
+name: Simple Chall
+slug: 005-simple-chall
+original_name: null
+competition_id: compfest-ctf
+edition_year: 2025
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Cryptography
+description: It seems like there's nothing wrong.
+difficulty:
+  value: easy-medium
+  source: organizer
+tags:
+- lattice
+- multiple modular subset sum
+- knapsack
+- cvp
+authors:
+- name: fele
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-17-quals-challenges
+  source_type: git
+  repository: https://github.com/ctf-compfest-17/quals-challenges
+  commit: 407998169324ebec77e5a63048eda514b82d2ef5
+  original_path: Cryptography/simple-chall
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: .gitignore
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Dockerfile
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: Readme.md
+    algorithm: sha256
+    value: f5ae6c101ce7171a1eae814c4adb964571896eed9163872389f73ae9f5c7e294
+  - path: challenge.yml
+    algorithm: sha256
+    value: f32b5b7ce1ade0a64447f2a9cb00bee3552092932972315b84c1fe11a650a48c
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: public/chall.py
+    algorithm: sha256
+    value: d4d8bcf033163fa40b81ba13ecf324a5c45bb1ccb4b53067ea3b8347c782a5d7
+  - path: public/encrypted.txt
+    algorithm: sha256
+    value: 7ce0b57a8eaa126ccab39b9c3dd22840d19cc57f78d869cfd23eebd140d1c6f0
+  - path: src/.gitkeep
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: src/encrypted.txt
+    algorithm: sha256
+    value: 7ce0b57a8eaa126ccab39b9c3dd22840d19cc57f78d869cfd23eebd140d1c6f0
+  - path: src/src.py
+    algorithm: sha256
+    value: cd53f233763f67e5dabf921aa89137aefdab2b86948784946b0e5f2c8e9881c1
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: No license is stated in the upstream repository; per archive curation policy the material is treated as MIT
+    with attribution.
+  permission_reference: https://github.com/ctf-compfest-17/quals-challenges
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: quals-challenges
+  url: https://github.com/ctf-compfest-17/quals-challenges
+  type: official_repository
+  accessed: '2026-11-30'
+verification: corroborated
+notes: null
