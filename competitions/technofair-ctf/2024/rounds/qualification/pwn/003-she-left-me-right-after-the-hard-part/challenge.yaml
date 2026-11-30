@@ -1,0 +1,65 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-qualification-pwn-003
+name: SHe Left me Right after the hard part
+slug: 003-she-left-me-right-after-the-hard-part
+original_name: SHe Left me Right after the hard part
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Binary Exploitation
+description: A shellcode challenge served over nc 103.185.53.181:4451. Flag location
+  is /home/ctf/flag.txt. Ships chall and libcapstone.so.3.
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: Vaints
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Binary_Exploitation/SHe_Left_me_Right_after_the_hard_part
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 37d191df0c9a26c147964bf0d870bac30c82e255b080543ee7f8e3e0a901b8c3
+  - path: chall
+    algorithm: sha256
+    value: 2ff7c54fa7942b6af46e69e961644964551c20a5ee8a73d19f36feb71218c722
+  - path: libcapstone.so.3
+    algorithm: sha256
+    value: aaea5f06c8170406f4f0a051f48c2d6c257debc135ea4da77508ffbcdb3624ee
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / SHe Left me Right after the hard part at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Binary_Exploitation/SHe_Left_me_Right_after_the_hard_part
+  type: third_party_archive
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.

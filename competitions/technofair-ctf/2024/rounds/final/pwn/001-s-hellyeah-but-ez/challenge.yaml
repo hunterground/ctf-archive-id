@@ -1,0 +1,62 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-final-pwn-001
+name: '[FINAL] S(hell)yeah but EZ'
+slug: 001-s-hellyeah-but-ez
+original_name: '[FINAL] S(hell)yeah but EZ'
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: pwn
+original_category: Binary Exploitation
+description: Final-round shellcode challenge. 'A shellcode, but easy.' Served over
+  nc 103.185.53.181:41337. Ships release.tar.gz.
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: Vaints
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Binary_Exploitation/[FINAL]_S(hell)yeah_but EZ
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 2330c46c6a17221dc594cf45c8c3cd7f051d7b0e9a14279307cd1c7ac325c15d
+  - path: release.tar.gz
+    algorithm: sha256
+    value: d91cf3990b88afaf85ffbff2572d13a56051e3d577a8313c1440cb818826854c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / [FINAL] S(hell)yeah but EZ at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Binary_Exploitation/[FINAL]_S(hell)yeah_but%20EZ
+  type: third_party_archive
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.

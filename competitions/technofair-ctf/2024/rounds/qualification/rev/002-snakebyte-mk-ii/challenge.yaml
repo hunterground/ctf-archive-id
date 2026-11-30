@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-qualification-rev-002
+name: Snakebyte Mk II
+slug: 002-snakebyte-mk-ii
+original_name: Snakebyte Mk II
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse Engineering
+description: 'Reverse engineering challenge: recover the source of a .pyc file. Ships
+  chall.zip.'
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: cauchips
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Reverse_Engineering/Snakebyte_Mk_II
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 6f4ae35870ff98514b04a188c6ae90a72dbb6a58c28b3eae8da8744c19250037
+  - path: chall.zip
+    algorithm: sha256
+    value: 980285855b5279736a5de7bddb1abfe06491404293e1f9a226c7c3a98b0d45c6
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / Snakebyte Mk II at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Reverse_Engineering/Snakebyte_Mk_II
+  type: third_party_archive
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - TechnoFair 11 CTF / Snakebyte Mk II
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/Reverse%20Engineering/Snakebyte%20Mk%20II
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.
+  Player solver material for this challenge (from the SandWithCheese/ctf-writeups
+  participant writeup repository) is stored under solvers/. Solver scripts and recovered
+  flags (flag.py/flag.txt/etc.) were added there; the original/ challenge files were
+  imported from the endraanugrah12/TechnoFair11-CTF mirror and are unchanged. The
+  writeup repo is a secondary/collection source.

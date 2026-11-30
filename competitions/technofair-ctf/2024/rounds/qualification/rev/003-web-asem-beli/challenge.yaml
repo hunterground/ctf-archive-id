@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-qualification-rev-003
+name: Web Asem Beli
+slug: 003-web-asem-beli
+original_name: Web Asem Beli
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: rev
+original_category: Reverse Engineering
+description: Reverse engineering challenge stated to take about five minutes. Ships
+  output.wasm.
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: Rival
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Reverse_Engineering/Web_Asem_Beli
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 5698c3744ac0a3b7afc8a154d593fc98f0d4acc42db43f5c5572c5e96d4071f5
+  - path: output.wasm
+    algorithm: sha256
+    value: ff967e9e1b3e87196a6c502e7b4f66c1b68646cb8e377c78ec74709b578ac768
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / Web Asem Beli at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Reverse_Engineering/Web_Asem_Beli
+  type: third_party_archive
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - TechnoFair 11 CTF / Web Asem Beli
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/Reverse%20Engineering/Web%20Asem%20Beli
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.
+  Player solver material for this challenge (from the SandWithCheese/ctf-writeups
+  participant writeup repository) is stored under solvers/. Solver scripts and recovered
+  flags (flag.py/flag.txt/etc.) were added there; the original/ challenge files were
+  imported from the endraanugrah12/TechnoFair11-CTF mirror and are unchanged. The
+  writeup repo is a secondary/collection source.

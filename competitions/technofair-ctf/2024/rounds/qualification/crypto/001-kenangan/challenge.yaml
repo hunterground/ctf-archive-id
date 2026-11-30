@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-qualification-crypto-001
+name: Kenangan
+slug: 001-kenangan
+original_name: Kenangan
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Cryptography
+description: Cryptography challenge. Yoriichi encrypted a picture file and the player
+  must help open it. Ships chall.py and flag.enc.
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: macaril
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Cryptography/Kenangan
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 7b92a353e962245b55d162736cb70548c1d3293d1e949d0db0f8dd044f1aa733
+  - path: chall.py
+    algorithm: sha256
+    value: 64007cf28657c6360fb715d3dca185dc9e778efa1007b6983aaf8b4b044e206e
+  - path: flag.enc
+    algorithm: sha256
+    value: 1a3b985515bd6227e15511ec2cc8ec027001e753f059db0f28719e10a7e79632
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / Kenangan at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Cryptography/Kenangan
+  type: third_party_archive
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - TechnoFair 11 CTF / Kenangan
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/Cryptography/Kenangan
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.
+  Player solver material for this challenge (from the SandWithCheese/ctf-writeups
+  participant writeup repository) is stored under solvers/. Solver scripts and recovered
+  flags (flag.py/flag.txt/etc.) were added there; the original/ challenge files were
+  imported from the endraanugrah12/TechnoFair11-CTF mirror and are unchanged. The
+  writeup repo is a secondary/collection source.

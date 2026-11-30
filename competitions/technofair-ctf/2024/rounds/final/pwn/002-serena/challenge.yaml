@@ -1,0 +1,66 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-final-pwn-002
+name: '[FINAL] Serena'
+slug: 002-serena
+original_name: '[FINAL] Serena'
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: pwn
+original_category: Binary Exploitation
+description: Final-round binary exploitation challenge. Serena applies a protection
+  to protect herself. Served over nc 103.185.53.181:51337. Ships release.tar.gz and
+  serena.c.
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: Vaints
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Binary_Exploitation/[FINAL]_Serena
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 492d9bc9dded01d8743e3b6f7a2dfa02322d1ede8c84d23ae0289b7c3622c7cc
+  - path: release.tar.gz
+    algorithm: sha256
+    value: 42dbe30243f7ab3faf1cec6cca2b24cbc0f9e3a886c3cbcc69e2a5eddfc0053a
+  - path: serena.c
+    algorithm: sha256
+    value: 34da4be08225defa6dd0a197e9e5eac046568b2f365d20663ded90d2e34c0c27
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / [FINAL] Serena at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Binary_Exploitation/[FINAL]_Serena
+  type: third_party_archive
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.

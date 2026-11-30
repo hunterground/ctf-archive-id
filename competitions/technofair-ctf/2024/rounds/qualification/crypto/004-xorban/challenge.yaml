@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: technofair-ctf-2024-qualification-crypto-004
+name: Xorban
+slug: 004-xorban
+original_name: Xorban
+competition_id: technofair-ctf
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Cryptography
+description: A basic XOR cryptography challenge. Flag format is TechnoFair11{..}.
+  Ships Xorban.zip.
+difficulty:
+  value: 500
+  source: organizer
+tags: []
+authors:
+- name: macaril
+organization: null
+provenance:
+  archive_id: technofair-11-ctf-2024-challenges
+  source_type: git
+  repository: https://github.com/endraanugrah12/TechnoFair11-CTF
+  commit: 753a756d6188f9785d805e44a77b1577ecd66af4
+  original_path: Cryptography/Xorban
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: README.md
+    algorithm: sha256
+    value: 03975e34d829ab9fe7b1dff360f38dc1af90e02a60774b2fed2e245dae71df26
+  - path: Xorban.zip
+    algorithm: sha256
+    value: f68d8f6c9c862a69bda09537efe4d82a139bfe3ae241b5603caf5207fd4f06cc
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: Re-published from community mirror https://github.com/endraanugrah12/TechnoFair11-CTF
+  permission_reference: https://github.com/endraanugrah12/TechnoFair11-CTF
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: TechnoFair 11 CTF / Xorban at github.com/endraanugrah12/TechnoFair11-CTF
+  url: https://github.com/endraanugrah12/TechnoFair11-CTF/tree/753a756d6188f9785d805e44a77b1577ecd66af4/Cryptography/Xorban
+  type: third_party_archive
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - TechnoFair 11 CTF / Xorban
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/Cryptography/Xorban
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: Imported from a community mirror of the TechnoFair 11.0 CTF challenge set (https://github.com/endraanugrah12/TechnoFair11-CTF);
+  this is a participant/collection repository, not the organizer or challenge-author
+  source. No official organizer challenge repository was found. Authors are recorded
+  from the source README when present. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed material.
+  Player solver material for this challenge (from the SandWithCheese/ctf-writeups
+  participant writeup repository) is stored under solvers/. Solver scripts and recovered
+  flags (flag.py/flag.txt/etc.) were added there; the original/ challenge files were
+  imported from the endraanugrah12/TechnoFair11-CTF mirror and are unchanged. The
+  writeup repo is a secondary/collection source.
