@@ -1,0 +1,68 @@
+schema_version: '1.0'
+id: recursion-ctf-2025-warmup-web-001
+name: Sindrom Velocity
+slug: 001-sindrom-velocity
+original_name: Sindrom Velocity
+competition_id: recursion-ctf
+edition_year: 2025
+division_id: null
+round_id: warmup
+category: web
+original_category: Web Exploitation
+description: >-
+  Warm-up web challenge. A Java WAR application serves a login page that feeds
+  the (user-controlled) username into an Apache Velocity template on the server.
+  The template engine executes a concatenated username string, so a player who
+  bypasses the input filters ($, #, !, ") can achieve server-side template
+  injection (SSTI) and run arbitrary commands to read the flag.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+provenance:
+  archive_id: sandwithcheese-ctf-writeups-recursion-2025
+  source_type: git
+  repository: https://github.com/SandWithCheese/ctf-writeups
+  commit: 27e5a75cb919561873038162d2f387e05d1b6b09
+  original_path: RECURSION 2025/Web Exploitation/Sindrom Velocity
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: >-
+    Re-published from the participant writeup archive
+    https://github.com/SandWithCheese/ctf-writeups
+  permission_reference: https://github.com/SandWithCheese/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: RECURSION 1.0 | rootkids (Sindrom Velocity writeup)
+  url: https://cysec.ardhptr21.space/ctf/national/2025/recursion-1.0
+  type: writeup
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - RECURSION 2025
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/RECURSION%202025
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: >-
+  Recorded from the SandWithCheese/ctf-writeups participant tree, a secondary
+  source; no organizer-published challenge set was found. The WAR file and its
+  exploded classes/jars are the challenge distribution. The Flag.java file is a
+  decompiled placeholder carrying no flag. Category per the source's "Web
+  Exploitation" directory label. The source repository carries no LICENSE file,
+  so licensing is treated as MIT per archive curation policy for unlicensed
+  participant material. Round assignment (warmup) follows the rootkids writeup,
+  which places this challenge in the qualification ("penyisihan/quals") stage.

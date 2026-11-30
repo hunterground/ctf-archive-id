@@ -1,0 +1,67 @@
+schema_version: '1.0'
+id: recursion-ctf-2025-final-misc-001
+name: Small House
+slug: 001-small-house
+original_name: Small House
+competition_id: recursion-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: Miscellaneous
+description: >-
+  Final-round misc challenge. The player is given a Minecraft world save
+  (level.dat, region, entities, player data) in which the flag is hidden. The
+  intended solve reads the world data with NBTExplorer (or a similar NBT tool)
+  to recover the flag. The k1nomi writeup lists it as 200 points.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+provenance:
+  archive_id: sandwithcheese-ctf-writeups-recursion-2025
+  source_type: git
+  repository: https://github.com/SandWithCheese/ctf-writeups
+  commit: 27e5a75cb919561873038162d2f387e05d1b6b09
+  original_path: RECURSION 2025/Miscellaneous/Small House
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: >-
+    Re-published from the participant writeup archive
+    https://github.com/SandWithCheese/ctf-writeups
+  permission_reference: https://github.com/SandWithCheese/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: RECURSION | ctfs (insidious_hex writeup, Small House)
+  url: https://k1nomi.gitbook.io/ctfs/competitions/2025/recursion
+  type: writeup
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - RECURSION 2025
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/RECURSION%202025
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: >-
+  Recorded from the SandWithCheese/ctf-writeups participant tree, a secondary
+  source; no organizer-published challenge set was found. The distribution is
+  the full Minecraft world save directory, preserved with its internal
+  structure. Round and points (200) are taken from the k1nomi writeup, which
+  lists Small House in the final stage. Category per the source's
+  "Miscellaneous" directory label. The source repository carries no LICENSE
+  file, so licensing is treated as MIT per archive curation policy for
+  unlicensed participant material.

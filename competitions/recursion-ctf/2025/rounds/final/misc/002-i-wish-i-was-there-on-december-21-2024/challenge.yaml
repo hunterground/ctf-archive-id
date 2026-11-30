@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: recursion-ctf-2025-final-misc-002
+name: I wish I was there on December 21, 2024
+slug: 002-i-wish-i-was-there-on-december-21-2024
+original_name: I wish I was there on December 21, 2024
+competition_id: recursion-ctf
+edition_year: 2025
+division_id: null
+round_id: final
+category: misc
+original_category: Miscellaneous
+description: >-
+  Final-round misc/OSINT challenge. The player is given a photo
+  (IMG_3955.JPEG, an iPhone 15 Pro image) that embeds GPS EXIF data. The
+  player must geolocate the capture point from the coordinates and derive the
+  flag, which is expressed as what3words words for the location. The k1nomi
+  writeup lists it as 100 points.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+provenance:
+  archive_id: sandwithcheese-ctf-writeups-recursion-2025
+  source_type: git
+  repository: https://github.com/SandWithCheese/ctf-writeups
+  commit: 27e5a75cb919561873038162d2f387e05d1b6b09
+  original_path: RECURSION 2025/Miscellaneous/I wish I was there on December 21, 2024
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: >-
+    Re-published from the participant writeup archive
+    https://github.com/SandWithCheese/ctf-writeups
+  permission_reference: https://github.com/SandWithCheese/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: RECURSION | ctfs (insidious_hex writeup, I wish I was there on December 21, 2024)
+  url: https://k1nomi.gitbook.io/ctfs/competitions/2025/recursion
+  type: writeup
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - RECURSION 2025
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/RECURSION%202025
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: >-
+  Recorded from the SandWithCheese/ctf-writeups participant tree, a secondary
+  source; no organizer-published challenge set was found. The distribution is
+  the single photo, IMG_3955.JPEG, which carries Exif GPS data from an Apple
+  iPhone 15 Pro (software 18.3, datetime 2025-02-01 14:18:08). Round and points
+  (100) are taken from the k1nomi writeup, which lists the challenge in the
+  final stage and describes the solve as geolocation / what3words. Category per
+  the source's "Miscellaneous" directory label. The source repository carries
+  no LICENSE file, so licensing is treated as MIT per archive curation policy
+  for unlicensed participant material.

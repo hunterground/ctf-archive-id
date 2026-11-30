@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: recursion-ctf-2025-warmup-web-002
+name: Pablu inGjection
+slug: 002-pablu-ingjection
+original_name: Pablu inGjection
+competition_id: recursion-ctf
+edition_year: 2025
+division_id: null
+round_id: warmup
+category: web
+original_category: Web Exploitation
+description: >-
+  Warm-up web challenge. A black-box login page is vulnerable to PostgreSQL
+  error-based SQL injection: the player enumerates the schema (table
+  pabluflags, column pgflag) via cast-to-int errors and reads the flag. No
+  source code or attachment was distributed.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+provenance:
+  archive_id: sandwithcheese-ctf-writeups-recursion-2025
+  source_type: git
+  repository: https://github.com/SandWithCheese/ctf-writeups
+  commit: 27e5a75cb919561873038162d2f387e05d1b6b09
+  original_path: RECURSION 2025/Web Exploitation/Pablu inGjection
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions:
+  - path: original/
+    reason: >-
+      No distribution file was archived. This is a black-box challenge; the
+      source tree held only the participant's flag.py exploit script, which is a
+      solver and is preserved under solvers/.
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: >-
+    Re-published from the participant writeup archive
+    https://github.com/SandWithCheese/ctf-writeups
+  permission_reference: https://github.com/SandWithCheese/ctf-writeups
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: RECURSION 1.0 | rootkids (Pablu inGjection writeup)
+  url: https://cysec.ardhptr21.space/ctf/national/2025/recursion-1.0
+  type: writeup
+  accessed: '2026-11-28'
+- title: SandWithCheese/ctf-writeups - RECURSION 2025
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/RECURSION%202025
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: >-
+  Recorded from the SandWithCheese/ctf-writeups participant tree, a secondary
+  source; no organizer-published challenge set was found. This is a black-box
+  challenge with no distributed files. The participant's flag.py is a solver
+  script and is preserved under solvers/ rather than as distribution, per
+  archive policy. Category per the source's "Web Exploitation" directory label.
+  The source repository carries no LICENSE file, so licensing is treated as MIT
+  per archive curation policy for unlicensed participant material. Round
+  assignment (warmup) follows the rootkids writeup, which places this challenge
+  in the qualification ("penyisihan/quals") stage.

@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: recursion-ctf-2025-warmup-pwn-001
+name: When Yh
+slug: 001-when-yh
+original_name: When Yh
+competition_id: recursion-ctf
+edition_year: 2025
+division_id: null
+round_id: warmup
+category: pwn
+original_category: Binary Exploitation
+description: >-
+  Warm-up pwn challenge. The service asks for a name (echoed via a format
+  string used as a key) and an age, then returns a predicted age. The player
+  leaks the stack canary and a libc address through format-string reads, then
+  triggers a buffer overflow to ret2libc (pop rdi; ret, /bin/sh, system). The
+  Dockerfile exposes the binary on port 1337 via socat.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+provenance:
+  archive_id: sandwithcheese-ctf-writeups-recursion-2025
+  source_type: git
+  repository: https://github.com/SandWithCheese/ctf-writeups
+  commit: 27e5a75cb919561873038162d2f387e05d1b6b09
+  original_path: RECURSION 2025/Binary Exploitation/When Yh
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: >-
+    Re-published from the participant writeup archive
+    https://github.com/SandWithCheese/ctf-writeups
+  permission_reference: https://github.com/SandWithCheese/ctf-writeups
+environment:
+  type: docker
+  services:
+  - pwn.4.whenyh
+  requirements: []
+references:
+- title: SandWithCheese/ctf-writeups - RECURSION 2025
+  url: https://github.com/SandWithCheese/ctf-writeups/tree/27e5a75cb919561873038162d2f387e05d1b6b09/RECURSION%202025
+  type: writeup
+  accessed: '2026-11-28'
+verification: unverified
+notes: >-
+  Recorded from the SandWithCheese/ctf-writeups participant tree, a secondary
+  source; no organizer-published challenge set was found. The distribution is
+  the Dockerfile, docker-compose.yml, and the src/ binary, libc, loader, and
+  flag.txt. src/flag.txt holds a placeholder value
+  (RECURSION{fake_flag_for_testing}), not the real flag, as the distribution's
+  test flag. The participant's flag.py is a solver script (format-string
+  canary/libc leak plus ret2libc) and is preserved under solvers/ rather than
+  as distribution. The docker-compose service name pwn.4.whenyh indicates this
+  was the fourth pwn challenge of its round. The source repository carries no
+  LICENSE file, so licensing is treated as MIT per archive curation policy for
+  unlicensed participant material. Round assignment (warmup) is a best guess;
+  no writeup that independently places this challenge in a round was found.

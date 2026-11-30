@@ -1,0 +1,45 @@
+schema_version: '1.0'
+id: final
+competition_id: recursion-ctf
+edition_year: 2025
+division_id: null
+
+name: Final
+original_name: Final
+
+sequence: 2
+
+# Stage. Allowed values: qualification, preliminary, semifinal, final,
+# warmup, practice, other.
+type: final
+
+# Delivery. Allowed values: online, onsite, hybrid, unknown, or null.
+delivery: online
+
+description: >-
+  Final-stage Capture the Flag round of RECURSION 1.0. Participant writeups
+  agree this stage held the final-round challenges (e.g. Small House and
+  I wish I was there on December 21, 2024 per the insidious_hex/k1nomi writeup).
+
+dates:
+  start: null
+  end: '2025-04-13'
+
+statistics:
+  challenge_count: 2
+  participant_count: null
+
+references:
+- title: RECURSION | ctfs (insidious_hex writeup)
+  url: https://k1nomi.gitbook.io/ctfs/competitions/2025/recursion
+  type: writeup
+  accessed: '2026-11-28'
+
+verification: needs_scope_review
+notes: >-
+  Challenge count reflects only the two challenges imported from the
+  SandWithCheese/ctf-writeups participant tree in this pass. The full final stage
+  had more challenges (for example Zarrar Cipher, paBlue Team, and Mission
+  Difference per the k1nomi writeup), but no distribution files were located for
+  them and they are not imported. The final-round date follows the edition
+  record's main-event date of 13 April 2025.
