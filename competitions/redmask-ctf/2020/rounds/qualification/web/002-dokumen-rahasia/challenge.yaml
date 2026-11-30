@@ -1,0 +1,149 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-web-002
+name: "Dokumen Rahasia"
+slug: 002-dokumen-rahasia
+original_name: "Dokumen Rahasia"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: web
+original_category: Web
+description: >-
+  "Saya sedang membuat aplikasi untuk menyimpan dokumen rahasia, coba tolong
+  dicek keamanannya :)" A web challenge combining SQL injection and local file
+  inclusion to write and read a shell through the restricted .secret path.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Web/Dokumen-Rahasia"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.MD"
+    algorithm: sha256
+    value: b289d9eab2b7b066823f347ccaa2fbfa16417132a185734a480f1c39df785e29
+  - path: "peserta/dokumen-rahasia.zip"
+    algorithm: sha256
+    value: bea794327ef1400a0bdc157ab23afb3501fe9709d70e878d62f759020a4cc16d
+  - path: "server/Dockerfile.app"
+    algorithm: sha256
+    value: c8b8f0e326300f05e377ca90dc57871a7986089bb2497dbc79e6f1bee46f6941
+  - path: "server/Dockerfile.db"
+    algorithm: sha256
+    value: 67deee1101fac88ac9af029cd7cb22d8f10dc7f62db9695722d3e6299790f4f3
+  - path: "server/app/action/logout.php"
+    algorithm: sha256
+    value: 142fe87cfd09e0d58041cdaf428636bf451eb37e594b7142d2a096977c503db3
+  - path: "server/app/action/post_login.php"
+    algorithm: sha256
+    value: 576ee9d8c94b2d707fb4f8364391ade345adc8862c64f3ba808734e5d388825f
+  - path: "server/app/action/post_register.php"
+    algorithm: sha256
+    value: bc095fab5227ff0e3e46f062cd814f967eae5ac7d15d962a4ea5c6c18741d98f
+  - path: "server/app/action/view_home.php"
+    algorithm: sha256
+    value: 690ce3c63264a93f6b759e5a2e1735c9bea15b79cefe9e2eda0bdf6ba32c193e
+  - path: "server/app/action/view_login.php"
+    algorithm: sha256
+    value: 346e147fe5e9096cc17522cc2cdc8d84ad6b6ccd23a194a017c28caf8af86442
+  - path: "server/app/action/view_register.php"
+    algorithm: sha256
+    value: a0e5a5d96e32b7eda551ea9f7549b6d6de9e44f59a07ef1011e9ea2760291d1f
+  - path: "server/app/bootstrap/config.php"
+    algorithm: sha256
+    value: 79dcf33dc265fbce616ab657eef7e8127408b3e82d17660c57f8f348b90356ec
+  - path: "server/app/bootstrap/helper.php"
+    algorithm: sha256
+    value: 144041ff6ae76e52fb0dfa86ac669b5b914c9e0a8bfd81b3dbecf180775f244b
+  - path: "server/app/bootstrap/middleware.php"
+    algorithm: sha256
+    value: ff168a291c5403233162b643631c40d085b270b3ce93fd43913b015315733897
+  - path: "server/app/public/.htaccess"
+    algorithm: sha256
+    value: 65a1f225d4326feec80267048ba2a5e1c7b09744d63f36f136f3a6a7f34b70ba
+  - path: "server/app/public/dokumen_rahasia.secret"
+    algorithm: sha256
+    value: 095c897513cf5ee7c65e8e22097a65ec383c73f59003dd0ac9bab68054ebbda4
+  - path: "server/app/public/index.php"
+    algorithm: sha256
+    value: 7ecace993ad0cda19a1a5e5081bab61631234351f02301aedd93a6337561abaa
+  - path: "server/app/public/secret.php"
+    algorithm: sha256
+    value: 5014de6a18dd2429071159c4fe38e24ebd5aabc22e956e3403d89594db047fde
+  - path: "server/app/view/404.php"
+    algorithm: sha256
+    value: 126d10ba992aea39586aaa869510a0ae20ae0cef4afcaddbc1d7333f39842b5d
+  - path: "server/app/view/base.php"
+    algorithm: sha256
+    value: fabf261efd2f97457d7daea4f055adac6e3bdab18ac0f3bf88cbe48db114c22b
+  - path: "server/app/view/home.php"
+    algorithm: sha256
+    value: bfac77e013cc1edcf568574c4e51936123aa37fd0f1d7f6aa40e56b86a604d7a
+  - path: "server/app/view/layouts/footer.php"
+    algorithm: sha256
+    value: 401a3e795976b19fdcecf3ad1bd839885b8dd0d6f2f94395b985cff58c3cc75f
+  - path: "server/app/view/layouts/header.php"
+    algorithm: sha256
+    value: d5e642981ee55a39ab8738f64428eb96b60f8b13152777edc45197107efeb973
+  - path: "server/app/view/login.php"
+    algorithm: sha256
+    value: 95972cf605593bf132bd38ae944a682862539f9dc5ca147fbd4442f0e9e83764
+  - path: "server/app/view/register.php"
+    algorithm: sha256
+    value: ef262a9a206a675bbbadc5b2b3ad8b5ad6e05ea11bd3d0986651b85cb563d3a3
+  - path: "server/build.sh"
+    algorithm: sha256
+    value: 3fe0c8dcb321a3a0eff3a4e306532f244598c00901d0511904c878b724b3c157
+  - path: "server/deploy.sh"
+    algorithm: sha256
+    value: c8257641810b0c3a882153a26bff30903c57d87a845c2cb682e34a36d6915e85
+  - path: "server/docker-compose.yml"
+    algorithm: sha256
+    value: 6e7696095b1d7e04b4a53d6ba1cacb61984bbe6bcfb6e86f153a68fd6bb12eff
+  - path: "server/my.cnf"
+    algorithm: sha256
+    value: 20efb2be459cd8c9f0099151ab279d95d60de2dddef680c371ce3395d5e31367
+  - path: "server/schema.sql"
+    algorithm: sha256
+    value: f75c23029397569e2dc26acb61c5c923e228b5fabe3409af1349b57194beae81
+  - path: "server/vhost.conf"
+    algorithm: sha256
+    value: bad98f0b367deb9ae48c9b00da2708fee6d7fde9b9b3666b932d03d5b8b7d6b1
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. No
+  solver/ directory was published for this challenge.

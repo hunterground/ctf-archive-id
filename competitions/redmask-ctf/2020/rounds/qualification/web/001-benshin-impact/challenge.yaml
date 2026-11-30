@@ -1,0 +1,135 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-web-001
+name: "Benshin Impact"
+slug: 001-benshin-impact
+original_name: "Benshin Impact"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: web
+original_category: Web
+description: >-
+  "P, adu luck bos! Gacha lucknut terus?" A web challenge about a gacha game;
+  exploitation involves RCE through the cookie uid and abusing a leaked
+  Firebase configuration to read a 6-star item (the flag) from Firestore.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Web/Benshin-Impact"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.MD"
+    algorithm: sha256
+    value: 57e955eadb5ef2bc3dc4442dac3abbfba3b23d67e44554da4caf57ace4a691c0
+  - path: "server/Dockerfile"
+    algorithm: sha256
+    value: d9dc958cc9b3e92bc3cca92b456ab4cb95a33d7a296168857068154a63b66dce
+  - path: "server/app/.gitignore"
+    algorithm: sha256
+    value: 20dd50bc75a8260b8af8b3005209fab94f4026830399f9a7d9c51f318bf800ea
+  - path: "server/app/firebase-config.js"
+    algorithm: sha256
+    value: 0503ccb53ba539d12807571470d7278977c4236322f9011f84e0951b49792736
+  - path: "server/app/index.js"
+    algorithm: sha256
+    value: 54db581a02b57cec92879d3e8379128a723858323995860f361c79220304c92e
+  - path: "server/app/package-lock.json"
+    algorithm: sha256
+    value: a4e5b4f9cf74fd9c6c4c832fc50fa114e5d8db55a23c611ef5c016e66337be37
+  - path: "server/app/package.json"
+    algorithm: sha256
+    value: bda967317f6245a0ba3473a0c7050724c37423777d176f7cb366cab3a08e0849
+  - path: "server/app/public/Beidou.png"
+    algorithm: sha256
+    value: a64454b4e911529d024e7fedbfe80a7eaee1415a8b88366f55cb6b94b02d7723
+  - path: "server/app/public/Chongyun.png"
+    algorithm: sha256
+    value: 773778daa8298d3f883993cf5ece6b113f8578ddd91a09db00ac9a68f834c5fb
+  - path: "server/app/public/Keqing.png"
+    algorithm: sha256
+    value: 1628012598036e3f08377f527b1e81940119b9d0c56013055f3a3335d0af9e2e
+  - path: "server/app/public/Mona.png"
+    algorithm: sha256
+    value: c2f177fdf08279894482b17015a4f6c4440bc021ef739f13025514ea3ec2480a
+  - path: "server/app/public/Ningguang.png"
+    algorithm: sha256
+    value: 092da6c7a7ccf85b46344264cd3a9e4e6a93efe5d71f62b9938cd1abe2a152cd
+  - path: "server/app/public/Qiqi.png"
+    algorithm: sha256
+    value: 6e4dd37d9252e3867f0aa93c3b55f6700a8a5b7e1ffd4269c712a206265cb695
+  - path: "server/app/public/Sword.png"
+    algorithm: sha256
+    value: 3b628ad228557ee476d43f8a3936c305355f0a8d069f81265898d9410d6aa201
+  - path: "server/app/public/Xinyan.png"
+    algorithm: sha256
+    value: ceba71d7c5ea5414d4a4c4b49c2d05c417e5db5e1bcd6a2f3f1ca151a3536e69
+  - path: "server/app/public/Zhongli.png"
+    algorithm: sha256
+    value: 76000de86b93285d8a079b0665d0c9dad6aca345b38262ea36bf617c71973b79
+  - path: "server/app/public/chara-banner.png"
+    algorithm: sha256
+    value: 63a7f5cbf5d70eb96151a79796bd0eb536b4ba9b8db8fa2bab5f0c30a0142446
+  - path: "server/app/public/logo.png"
+    algorithm: sha256
+    value: ad3eac5c5bf8f3ccee96d86b753593cc4012baffd28ce5e1bb1e80bf9f238617
+  - path: "server/app/public/script.js"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "server/app/public/std-banner.png"
+    algorithm: sha256
+    value: fff9b7e0649bfc976521a717aa6276acb613782b35884881eb3f35218f7384b0
+  - path: "server/app/views/index.ejs"
+    algorithm: sha256
+    value: 588a0b144ffb6f1c2130d3e6312e30aaa898057e2c910496dc208bd41cef6285
+  - path: "server/app/views/result.ejs"
+    algorithm: sha256
+    value: 1bf3dff7dec5bfe2d98ce2beef8e013a5da9940eef1371ec53dca16bea117ed8
+  - path: "server/build.sh"
+    algorithm: sha256
+    value: 5f4bce3075398450cd61211bcc750592b7eee670a7dd86bf3c5b1796fc07e0ef
+  - path: "server/deploy.sh"
+    algorithm: sha256
+    value: 459b5ca1bc297d0ecc6869e949b0d45e92a6c5e51500dc94797af39ecf08a4aa
+  - path: "server/docker-compose.yml"
+    algorithm: sha256
+    value: 044d58b574eefc5bab1f9c843b5519d7c5a4ae8820bd9006a0cbc74e1ad5d3db
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. No
+  solver/ directory was published for this challenge (the README marks the
+  solver "coming soon").

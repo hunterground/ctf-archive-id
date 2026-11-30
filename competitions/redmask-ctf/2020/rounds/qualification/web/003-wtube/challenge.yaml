@@ -1,0 +1,395 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-web-003
+name: "WTube"
+slug: 003-wtube
+original_name: "WTube"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: web
+original_category: Web
+description: >-
+  "Mau nonton video dibayar dollar? ayo gabung ke WTube!" A web challenge about
+  abusing an email-alias (+) registration flaw to create many accounts and
+  collect an invite-based reward.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Web/WTube"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.md"
+    algorithm: sha256
+    value: 87201a87d6cea71561151a9e797963be223e7bd01db2f14dec24a5dfa261cebb
+  - path: "server/Dockerfile.app"
+    algorithm: sha256
+    value: 1aed45ac77bded1825f57b5c41722cd00bf4a34b406f9de2045e35981897f552
+  - path: "server/Dockerfile.nginx"
+    algorithm: sha256
+    value: f404f30accae2f6c9a299cf62eb66281eb349dd57e65c8f249ec3423098e34b8
+  - path: "server/app/.editorconfig"
+    algorithm: sha256
+    value: b40ae0b2e23575c6b76185054fcfffb86d2c899c0cd4fc0463993934707858f1
+  - path: "server/app/.env.example"
+    algorithm: sha256
+    value: fc48c4cb3ee9df5e6b218b40e22b3f9925b067ddc20f1540e42ea6fd153f7db4
+  - path: "server/app/.gitattributes"
+    algorithm: sha256
+    value: a1f63d54091c3d00c4b71da572d36a370be9651939b2a60877d05ca46902e54e
+  - path: "server/app/.gitignore"
+    algorithm: sha256
+    value: 41854c23aca4a6a8575e76adabb057298ad6baf52c4094361c7dd32cfe4cfb94
+  - path: "server/app/.styleci.yml"
+    algorithm: sha256
+    value: 7605809a882d98329eda8571a93a001138d2febcb9b8da23117d9357ad18fb8e
+  - path: "server/app/README.md"
+    algorithm: sha256
+    value: ff891229c500c90af42cc07782fb17298c64c6fd5e6aefc53c4ffd48e5dee01b
+  - path: "server/app/app/Console/Kernel.php"
+    algorithm: sha256
+    value: ea31d7a9edd57ea2ef709a8e758742877d6b2691c61135b5266a751b7be92223
+  - path: "server/app/app/Exceptions/Handler.php"
+    algorithm: sha256
+    value: f771131428330e85ec9ff1ae624fea919a3f459aefe66ef0faeecb08c6ee8897
+  - path: "server/app/app/Http/Controllers/Auth/ConfirmPasswordController.php"
+    algorithm: sha256
+    value: 26c6fd9c78ccb6a6ae1cf825132b0125ed2d4ce4453278a886518b3a5e9ea48d
+  - path: "server/app/app/Http/Controllers/Auth/ForgotPasswordController.php"
+    algorithm: sha256
+    value: 69c2a109ef0802b93693b1f7318144d7bfcd871e0dad6e011eb374211c5da53f
+  - path: "server/app/app/Http/Controllers/Auth/LoginController.php"
+    algorithm: sha256
+    value: da51667718982ed11dbcecf659daf77feb1d126a93532adb9fa2adcd54917be6
+  - path: "server/app/app/Http/Controllers/Auth/RegisterController.php"
+    algorithm: sha256
+    value: 35490eab6144fc80d0c8a5c13105ab87e7df470e3b4a48495f4830ec44b99c71
+  - path: "server/app/app/Http/Controllers/Auth/ResetPasswordController.php"
+    algorithm: sha256
+    value: 88eae676ff5dbdb919c1f427ab5fa778729be30137a24b793eda738187703b6c
+  - path: "server/app/app/Http/Controllers/Auth/VerificationController.php"
+    algorithm: sha256
+    value: 8c06f52b1aa9467bb6d7cc2f1b1aad23b746da39a3a3191a7c72a0b506284ce3
+  - path: "server/app/app/Http/Controllers/Controller.php"
+    algorithm: sha256
+    value: 03b82a5051ca8dd75ed2833cf29cd1747358972471d24c36f74648aaf05b5e8f
+  - path: "server/app/app/Http/Controllers/HomeController.php"
+    algorithm: sha256
+    value: 12e5d5bb5cfc5f0659df5e781012c3ff2f0506df9b83b01b00225e2253b3dab1
+  - path: "server/app/app/Http/Kernel.php"
+    algorithm: sha256
+    value: b0a5643e440c166ab4e68cd922c29fd341a74c2f7c39645e42f94c19fa8fe241
+  - path: "server/app/app/Http/Middleware/Authenticate.php"
+    algorithm: sha256
+    value: 2c0be9f631263bbae2d83531cbb0f2068aaa0c53a000d5cc2605bf291d7dafc1
+  - path: "server/app/app/Http/Middleware/EncryptCookies.php"
+    algorithm: sha256
+    value: c56acc91a253cc0a078e41e9a093585001c88bac441613582cacaceb063f7731
+  - path: "server/app/app/Http/Middleware/PreventRequestsDuringMaintenance.php"
+    algorithm: sha256
+    value: f592168fa67bc3eb58fad1fa03c6703c4ab276b78414caf5bb459cd22ba8fd71
+  - path: "server/app/app/Http/Middleware/RedirectIfAuthenticated.php"
+    algorithm: sha256
+    value: e06dba20388f37caa0a943226a9c9da429368ed294096dc4a3407456c4e705da
+  - path: "server/app/app/Http/Middleware/TrimStrings.php"
+    algorithm: sha256
+    value: 03b958f4ee40f3bbde9217c15d07efc6b287ef722d34f4cbab54ffa0b42bc9d2
+  - path: "server/app/app/Http/Middleware/TrustHosts.php"
+    algorithm: sha256
+    value: 99458e7167ed710e0ac8d450a496e3c12d5a3f66b5586d0da04a4ad86720c4fe
+  - path: "server/app/app/Http/Middleware/TrustProxies.php"
+    algorithm: sha256
+    value: 360684b583b67681b9c6e506043285a28fe7240c1b355150d61066ff7860a852
+  - path: "server/app/app/Http/Middleware/VerifyCsrfToken.php"
+    algorithm: sha256
+    value: 5582b6ed9fce97124959649b95e178c5281b7cafc84c47a629c5bd02c08656a0
+  - path: "server/app/app/Models/User.php"
+    algorithm: sha256
+    value: 3ccb5d70a993bde138564ce5b71cc170d0a804216557ce42a046898d52256f5c
+  - path: "server/app/app/Providers/AppServiceProvider.php"
+    algorithm: sha256
+    value: dffa80c47fe659e342e09531287854f0a23a8815300c45035eee2cb3af1d1483
+  - path: "server/app/app/Providers/AuthServiceProvider.php"
+    algorithm: sha256
+    value: d00ef395912efed0a57477fe260f449e1f70ada6939522d2ce35fb52a9ad1a9a
+  - path: "server/app/app/Providers/BroadcastServiceProvider.php"
+    algorithm: sha256
+    value: 6dade8c1ce5b4f91204e5c56f821f658f3e24d3d5bbae1a625c6914995ad81d2
+  - path: "server/app/app/Providers/EventServiceProvider.php"
+    algorithm: sha256
+    value: 1fbce80ab5be9aac24e88b2cbc9e6c23459e20f5592c55100c20db24ab729771
+  - path: "server/app/app/Providers/RouteServiceProvider.php"
+    algorithm: sha256
+    value: 26bae085dbd2a51ae2006a363e8ca831861aeadde70fec22968df0b74e510cf2
+  - path: "server/app/artisan"
+    algorithm: sha256
+    value: 4459ef6c40673495532d04eae68ecb3fecfb8768f7a013f7119e4016d1bdfa8e
+  - path: "server/app/bootstrap/app.php"
+    algorithm: sha256
+    value: e346d041676171a900406bba87f0658b6d3aebef79bed7e7081213e7ac3c7951
+  - path: "server/app/bootstrap/cache/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/composer.json"
+    algorithm: sha256
+    value: 534bbfca4f4fc0d32a06be8726f93ffdebfa620edcda1601631c411c663793ad
+  - path: "server/app/composer.lock"
+    algorithm: sha256
+    value: 1813e8015b94addf07ba7626226c21b2331fc13418ff171808c012d8d4a0d2f0
+  - path: "server/app/config/app.php"
+    algorithm: sha256
+    value: e669ebcc618f8d35ed275316aa859898663019abdda748ff34d16b50a05ea1e1
+  - path: "server/app/config/auth.php"
+    algorithm: sha256
+    value: eab52e7c79f3c62edf10c51ca5d1be7d72fd5cde519378e34bbcd96707fb3e56
+  - path: "server/app/config/broadcasting.php"
+    algorithm: sha256
+    value: 2fff2b8d5bc41523e6dd90e3539d23160fb23f899930230b1e9b438dabdf98a8
+  - path: "server/app/config/cache.php"
+    algorithm: sha256
+    value: 703a103066bdeb385aa928478d2ef1d1d0f41916d714e8023c222d2e869c1d72
+  - path: "server/app/config/cors.php"
+    algorithm: sha256
+    value: 7a1b9af42b73b20126219eca484ea7eb02c25a5d179eab1ac00251779d808c49
+  - path: "server/app/config/database.php"
+    algorithm: sha256
+    value: df1e85513075c64bb3e49336626047f7abdbcfeba673e61a773cb30cf0a7dc41
+  - path: "server/app/config/filesystems.php"
+    algorithm: sha256
+    value: 47eaf2c589f22efb6a66d2fd4fa96d1212f26db7ca292e435565bf72e3ca6e2c
+  - path: "server/app/config/hashing.php"
+    algorithm: sha256
+    value: 2d30577cc7b8d4cd24a4ac416f2d0a6e5fd0296c05ab04dc581a7d3b6c6e890a
+  - path: "server/app/config/logging.php"
+    algorithm: sha256
+    value: 0c0de6361441e00681964c1476b7f0893c13d55a00374af478f89e72fea8ab74
+  - path: "server/app/config/mail.php"
+    algorithm: sha256
+    value: 51f3978e119b998764e37fac02d107733fa0b080c9a4672be112814551852cbc
+  - path: "server/app/config/queue.php"
+    algorithm: sha256
+    value: 6547c83cd4cd27e19a88e016e7689a2c908876b51d0c948449ae048ea60ddd39
+  - path: "server/app/config/services.php"
+    algorithm: sha256
+    value: cd131fd8498f08fdce5b9f57675736a4b47708335bb71c3a3d990a815f68fa6e
+  - path: "server/app/config/session.php"
+    algorithm: sha256
+    value: eb8b7c294e078a424aa8d3267ef50b05c58b3d02816a1925b9856331e0c345b6
+  - path: "server/app/config/view.php"
+    algorithm: sha256
+    value: 31296429fea0b7bc8392bdf63c5a664524c84634cdcd8d54c51d73d762c4b2ef
+  - path: "server/app/database/.gitignore"
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: "server/app/database/database.sqlite"
+    algorithm: sha256
+    value: 01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b
+  - path: "server/app/database/factories/UserFactory.php"
+    algorithm: sha256
+    value: ec69f324a0c78709d0076cf2e4f0edb3c2c50df7eab9fa61eae10d0ce23295a8
+  - path: "server/app/database/migrations/2014_10_12_000000_create_users_table.php"
+    algorithm: sha256
+    value: 9d681493a545e900c39abdb5e3c0b4362c71e73954094b1fd41c056cbd163662
+  - path: "server/app/database/migrations/2014_10_12_100000_create_password_resets_table.php"
+    algorithm: sha256
+    value: 4523ad86b515b1d37c4e182e12973247b793e50511f1065d8ef9d57fac71c45d
+  - path: "server/app/database/migrations/2019_08_19_000000_create_failed_jobs_table.php"
+    algorithm: sha256
+    value: b7ff81d0a2324199c07ef4141748a839a73b04b01bfe6d32bda6635987136fae
+  - path: "server/app/database/seeders/DatabaseSeeder.php"
+    algorithm: sha256
+    value: e89abb5d4f787ba80be2bd214c107a5c3fc3de0939b0cdc82976054162651178
+  - path: "server/app/package-lock.json"
+    algorithm: sha256
+    value: ebb9105740d488d207d06a70fbd2747f1b242131d16fc343e4f93d3b426a9244
+  - path: "server/app/package.json"
+    algorithm: sha256
+    value: 03e0c55cb411f9aae2d34bce071f32114e95507a0d44895787c06bb25ae4a9d8
+  - path: "server/app/phpunit.xml"
+    algorithm: sha256
+    value: 84d5386b5bac80dfa6a50273b6d86cbebd0864a25e88edc346b1c3114b2c9582
+  - path: "server/app/public/.htaccess"
+    algorithm: sha256
+    value: 42493ebc7bad9b95a90363cae9d46ca9934f2d5b4177088d7a08371d5a2623c7
+  - path: "server/app/public/css/app.css"
+    algorithm: sha256
+    value: 7ce8421df43f30e6736ab361ea90b94542dde7ff9a2f9c543c26c43ca0820d71
+  - path: "server/app/public/favicon.ico"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "server/app/public/index.php"
+    algorithm: sha256
+    value: 46d4718982705d3b7329370bb78bc653a52e60231e5f78bc41c88c2358481244
+  - path: "server/app/public/js/app.js"
+    algorithm: sha256
+    value: 4dbcc6599b8edb6115e019b1f33321091bfb94c2109badd57ca39fe0fa14e8d1
+  - path: "server/app/public/mix-manifest.json"
+    algorithm: sha256
+    value: d61490763bc5c25bbbea0bf900c157e62ce373b9d23ff7e7a4787cf073e380f3
+  - path: "server/app/public/robots.txt"
+    algorithm: sha256
+    value: e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f
+  - path: "server/app/public/web.config"
+    algorithm: sha256
+    value: 106244919e9b1fdd2027bf26de197638b2a38e0ba0ad7904cf681ff13aad3310
+  - path: "server/app/resources/css/app.css"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  - path: "server/app/resources/js/app.js"
+    algorithm: sha256
+    value: ef098c34ce5c06128d48c4320a356a42d8b1dcb412fef9ce243e875b7d11ae74
+  - path: "server/app/resources/js/bootstrap.js"
+    algorithm: sha256
+    value: ade4664d8b6b2941a3d23a25a3ad13e5706701e46a3a62d487ec36b57b0e0967
+  - path: "server/app/resources/lang/en/auth.php"
+    algorithm: sha256
+    value: 029823d4e0f2a8cce3b9ccb90e3eacdb4c9f28947ba59a5525bd39c14c869716
+  - path: "server/app/resources/lang/en/pagination.php"
+    algorithm: sha256
+    value: 5c9bed6d2c965666d0c8b9f17f93f87cbfc7a240ead19b3b061764e8238e219f
+  - path: "server/app/resources/lang/en/passwords.php"
+    algorithm: sha256
+    value: 1033d4d34a49e17610dee7a13e14d13525472a96396a96c07d3870f337e10498
+  - path: "server/app/resources/lang/en/validation.php"
+    algorithm: sha256
+    value: 13f53484f93d76fd2e6bc490c1677118ef3a3dca6007a89b8344b212c6656fd9
+  - path: "server/app/resources/sass/_variables.scss"
+    algorithm: sha256
+    value: 1376c3ae4e971abe68232d2ff5d852004c7a4547271fa9aedbc2a42efb7014cb
+  - path: "server/app/resources/sass/app.scss"
+    algorithm: sha256
+    value: fe24c33bbf2f1a7c624b9d6c4853f16990ce10ae52f4c094484f5be96ce33517
+  - path: "server/app/resources/views/auth/login.blade.php"
+    algorithm: sha256
+    value: 3769d974996306d111b0832bbfc75928eab556ed4c919614dc6d3ff1645ac21a
+  - path: "server/app/resources/views/auth/passwords/confirm.blade.php"
+    algorithm: sha256
+    value: 942b86442228be49f35b9fe5447db5d93bcaa2bdcb5bd7fcbf4136bd066a359d
+  - path: "server/app/resources/views/auth/passwords/email.blade.php"
+    algorithm: sha256
+    value: c18fea494a555aed31869be884ae6ab5ff7e23f7ec5579bf3ce00075e39269c6
+  - path: "server/app/resources/views/auth/passwords/reset.blade.php"
+    algorithm: sha256
+    value: 09e834246976c2cd6279f51b0694fe34a4608150fcec728d74c61be719ebe1b0
+  - path: "server/app/resources/views/auth/register.blade.php"
+    algorithm: sha256
+    value: 85f6877edd4aa98301035d76b16dd35738b679e6a898d712f18d96155cb682c6
+  - path: "server/app/resources/views/auth/verify.blade.php"
+    algorithm: sha256
+    value: 7bf2c35e3daed485e87b48262e948f91347ea2897f7b7a79945bbabb57d570c1
+  - path: "server/app/resources/views/home.blade.php"
+    algorithm: sha256
+    value: 79d72713f9bf9257eda08ef919be1c15a8a412b95ee31eeeda3b93b9e4a37d64
+  - path: "server/app/resources/views/layouts/app.blade.php"
+    algorithm: sha256
+    value: 54cc5f7a03249ef8fcf018468e4a21ee93de4db1e823fca7f11f877ac6e24f84
+  - path: "server/app/resources/views/welcome.blade.php"
+    algorithm: sha256
+    value: 25a0db6fb5a5e3f987a63cf11b267ddb627a10a464d104255208ce96ef48bcb2
+  - path: "server/app/routes/api.php"
+    algorithm: sha256
+    value: 84b312d39b3b07994238867ddc15fdd1e7e108832f21b1a24ec6a1795eca3420
+  - path: "server/app/routes/channels.php"
+    algorithm: sha256
+    value: 5c776998675a7c7d3303b3cd0517e314755cd9d582c17b18238c3686b17d76ac
+  - path: "server/app/routes/console.php"
+    algorithm: sha256
+    value: 69ec50e361f429e7ffaf95011f9e3cab75481ad753405755580e8e89b1518b20
+  - path: "server/app/routes/web.php"
+    algorithm: sha256
+    value: e3bdedf14a61a5ac503c0fd1dca1ab7f8ec5434af0f4f13a4cde1ad
+  - path: "server/app/server.php"
+    algorithm: sha256
+    value: aa747cd76a2fd775289a51528d4356f816d3bf594494da626816b5cb80eaf365
+  - path: "server/app/storage/app/.gitignore"
+    algorithm: sha256
+    value: 854903e02936ef3c773a96e83c67b3dfe14d5bea3d4d2224adbfc596976c6994
+  - path: "server/app/storage/app/public/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/storage/framework/.gitignore"
+    algorithm: sha256
+    value: 2d452d65596636197757afa17df52331c84da7bb74ee0f3462fd5be4eb6afdc6
+  - path: "server/app/storage/framework/cache/.gitignore"
+    algorithm: sha256
+    value: 32f79194633ddb34f013c6ee8819d112104ff822357adf308ec385b46a7f42f6
+  - path: "server/app/storage/framework/cache/data/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/storage/framework/sessions/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/storage/framework/testing/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/storage/framework/views/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/storage/logs/.gitignore"
+    algorithm: sha256
+    value: 240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d
+  - path: "server/app/tests/CreatesApplication.php"
+    algorithm: sha256
+    value: 63e92d10f62118215f6a4ee20036e86a26d6867175365429e65de33d0c60ba21
+  - path: "server/app/tests/Feature/ExampleTest.php"
+    algorithm: sha256
+    value: 7cbba5cfd7fa4687beab6231739c949f1f8a6f3fa86edda2e51ea85d6d672f23
+  - path: "server/app/tests/TestCase.php"
+    algorithm: sha256
+    value: fde47044bae82a492f646384cbc1e636b93c6bf0cea7047c3631e6a26736154d
+  - path: "server/app/tests/Unit/ExampleTest.php"
+    algorithm: sha256
+    value: d55f9763884ade5fb898042ef339c100fc74f79b50d5bb137d446ffb923c1a73
+  - path: "server/app/webpack.mix.js"
+    algorithm: sha256
+    value: b84da60d6533391c1cabf9053832bd70ef0c3fff8c75d6c41f123446172bb5c3
+  - path: "server/build.sh"
+    algorithm: sha256
+    value: 94cb3869ef9c0054505e6d62b26a292b91544b031873f4d318a91fdbee9e9466
+  - path: "server/deploy.sh"
+    algorithm: sha256
+    value: 7fc9a88f56e66162a39d4e0a3ed316cb130b44a97b3a424a123fc6d184ac5b74
+  - path: "server/docker-compose.yml"
+    algorithm: sha256
+    value: 87b57896eab861f9a76d725e1fe612c3f6d1b7ef825a1add6c7f68c5397a5530
+  - path: "server/nginx.conf.d"
+    algorithm: sha256
+    value: cdfdec7dc5f81cffc2aa5d00b4118de9c9abf6bb468c15e8746fabfa6d0721d3
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. No
+  solver/ directory was published for this challenge.

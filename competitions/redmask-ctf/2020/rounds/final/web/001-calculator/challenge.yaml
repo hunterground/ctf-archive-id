@@ -1,0 +1,96 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-final-web-001
+name: "Calculator"
+slug: 001-calculator
+original_name: "Calculator"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: final
+category: web
+original_category: Web
+description: >-
+  A web challenge whose description was left "Nanti nyusul" (coming later) by
+  the author. The distributed server, a PHP calculator, ships with a compiled
+  flag object and a solver exploit.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-final-challenges
+  source_type: git
+  repository: "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+  commit: "a57f51c7e08b8171b3638f953b7e60d95b3ac52c"
+  original_path: "Web/Calculator"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.MD"
+    algorithm: sha256
+    value: 749be26360b303a3859f31e90c6e4fb1b35e81c71aaff36af6592723b7a297ff
+  - path: "peserta/index.php"
+    algorithm: sha256
+    value: 9be0846429b4f32132eff0a5e17c4ba034b8ca3c460ab30f7309286e7b6e3ab8
+  - path: "server/Dockerfile"
+    algorithm: sha256
+    value: 8678f10816b7bc917344fe980db13e1006d222805a45af61f33888fd1d07bcc1
+  - path: "server/app/assets/genshinbg.jpg"
+    algorithm: sha256
+    value: 6c336495760be4533b5b34a6eccb940fd476f31440c58d52ae814d5cfb64e529
+  - path: "server/app/index.php"
+    algorithm: sha256
+    value: 9be0846429b4f32132eff0a5e17c4ba034b8ca3c460ab30f7309286e7b6e3ab8
+  - path: "server/cron"
+    algorithm: sha256
+    value: 4b895648f636057ec1a6609bf85f502b70ea7886715b9e377475894eb8a33756
+  - path: "server/docker-compose.yml"
+    algorithm: sha256
+    value: d825ed965fd709fdc40871e11335d7a6ef073001e0c6ac70df69646798e4b07d
+  - path: "server/entrypoint.sh"
+    algorithm: sha256
+    value: 14d76749da13291865bdde0e9b8e5607d40a6b19fff79e560b81051c021fbf52
+  - path: "server/flag.c"
+    algorithm: sha256
+    value: 337feb5a550fca9debe59a303223d10cc1007a62c998d51b791c8a30a4736c8f
+  - path: "server/flag.o"
+    algorithm: sha256
+    value: c2e410dff74b19929f09dcab658fbc0c4e943e311cf65dd6d5b94b970e5ada98
+  - path: "server/php.ini"
+    algorithm: sha256
+    value: 45b4ced24c1220bb670e1fc743402ee6705ecd63053dc4325d99de7cf002f06d
+  - path: "server/vhost.conf"
+    algorithm: sha256
+    value: e0e7e6242516976ddf3c96e126219ec429ff793c68fb95560e250625aaa576e0
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Final Challenges"
+  url: "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 final repository. The solver/
+  directory was moved from original/ to the solvers/ tree at the mirrored
+  challenge path.

@@ -1,0 +1,84 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-rev-002
+name: "Realest Chad"
+slug: 002-realest-chad
+original_name: "Realest Chad"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: rev
+original_category: Rev
+description: >-
+  "Real chad use real modes to get the flag." A 16-bit real-mode
+  reverse-engineering challenge against a provided kernel.bin (x86 boot
+  payload).
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Rev/realest_chad"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.md"
+    algorithm: sha256
+    value: 5b8755984a1caa2b985fe442dff697442b6a9504c8e95a31426777cfb7a7f161
+  - path: "peserta/kernel.bin"
+    algorithm: sha256
+    value: 594c7cd183869279f843a08ca11b604db38e036143610fcd4661ab18e0cc737e
+  - path: "src/.gitignore"
+    algorithm: sha256
+    value: 2c7911996dfd0b1718a6cb0476161db81b35a8c7c6aca9cef20475d50a7cc316
+  - path: "src/Makefile"
+    algorithm: sha256
+    value: c96472f0fc93958d874365a8083ad73db06f3ac932895019ac1c2ce6a05eb84e
+  - path: "src/booty.asm"
+    algorithm: sha256
+    value: 1fc901e3badbf12ffdf13faac08c3e9b1d8f71f2c090c122405fbfd1cff1bf8e
+  - path: "src/kmain.cpp"
+    algorithm: sha256
+    value: de58ba82007dfa494a0e9f352e7c543976d17d0fe1998082ab73f4eb25509935
+  - path: "src/linker.ld"
+    algorithm: sha256
+    value: 735823327e4577a0c4c9c5913b335afa1fd64d85ddb53109ee7578409839efda
+  - path: "src/vga.h"
+    algorithm: sha256
+    value: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. The
+  solver/ directory was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

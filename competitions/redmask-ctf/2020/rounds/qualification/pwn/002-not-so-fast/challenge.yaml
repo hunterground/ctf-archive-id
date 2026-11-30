@@ -1,0 +1,108 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-pwn-002
+name: "Not So Fast"
+slug: 002-not-so-fast
+original_name: "Not So Fast"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: pwn
+original_category: Pwn
+description: >-
+  "Can you pop up shell real quick?" A pwn challenge inspired by 0CTF Chromium
+  RCE but using QuickJS (2020-11-08 release) with two patches enabling
+  how2heap-like primitives and disabling the std/os modules.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Pwn/NotSoFast"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.md"
+    algorithm: sha256
+    value: e4b66d52a51c8d19e10910c96b01bba043a24ee9f013f666964b5c7bdfebec81
+  - path: "docker/Dockerfile"
+    algorithm: sha256
+    value: e132a393232c434e4489d5651cbf6b72d91db7235520d4f5fb94b6be4171d609
+  - path: "docker/flag.txt"
+    algorithm: sha256
+    value: 80ab8d4b19db6629550dedef2d0079fe7e47e29875fddda31193a24281aaac7e
+  - path: "docker/how2heap.patch"
+    algorithm: sha256
+    value: 0ffc8293bceced699d4f896ed2ace0af30445348cad2fb3044dac37522328cb7
+  - path: "docker/no-system-modules.patch"
+    algorithm: sha256
+    value: 4e98af78a62ea108e971fda9fc0348c58805cc7aef56ff470e26cfacb413553d
+  - path: "docker/quickjs"
+    algorithm: sha256
+    value: 60ad1f0b83a8fa91bf41425264b8425720e974595edbda691498277374d12b97
+  - path: "docker/run.sh"
+    algorithm: sha256
+    value: 9702b5b2abb81712037d276a4912aa3e126f2f0912a668919bc30b67c498db86
+  - path: "healthcheck.py"
+    algorithm: sha256
+    value: 26d237c548c4d5092031b92db6b9969c342c441558fac32442c5e682a29e50e6
+  - path: "peserta/Dockerfile"
+    algorithm: sha256
+    value: e132a393232c434e4489d5651cbf6b72d91db7235520d4f5fb94b6be4171d609
+  - path: "peserta/chall.zip"
+    algorithm: sha256
+    value: 05221c03c9a5475a057fea435a135fc53acd098ec27e0b1236364660ba9cb91f
+  - path: "peserta/flag.txt"
+    algorithm: sha256
+    value: ff29be293bbff590a736576f31970bf5e3ac2c6d34c24aaf3db806d454cd66d0
+  - path: "peserta/how2heap.patch"
+    algorithm: sha256
+    value: 0ffc8293bceced699d4f896ed2ace0af30445348cad2fb3044dac37522328cb7
+  - path: "peserta/no-system-modules.patch"
+    algorithm: sha256
+    value: 4e98af78a62ea108e971fda9fc0348c58805cc7aef56ff470e26cfacb413553d
+  - path: "peserta/qjs"
+    algorithm: sha256
+    value: 9aca8ed40cdec275709536c772304ee0955f2f79bd7a90821992a6a0631a3b7e
+  - path: "peserta/quickjs"
+    algorithm: sha256
+    value: 60ad1f0b83a8fa91bf41425264b8425720e974595edbda691498277374d12b97
+  - path: "peserta/run.sh"
+    algorithm: sha256
+    value: 9702b5b2abb81712037d276a4912aa3e126f2f0912a668919bc30b67c498db86
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. The
+  solver/ directory was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

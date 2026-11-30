@@ -1,0 +1,73 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-crypto-002
+name: "Drakjoge"
+slug: 002-drakjoge
+original_name: "Drakjoge"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: crypto
+original_category: Crypto
+description: >-
+  "Kamu adalah seorang komedian yang ingin mendaftar ke salah satu komunitas
+  komedi yang cukup terkenal, yaitu Indonesian Drakjoge." A remote oracle
+  challenge where the flag is recovered byte-by-byte from block output
+  (Cyclic.calc is CRC32). Author: deomkicer.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Crypto/Drakjoge"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "Dockerfile"
+    algorithm: sha256
+    value: 39551d5f2ce409c1445d5f2f515931735d89e7f8c117dee3c096a0d7310b14f5
+  - path: "README.md"
+    algorithm: sha256
+    value: f343745bb06ce478996fa970ca73c964c978d4a8f911a795460493097e32fb9c
+  - path: "flag.txt"
+    algorithm: sha256
+    value: b25b0968465ffc25640379b4a579bec97f1f1daa9cbadecfa15df37cbf6adf9d
+  - path: "server.py"
+    algorithm: sha256
+    value: 0a48085b5446f1dc5dcea6978b9150fe3a84cb33748b2a0f61cd42d4a4852593
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. The
+  solver script solve.py was moved from original/ to the solvers/ tree at the
+  mirrored challenge path.

@@ -1,0 +1,69 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-final-forensics-002
+name: "Private Hub"
+slug: 002-private-hub
+original_name: "Private Hub"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: final
+category: forensics
+original_category: Forensic
+description: >-
+  "I deployed my own docker hub the other day." A network-forensics challenge
+  analyzing captured Docker Hub traffic (blob.pcap and log.pcap) where a custom
+  DNS server leaks data, ultimately yielding a Blind SSTI exfiltration and the
+  flag. The participant packet captures are hosted externally (Google Drive).
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-final-challenges
+  source_type: git
+  repository: "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+  commit: "a57f51c7e08b8171b3638f953b7e60d95b3ac52c"
+  original_path: "Forensic/Private Hub"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.md"
+    algorithm: sha256
+    value: feada1df627a47864a3f868911b4bfa8946412b13314f12b3df308f453152512
+  - path: "flag.txt"
+    algorithm: sha256
+    value: fab1229ccbbb31c7bac7d514c24b29a12da926b9527c288cf826dc2a1ab04333
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Final Challenges"
+  url: "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 final repository. The solver/
+  directory was moved from original/ to the solvers/ tree at the mirrored
+  challenge path. The participant packet captures (blob.pcap and log.pcap) are
+  not included in the repository and are hosted on Google Drive; see
+  archives/attachments.yaml.

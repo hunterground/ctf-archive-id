@@ -1,0 +1,92 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-final-pwn-001
+name: "sandbox"
+slug: 001-sandbox
+original_name: "sandbox"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: final
+category: pwn
+original_category: Pwn
+description: >-
+  "Welcome to sandbox." A pwn challenge about escaping a syscall sandbox.
+  Idea taken from an Open To All internal CTF. crediting @vakkz.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-final-challenges
+  source_type: git
+  repository: "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+  commit: "a57f51c7e08b8171b3638f953b7e60d95b3ac52c"
+  original_path: "Pwn/sandbox"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.md"
+    algorithm: sha256
+    value: a2ee6d1eb7107eae8f6702492f393f796b341521618665cce7e4dfd7964bfb36
+  - path: "docker/Dockerfile"
+    algorithm: sha256
+    value: 4be3d5de759612a6164d512fbd9eda77f80b0fb9c6930c1dc02e50890c3db21d
+  - path: "docker/chall"
+    algorithm: sha256
+    value: e5e823100c59805f9f19fc106accb7fd31d6ff56071c20c1bec6e355f721e0b2
+  - path: "docker/ini_flagnya_gan.txt"
+    algorithm: sha256
+    value: 762c95262f2b7cfe3c894ec97e0ac337e2db0f0e308a4f0dfd042da360c7e665
+  - path: "docker/run.sh"
+    algorithm: sha256
+    value: 33e38e027b4e21b4e54333aafc97beed4dba89ccc3452a89dd9f9b5e89832993
+  - path: "docker/sandbox"
+    algorithm: sha256
+    value: 83b3b0e391d97edf295c6a061bce2ddc6c5821e094762cddd92af9247ad8e4c2
+  - path: "docker/user"
+    algorithm: sha256
+    value: b0170f273f8de98715ce6e54a377859fa77fbbed8b3b264a26f77d035799b9d6
+  - path: "peserta/sandbox"
+    algorithm: sha256
+    value: 9c2e054d9abe98b58ef5fcceec8dfb39735c775bfb9f5ec056df0e1dad3a2e66
+  - path: "peserta/user"
+    algorithm: sha256
+    value: b0170f273f8de98715ce6e54a377859fa77fbbed8b3b264a26f77d035799b9d6
+  - path: "sandbox.c"
+    algorithm: sha256
+    value: fb048fca4894b497765a8d11ea5ce580a607fbf0a063d07570d79b6225846e3c
+  - path: "user.c"
+    algorithm: sha256
+    value: 203b52b3246fc964c5c2380de090c22984eceb99c07914bfc235ec286828490e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Final Challenges"
+  url: "https://github.com/hanasuru/RedMask-CTF-Final-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 final repository. The solver
+  scripts solve.py and solve2.py were moved from original/ to the solvers/ tree
+  at the mirrored challenge path.

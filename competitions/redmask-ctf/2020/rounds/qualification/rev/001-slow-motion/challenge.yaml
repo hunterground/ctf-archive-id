@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: redmask-ctf-2020-qualification-rev-001
+name: "SlowMotion"
+slug: 001-slow-motion
+original_name: "SlowMotion"
+competition_id: redmask-ctf
+edition_year: 2020
+division_id: null
+round_id: qualification
+category: rev
+original_category: Rev
+description: >-
+  "tick tock. gib flag. plz." An Arduino AVR reverse-engineering challenge
+  whose program reads a flag one bit per second via digital read.
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: null
+  team: null
+organization: null
+provenance:
+  archive_id: redmask-ctf-2020-quals-challenges
+  source_type: git
+  repository: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  commit: "3ed9a1b568982e1b637dfa7065cd79dc75912b87"
+  original_path: "Penyisihan/Rev/SlowMotion"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "README.md"
+    algorithm: sha256
+    value: 35fc327dca09094c8c42e8b93199c554afb4c51154af4362c02b67770a77db5d
+  - path: "peserta/slowmotion.hex"
+    algorithm: sha256
+    value: add7cfc88e0578cbdc4bbea1fc9d234fd4f2a61b02e2c64b27dcd80e832b2d35
+  - path: "src/redmask_avr.ino"
+    algorithm: sha256
+    value: d0fdceecbb4ff2bbe79a64120e0ea954bd0d032b3028840342944323365a4d76
+  - path: "src/sice.py"
+    algorithm: sha256
+    value: 0a6d5577be7f8d3c70b92542e97f76926aeddf6736399c9749d4b69827c999a7
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-11-30 to record a source with no
+    license file as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+- title: "RedMask CTF Qualification Challenges"
+  url: "https://github.com/cacadosman/RedMask-CTF-Chals"
+  type: official_repository
+  accessed: '2026-11-30'
+verification: needs_scope_review
+notes: >-
+  Imported from the official RedMask CTF 2020 qualification repository. No
+  solver/ directory was published for this challenge; the src/sice.py file is
+  an author generator script and is preserved in original/.
