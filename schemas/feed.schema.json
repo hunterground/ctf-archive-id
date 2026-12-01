@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://hunterground.io/ctf-archive/schemas/feed.schema.json",
   "title": "Public competition feed",
-  "description": "One archive's public feed. The tracker reads its own copy under sources/, not this file.",
+  "description": "One archive's public feed. The archive's GitHub Action pushes this into the tracker's sources/ directory; the tracker does not read this file directly.",
   "type": "object",
   "additionalProperties": false,
   "required": ["id", "name", "country", "events"],

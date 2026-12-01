@@ -8,9 +8,9 @@ This single script writes two generated files:
   entity carries its filesystem path so consumers (for example fetch.py) never
   walk the tree or parse challenge.yaml themselves.
 - index/feed.json   — the archive's public competition feed. One source object
-  (id, name, country, events) that a tracker copies by hand into its own sources
-  directory. Each edition additionally carries a tree-derived category spread
-  (category_counts) and an archived challenge count.
+  (id, name, country, events) that the archive's GitHub Action pushes into the
+  tracker's sources directory. Each edition additionally carries a tree-derived
+  category spread (category_counts) and an archived challenge count.
 
     python3 tools/index.py           # write index/index.json and index/feed.json
     python3 tools/index.py --check   # exit non-zero if either file is stale

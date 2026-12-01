@@ -11,7 +11,13 @@
 
 ## Repository as source of truth
 
-Competition records, metadata, and authorized challenge materials live in Git. The `index/` directory holds the generated discovery index, `index/index.json`, which is reproducible from source metadata by `tools/index.py` and committed by a GitHub Action.
+Competition records, metadata, and authorized challenge materials live in Git. The `index/` directory holds the generated discovery index, `index/index.json`, which is reproducible from source metadata by `tools/index.py` and committed by a GitHub Action. The same script also writes `index/feed.json`, the archive's public competition feed.
+
+## Feed distribution to the tracker
+
+The Public CTF Tracker is a separate repository (`hunterground/ctf-archive-tracker`) that renders the archive's public feed. After regenerating `index/feed.json`, the archive's GitHub Action pushes it into the tracker as `sources/id.json` using a short-lived GitHub App installation token. The tracker's own deploy workflow reacts to the `sources/**` change and redeploys, so the feed reaches the dashboard with no manual copy step.
+
+To enable this, configure these repository secrets: `TRACKER_APP_ID`, `TRACKER_APP_PEM`, and `TRACKER_INSTALLATION_ID` (a GitHub App installed on the tracker with Contents read/write). The archive workflow never modifies tracker files other than its own `sources/id.json`.
 
 ## Discovery layer
 
