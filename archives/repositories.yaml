@@ -4539,3 +4539,413 @@ repositories:
     MIT and redistribution permitted. No external attachment hosts (Google
     Drive, MEGA, etc.) are referenced; all challenge attachments ship as
     dist/ archives in the repo.
+- schema_version: '1.0'
+  id: compfest-17-quals-challenges
+  name: COMPFEST 17 Qualification challenges
+  source:
+    type: github
+    url: https://github.com/ctf-compfest-17/quals-challenges
+    owner: ctf-compfest-17
+    repository: quals-challenges
+    branch: main
+    commit: 407998169324ebec77e5a63048eda514b82d2ef5
+    path: null
+  competition_id: compfest-ctf
+  edition_year: 2025
+  round_id: qualification
+  maintainer:
+    type: organization
+    name: ctf-compfest-17
+    url: https://github.com/ctf-compfest-17
+  access:
+    visibility: public
+    access_date: '2026-11-30'
+  content_types:
+  - challenge_materials
+  challenge_count: 28
+  categories:
+  - pwn
+  - blockchain
+  - crypto
+  - forensics
+  - misc
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-30'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: quals-challenges
+    url: https://github.com/ctf-compfest-17/quals-challenges
+    type: official_repository
+    accessed: '2026-11-30'
+  notes: >-
+    Official qualification problem set for COMPFEST CTF 2025 (COMPFEST 17),
+    owned by the GitHub organization ctf-compfest-17 and archived upstream.
+    The repo root README is a port-mapping table for the online qualification
+    platform. Each challenge directory carries challenge.yml metadata with name,
+    author, description, flag, and public/, src/, writeup/ subdirectories. The
+    recorded commit is the tip of main on import date 2026-11-30. The repository
+    carries no root LICENSE; per archive curation policy and the user's explicit
+    instruction, unlicensed material is treated as MIT with attribution and
+    recorded on each challenge as declared_license MIT and redistribution
+    permitted. The mr & mrs smith README links a Google Drive folder for the
+    phone backup attachment but ships a chall.txt in the tree; all other
+    challenge attachments ship as files in the repo.
+- schema_version: '1.0'
+  id: compfest-18-quals-challenges-public
+  name: COMPFEST 18 Qualification challenges
+  source:
+    type: github
+    url: https://github.com/ctf-compfest-18/quals-challenges-public
+    owner: ctf-compfest-18
+    repository: quals-challenges-public
+    branch: main
+    commit: f419bffc38208bfa1984f9d2494ea00761c7c7d6
+    path: null
+  competition_id: compfest-ctf
+  edition_year: 2026
+  round_id: qualification
+  maintainer:
+    type: organization
+    name: ctf-compfest-18
+    url: https://github.com/ctf-compfest-18
+  access:
+    visibility: public
+    access_date: '2026-11-30'
+  content_types:
+  - challenge_materials
+  challenge_count: 24
+  categories:
+  - pwn
+  - blockchain
+  - crypto
+  - forensics
+  - misc
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-30'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: quals-challenges-public
+    url: https://github.com/ctf-compfest-18/quals-challenges-public
+    type: official_repository
+    accessed: '2026-11-30'
+  notes: >-
+    Official qualification problem set for COMPFEST CTF 2026 (COMPFEST 18),
+    owned by the GitHub organization ctf-compfest-18. The repo root README is
+    only "# halo". Each challenge directory carries CTFd challenge.yml metadata
+    with name, author, category, description, flag, and value, plus public/,
+    src/, and in some cases writeup/ subdirectories. The recorded commit is the
+    tip of main on import date 2026-11-30. The repository carries no root
+    LICENSE; per archive curation policy and the user's explicit instruction,
+    unlicensed material is treated as MIT with attribution and recorded on each
+    challenge as declared_license MIT and redistribution permitted.
+- schema_version: '1.0'
+  id: compfest-18-final-1v1
+  name: COMPFEST 18 Final 1v1 challenges
+  source:
+    type: github
+    url: https://github.com/ctf-compfest-18/final-1v1
+    owner: ctf-compfest-18
+    repository: final-1v1
+    branch: main
+    commit: f302512f2d4301ff9ec83ba4c16fa12cfba3eedc
+    path: null
+  competition_id: compfest-ctf
+  edition_year: 2026
+  round_id: final
+  maintainer:
+    type: organization
+    name: ctf-compfest-18
+    url: https://github.com/ctf-compfest-18
+  access:
+    visibility: public
+    access_date: '2026-11-30'
+  content_types:
+  - challenge_materials
+  challenge_count: 40
+  categories:
+  - crypto
+  - forensics
+  - pwn
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-30'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: final-1v1
+    url: https://github.com/ctf-compfest-18/final-1v1
+    type: official_repository
+    accessed: '2026-11-30'
+  notes: >-
+    Final 1v1 problem set for COMPFEST CTF 2026 (COMPFEST 18), owned by the
+    GitHub organization ctf-compfest-18. The repository is organized per
+    category (cryptography, foren, pwn, rev, web), each split into qualifier,
+    final/grand-final, and tie-breaker/tiebreaker sub-stages. Per the archive
+    curators' decision, the whole repository is archived as a single final
+    round containing all 40 challenges)Skip. Each challenge directory carries a
+    README with name, author, description, difficulty, and hint, plus public/
+    and src/ subdirectories; some carry writeup/ writeups. The recorded commit
+    is the tip of main on import date 2026-11-30. The repository carries no
+    root LICENSE; per archive curation policy and the user's explicit
+    instruction, unlicensed material is treated as MIT with attribution and
+    recorded on each challenge as declared_license MIT and redistribution
+    permitted.
+- schema_version: '1.0'
+  id: compfest-18-hacker-class
+  name: COMPFEST 18 Hacker Class challenges
+  source:
+    type: github
+    url: https://github.com/ctf-compfest-18/hacker-class
+    owner: ctf-compfest-18
+    repository: hacker-class
+    branch: master
+    commit: 7be2fde5ecdd792683d3c4032ad983f41d512908
+    path: null
+  competition_id: compfest-ctf
+  edition_year: 2026
+  round_id: warmup
+  maintainer:
+    type: organization
+    name: ctf-compfest-18
+    url: https://github.com/ctf-compfest-18
+  access:
+    visibility: public
+    access_date: '2026-11-30'
+  content_types:
+  - challenge_materials
+  challenge_count: 20
+  categories:
+  - pwn
+  - blockchain
+  - crypto
+  - forensics
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-30'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: hacker-class
+    url: https://github.com/ctf-compfest-18/hacker-class
+    type: official_repository
+    accessed: '2026-11-30'
+  notes: >-
+    Hacker Class challenges for COMPFEST 18, owned by the GitHub organization
+    ctf-compfest-18. Hacker Class is COMPFEST's educational track; per the
+    archive curators' decision it is imported as a warmup round of the COMPFEST
+    CTF 2026 edition, noted as hacker class. Each challenge directory carries
+    CTFd challenge.yml metadata with name, author, category, description, flag,
+    and value, plus public/, src/, and writeup/ subdirectories. The recorded
+    commit is the tip of master on import date 2026-11-30. The repository
+    carries no root LICENSE; per archive curation policy and the user's
+    explicit instruction, unlicensed material is treated as MIT with
+    attribution and recorded on each challenge as declared_license MIT and
+    redistribution permitted.
+- schema_version: '1.0'
+  id: redmask-ctf-2020-quals-challenges
+  name: RedMask CTF 2020 Qualification Challenges
+  source:
+    type: github
+    url: https://github.com/cacadosman/RedMask-CTF-Chals
+    owner: cacadosman
+    repository: RedMask-CTF-Chals
+    branch: master
+    commit: 3ed9a1b568982e1b637dfa7065cd79dc75912b87
+    path: null
+  competition_id: redmask-ctf
+  edition_year: 2020
+  round_id: qualification
+  maintainer:
+    type: person
+    name: cacadosman
+    url: https://github.com/cacadosman
+  access:
+    visibility: public
+    access_date: '2026-11-30'
+  content_types:
+  - challenge_materials
+  challenge_count: 13
+  categories:
+  - crypto
+  - forensics
+  - pwn
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-30'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: RedMask-CTF-Chals
+    url: https://github.com/cacadosman/RedMask-CTF-Chals
+    type: official_repository
+    accessed: '2026-11-30'
+  notes: >-
+    Qualification (Penyisihan) challenge set for RedMask CTF 2020, published by
+    the problem authors. The recorded commit is the tip of master on import date
+    2026-11-30. The repository carries no root LICENSE; per archive curation
+    policy and the user's explicit instruction, unlicensed material is treated
+    as MIT with attribution and recorded on each challenge as declared_license
+    MIT and redistribution permitted.
+- schema_version: '1.0'
+  id: redmask-ctf-2020-final-challenges
+  name: RedMask CTF 2020 Final Challenges
+  source:
+    type: github
+    url: https://github.com/hanasuru/RedMask-CTF-Final-Chals
+    owner: hanasuru
+    repository: RedMask-CTF-Final-Chals
+    branch: master
+    commit: a57f51c7e08b8171b3638f953b7e60d95b3ac52c
+    path: null
+  competition_id: redmask-ctf
+  edition_year: 2020
+  round_id: final
+  maintainer:
+    type: person
+    name: hanasuru
+    url: https://github.com/hanasuru
+  access:
+    visibility: public
+    access_date: '2026-11-30'
+  content_types:
+  - challenge_materials
+  challenge_count: 8
+  categories:
+  - crypto
+  - forensics
+  - pwn
+  - rev
+  - web
+  verification:
+    status: partially_verified
+    last_checked: '2026-11-30'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references:
+  - title: RedMask-CTF-Final-Chals
+    url: https://github.com/hanasuru/RedMask-CTF-Final-Chals
+    type: official_repository
+    accessed: '2026-11-30'
+  notes: >-
+    Final challenge set for RedMask CTF 2020, published by the problem authors.
+    The README identifies the set as "Repository soal Final Redmask CTF 2020".
+    The recorded commit is the tip of master on import date 2026-11-30. The
+    repository carries no root LICENSE; per archive curation policy and the
+    user's explicit instruction, unlicensed material is treated as MIT with
+    attribution and recorded on each challenge as declared_license MIT and
+    redistribution permitted.
+- schema_version: '1.0'
+  id: private-checkout-0bytectf-2024
+  name: Private checkout of 0byteCTF 2024 challenge set
+  source:
+    type: other
+    url: null
+    owner: null
+    repository: null
+    branch: null
+    commit: null
+    path: checkouts/0bytectf/2024
+  competition_id: 0bytectf
+  edition_year: 2024
+  round_id: main
+  maintainer:
+    type: null
+    name: null
+  access:
+    visibility: private
+    access_date: '2026-12-01'
+  content_types:
+  - challenge_materials
+  challenge_count: 12
+  categories:
+  - boot2root
+  - crypto
+  - forensics
+  - osint
+  - pwn
+  - rev
+  - web
+  verification:
+    status: unverified
+    last_checked: '2026-12-01'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references: []
+  notes: >-
+    Private, untracked working copy of the 0byteCTF 2024 challenge set under
+    checkouts/0bytectf/2024 in this archive's working tree mirror. No upstream
+    repository URL or commit SHA is recorded; origin is unknown. Supplements the
+    pwn pair already imported from afmaghribi/my-pwnyable with the web, crypto,
+    forensics, reverse engineering, OSINT, and boot-to-root challenges. Challenge
+    flags are redacted from archive metadata. Per archive curation policy and the
+    user's explicit instruction on 2026-12-01, unlicensed material is treated as
+    MIT with attribution and recorded on each challenge as declared_license MIT
+    and redistribution permitted.
+- schema_version: '1.0'
+  id: private-checkout-bpjs-ctf-2025
+  name: Private checkout of BPJS CTF 2025 challenge set
+  source:
+    type: other
+    url: null
+    owner: null
+    repository: null
+    branch: null
+    commit: null
+    path: checkouts/0bytectf/2025
+  competition_id: healthkathon
+  edition_year: 2025
+  round_id: main
+  maintainer:
+    type: null
+    name: null
+  access:
+    visibility: private
+    access_date: '2026-12-01'
+  content_types:
+  - challenge_materials
+  challenge_count: 16
+  categories:
+  - crypto
+  - forensics
+  - pwn
+  - rev
+  - web
+  verification:
+    status: unverified
+    last_checked: '2026-12-01'
+  licensing:
+    declared_license: MIT
+    redistribution: permitted
+  references: []
+  notes: >-
+    Private, untracked working copy of the BPJS CTF 2025 challenge set under
+    checkouts/0bytectf/2025 in this archive's working tree mirror. No upstream
+    repository URL or commit SHA is recorded; origin is unknown. The set is
+    titled "BPJS CTF 2025" in its README and uses the BPJS{} flag prefix, by the
+    same author pool as 0byteCTF. This set was folded into the Healthkathon 2025
+    edition (Healthkathon is also referred to as BPJS CTF). Challenge flags are
+    redacted from archive metadata. Per archive curation policy and the user's
+    explicit instruction on 2026-12-01, unlicensed material is treated as MIT with
+    attribution and recorded on each challenge as declared_license MIT and
+    redistribution permitted.

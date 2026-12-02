@@ -1,0 +1,71 @@
+name: Sync feed to tracker
+
+on:
+  workflow_run:
+    workflows: ["Regenerate index and feed"]
+    types:
+      - completed
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_branch || 'master' }}
+
+      - name: Generate app installation token for tracker
+        id: app-token
+        uses: tibdex/github-app-token@v2
+        with:
+          app_id: ${{ secrets.TRACKER_APP_ID }}
+          private_key: ${{ secrets.TRACKER_APP_PEM }}
+          installation_retrieval_mode: id
+          installation_retrieval_payload: ${{ secrets.TRACKER_INSTALLATION_ID }}
+
+      - name: Push feed to tracker repo (sources/id.json)
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          TRACKER_REPO: hunterground/ctf-archive-tracker
+          TRACKER_BRANCH: main
+          SOURCE_ID: id
+        run: |
+          set -euo pipefail
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          rm -rf /tmp/ctf-tracker
+          git clone --depth 1 --branch "${TRACKER_BRANCH}" \
+            "https://x-access-token:${GH_TOKEN}@github.com/${TRACKER_REPO}.git" \
+            /tmp/ctf-tracker
+          cp index/feed.json "/tmp/ctf-tracker/sources/${SOURCE_ID}.json"
+
+          cd /tmp/ctf-tracker
+          if git diff --quiet -- "sources/${SOURCE_ID}.json"; then
+            echo "feed unchanged; skipping push"
+            exit 0
+          fi
+
+          git add "sources/${SOURCE_ID}.json"
+          git commit -m "chore: sync ${SOURCE_ID} feed from ${GITHUB_REPOSITORY}"
+
+          # Retry the push with fetch+rebase to survive concurrent tracker commits.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin "${TRACKER_BRANCH}"; then
+              if git push origin "${TRACKER_BRANCH}"; then
+                echo "pushed successfully"
+                exit 0
+              fi
+            fi
+            echo "push attempt ${attempt} failed; retrying..."
+            sleep 5
+          done
+          echo "failed to push after 3 attempts"
+          exit 1

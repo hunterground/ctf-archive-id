@@ -37,7 +37,7 @@ A GitHub Action (`.github/workflows/index.yml`) regenerates and commits both fil
 
 `index/feed.json` is also written by `tools/index.py`: one public feed for this archive (`id`, `name`, `country`, `events`). It is not part of the navigation index, and conforms to `schemas/feed.schema.json`.
 
-The Public CTF Tracker does not read this file. A tracker keeps its own copy under `sources/`. Each edition has a `slug` of `competitions/<directory>/<year>` and `archived`, true when a `challenge.yaml` is present. Writeups are edition references of type `writeup`. The feed omits winners, because this archive does not record them.
+The Public CTF Tracker does not read this file directly. The archive's GitHub Action pushes it into the tracker's `sources/<id>.json`, and the tracker's deploy workflow redeploys when that path changes. Each edition has a `slug` of `competitions/<directory>/<year>` and `archived`, true when a `challenge.yaml` is present. Writeups are edition references of type `writeup`. The feed omits winners, because this archive does not record them.
 
 Each edition also carries a tree-derived challenge count: `challenge_count` (the number of `challenge.yaml` files actually archived in the tree) and `category_counts` (`{ "web": 5, "pwn": 3 }`), the per-category spread whose sum equals `challenge_count`.
 

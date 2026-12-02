@@ -28,19 +28,36 @@ jobs:
           python-version: "3.x"
 
       - name: Install dependencies
-        run: pip install pyyaml
+        run: pip install pyyaml jsonschema
 
       - name: Generate index and feed
         run: python3 tools/index.py
 
-      - name: Commit index.json and feed.json if changed
+      - name: Validate feed against schema
+        run: python3 -m jsonschema -i index/feed.json schemas/feed.schema.json
+
+      - name: Commit and push index.json and feed.json if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index/index.json index/feed.json
           if git diff --cached --quiet; then
             echo "index.json and feed.json are already up to date"
-          else
-            git commit -m "chore: regenerate index.json and feed.json"
-            git push
+            exit 0
           fi
+
+          git commit -m "chore: regenerate index.json and feed.json"
+
+          # Retry the push with fetch+rebase to survive concurrent master commits.
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash origin master; then
+              if git push origin master; then
+                echo "pushed successfully"
+                exit 0
+              fi
+            fi
+            echo "push attempt ${attempt} failed; retrying..."
+            sleep 5
+          done
+          echo "failed to push after 3 attempts"
+          exit 1
