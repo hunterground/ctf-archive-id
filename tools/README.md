@@ -121,6 +121,8 @@ python3 tools/index.py            # write index/index.json and index/feed.json
 python3 tools/index.py --check    # exit non-zero if either file is stale
 ```
 
+The index and feed are regenerated automatically by the git hooks in `.githooks/` (`pre-commit` stages them on metadata changes; `pre-push` verifies they are current before any push). Enable the hooks once per clone with `git config core.hooksPath .githooks`. There is no CI job that regenerates or validates them; the only GitHub Action (`.github/workflows/sync-tracker.yml`) pushes `index/feed.json` to the tracker.
+
 Each feed edition includes `slug`, the archive path `competitions/<directory>/<year>`, and `archived`, which is true when that directory contains a `challenge.yaml`. Edition references of type `writeup` are stored on that edition as `writeups` and are left out of `refs`. The feed does not include winners. Each edition also carries a tree-derived challenge count: `challenge_count` (the number of `challenge.yaml` files actually archived in the tree) and `category_counts` (`{ "web": 5, "pwn": 3 }`), the per-category spread whose sum equals `challenge_count`.
 
 `extract_attachments.py` is a one-shot bootstrap that built `archives/attachments.yaml` from the

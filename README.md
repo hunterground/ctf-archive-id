@@ -25,6 +25,7 @@ An international competition hosted Indonesia is not automatically in scope if i
 ## Repository Structure
 
 ```text
+.githooks/     Git hooks that keep index/ in sync (enable with core.hooksPath)
 competitions/  Competition metadata and challenge archives
 archives/      External archive source references
 schemas/       JSON Schema definitions

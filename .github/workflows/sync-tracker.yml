@@ -1,12 +1,11 @@
 name: Sync feed to tracker
 
 on:
-  workflow_run:
-    workflows: ["Regenerate index and feed"]
-    types:
-      - completed
+  push:
     branches:
       - master
+    paths:
+      - "index/feed.json"
   workflow_dispatch:
 
 permissions:
@@ -15,11 +14,8 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.workflow_run.head_branch || 'master' }}
 
       - name: Generate app installation token for tracker
         id: app-token
