@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: idsecconf-ctf
+name: IDSECCONF CTF
+country: ID
+organizer:
+  name: Komite IDSECCONF
+  website: https://idsecconf.org
+website: https://ctf.idsecconf.org
+description: >-
+  Capture The Flag competition held alongside the annual Indonesia IT Security Conference (IDSECCONF),
+  an event organized by an independent Indonesian IT security committee and held since 2008.
+metadata:
+  established_year: 2008
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: corroborated
+references:
+- title: IDSECCONF - Indonesia IT Security Conference
+  url: https://idsecconf.org
+  type: official_website
+  accessed: '2026-12-05'
+- title: IDSECCONF 2024 CTF
+  url: https://2024.idsecconf.org/p/ctf.html
+  type: organizer_announcement
+  accessed: '2026-12-05'
+- title: IDSECCONF 2026 CTF
+  url: https://2026.idsecconf.org/p/ctf.html
+  type: organizer_announcement
+  accessed: '2026-12-05'
+- title: Press Release #IDSECCONF2023
+  url: https://2023.idsecconf.org/2023/10/press-release.html
+  type: organizer_announcement
+  accessed: '2026-12-05'
+- title: Press Release #IDSECCONF2025
+  url: https://2025.idsecconf.org/2025/05/press-release-idsecconf2025.html
+  type: organizer_announcement
+  accessed: '2026-12-05'
+- title: CTFtime / IDSECCONF CTF
+  url: https://ctftime.org/ctf/118
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: noverdy/ctf-challenges
+  url: https://github.com/noverdy/ctf-challenges
+  type: official_repository
+  accessed: '2026-12-05'
+notes: >-
+  The official site states that IDSECCONF has run since 2008 and that the hacking simulation CTF is part
+  of the event each year. The archive records only editions for which an organizer page or a challenge
+  author's publication was located: 2023, 2024, 2025, and 2026. Earlier CTFs are referenced by participant
+  writeups (for example 2013, 2015, 2016, 2017, 2020, and 2022), but no organizer or author source for
+  those years was reviewed in this pass, so they are not recorded as editions yet. The only
+  organizer/author challenge material found is a single 2024 web challenge published by its author,
+  Noverdi Ramadhan; the rest of the 2024 problem set is not published by the organizer. Secondary
+  participant dumps exist, including t101804/CTF_Archive (`idsecconf` directory, 2024 final dump) and
+  maulvialf/CTF-Challs-Archive (`2022/idsecconf2022`); they are not treated as authoritative and are
+  not imported.

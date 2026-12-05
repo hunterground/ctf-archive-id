@@ -1,0 +1,205 @@
+schema_version: '1.0'
+id: idsecconf-ctf-2024-final-web-001
+name: seclab-projects
+slug: 001-seclab-projects
+original_name: seclab-projects
+competition_id: idsecconf-ctf
+edition_year: 2024
+division_id: null
+round_id: final
+category: web
+original_category: Web
+description: >-
+  A Next.js project portal backed by Prisma and PostgreSQL, with credential login through NextAuth. The
+  admin-only page renders the FLAG environment variable. The author-published source tree is preserved,
+  including its Docker Compose deployment with web and PostgreSQL services.
+difficulty:
+  value: Medium
+  source: organizer
+tags: []
+authors:
+- name: Noverdi Ramadhan
+  team: null
+organization: null
+provenance:
+  archive_id: noverdy-ctf-challenges
+  source_type: git
+  repository: https://github.com/noverdy/ctf-challenges
+  commit: e4f75b2998169648425002cbff583056a249e44b
+  original_path: idsecconf-2024/seclab-projects
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: true
+  checksums:
+  - path: .dockerignore
+    algorithm: sha256
+    value: f1a9a09b226cf8e98a4286200c5d9ebd5c28924707ac3317947f8ecf06ab167b
+  - path: .env.example
+    algorithm: sha256
+    value: 05d08a0e44984c31c8d76da139e22204d93ac6ccc0327adbb29231c0d5e8b631
+  - path: .gitignore
+    algorithm: sha256
+    value: 7676c1db6c1b6104cdbc1001a9e6de114928170c04e6d5b7cf229708acbee91f
+  - path: .prettierrc
+    algorithm: sha256
+    value: 100e38ee42f9e0469a089f2b77d54fef0c590da02858d297d4bf959d6b2ad100
+  - path: Dockerfile
+    algorithm: sha256
+    value: dd0d788e8038daa09bda32ed9cb6012b4ec302186dc1a12aa28bf147b6380315
+  - path: components.json
+    algorithm: sha256
+    value: cabf7fb61b91bbb10007d007c52e594369fc5922d7e896b785937e3d62dd8b9d
+  - path: docker-compose.yml
+    algorithm: sha256
+    value: 24a5ba7773675c86688c27f7456e7fce4b42e5feec72ae89018b2a3f42a338af
+  - path: jsconfig.json
+    algorithm: sha256
+    value: 1d1874d37bdf1e3fade46a9709f67c73a1cc140baa8ce17363a3e896157a99fd
+  - path: next.config.mjs
+    algorithm: sha256
+    value: 7df1c130995cf4dc387ea13e0e5eac2ca3d79aa2f8e6db5e3814020d2f7b9242
+  - path: package-lock.json
+    algorithm: sha256
+    value: 6a46faae1df902fbd3e0bda4cf4673471cbf4a1bad3c34e1b6390394f2505c3f
+  - path: package.json
+    algorithm: sha256
+    value: b78fdb8ec316778c25372b4a5f4f852b1a6da5771855fd29b181d14356a2d6ac
+  - path: postcss.config.mjs
+    algorithm: sha256
+    value: ac31e2a95ef64fe27ceb4124e101675273107aae2e33bc490b01d919e7f03646
+  - path: tailwind.config.js
+    algorithm: sha256
+    value: 2966543af2dafdb1a3cff8197843c5866bb766c09fc9cf7bd7b300d6a27523a8
+  - path: .docker/start.sh
+    algorithm: sha256
+    value: e7e1a20b702caaa99e697dcc753f15724dcb5625766b658ebfca01e0a0a81e78
+  - path: prisma/db.js
+    algorithm: sha256
+    value: c2df5fa129539ad4dc67f87bf4bd2e43bd6ae42519e2813370ddbf62f9ce994f
+  - path: prisma/schema.prisma
+    algorithm: sha256
+    value: 471109c059e504c0a2b5380bf40075ef874c2e3ccdc6722c5de1bdbe612a33a9
+  - path: prisma/seed.js
+    algorithm: sha256
+    value: eadc45037f3a8875ff42dddcda6961ae5de02a57ebc9a6cbaa34de993190fb3e
+  - path: prisma/migrations/migration_lock.toml
+    algorithm: sha256
+    value: 693566b52c49db47a2b0901d12400aa3d710d13a49f4a2a154b80c0505ed737c
+  - path: prisma/migrations/20241022154500_init/migration.sql
+    algorithm: sha256
+    value: caf526d11063dd70adda6371ff2400e6a7f6fe4bac06726588154b6383748faf
+  - path: src/middleware.js
+    algorithm: sha256
+    value: 0c7500bc8d91f935314e8334b1f26fef96e1b713ccba6fffb5d4b9dbfbb6d8db
+  - path: src/app/favicon.ico
+    algorithm: sha256
+    value: 2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932
+  - path: src/app/globals.css
+    algorithm: sha256
+    value: 5a8118b344b8cb2cfea2a972fe13bb56afd6acee55b36fc8ec8ed16e067dd174
+  - path: src/app/layout.js
+    algorithm: sha256
+    value: 767e2a3a8576362ce98ca083e0f79c583b57a3a7e8305564a2c1ae6828fbec54
+  - path: src/app/page.js
+    algorithm: sha256
+    value: b7a4addf097e2ceac4617e58decb4ca20e2f6651f27d34474982afd51e4676b7
+  - path: src/app/admin/page.js
+    algorithm: sha256
+    value: 7892a3712fe1fdeb51c32589f03e65a159fcf5283f920092294121838dfb5a9b
+  - path: src/app/api/actions.js
+    algorithm: sha256
+    value: 80e9be725bf8d1920e2e7161c42faa2aee3c55f184e2868c06c0ebffc3c4c810
+  - path: src/app/api/auth/[...nextauth]/route.js
+    algorithm: sha256
+    value: 9af2aa32e2ec643927f75899fd19a5c27dfb7cc890c7eb44d20ad26c2e43c4d9
+  - path: src/app/auth/signin/page.js
+    algorithm: sha256
+    value: 1c688d246c9bdf927bb1f7074bf9980398ac707d506254cc3c78392c0248f868
+  - path: src/app/fonts/GeistMonoVF.woff
+    algorithm: sha256
+    value: e8b65928f551b17e3d67c3f709721b952c39842d14b00701f9232057fde73608
+  - path: src/app/fonts/GeistVF.woff
+    algorithm: sha256
+    value: 296fafafd41304f7c992079054b8af914dbbd865f32de97c66d0f613b55755d6
+  - path: src/app/project/[id]/Content.js
+    algorithm: sha256
+    value: b5ec845a0d8d48cb7d2016ce1a5191f2088f7ce4d7d0f093da5f2d8787946e00
+  - path: src/app/project/[id]/page.js
+    algorithm: sha256
+    value: b628f38fb003fa1b4309bf24b7872e6af40826df922c8f93e06d5f52a3a78f5a
+  - path: src/components/footer.jsx
+    algorithm: sha256
+    value: 69ed5c5782d5f4656caf289298f2d7a75e03312462c6a869d9823a911ec77ee0
+  - path: src/components/navbar-dropdown.jsx
+    algorithm: sha256
+    value: 47444d45ba46d9acd74c3deff2f7ec4e7a3a7795fffcfb1ac0da44b7c50c017c
+  - path: src/components/navbar.jsx
+    algorithm: sha256
+    value: 3b7bf66ae742ba7eaa05743550262dc4c571438e83eee4bb38b264634442dbf7
+  - path: src/components/theme-provider.jsx
+    algorithm: sha256
+    value: 0bc747cc2da26f1902fcda7f96c01aca271a60b8e096472e1e72dc8b70a6e7dc
+  - path: src/components/ui/button.jsx
+    algorithm: sha256
+    value: ff1ebc33ff1fb93787305ba8bcdfdde37e8b0e82657eac9b2f264cb5d3875208
+  - path: src/components/ui/card.jsx
+    algorithm: sha256
+    value: dd497c41ed9ae734c45b42a351b41368732103f817d95142d5b508e27e470bb1
+  - path: src/components/ui/input.jsx
+    algorithm: sha256
+    value: 5f913c158926a56c552405d71943310c0e90293f1f34c2f7f75da2581729a707
+  - path: src/components/ui/label.jsx
+    algorithm: sha256
+    value: 416c4a0cf9f53a20f877d47250eafb5957fd991c0f334e104e3b9c328519e907
+  - path: src/components/ui/navigation-menu.jsx
+    algorithm: sha256
+    value: cbde11c8be74f13aeaec8a4bd6a60d7725f24db68b16a7be2efe853839ed7509
+  - path: src/components/ui/skeleton.jsx
+    algorithm: sha256
+    value: b69916582f369dfbbd6a7556fdd788c52ec1c19016718d04c3c9d794607acd7c
+  - path: src/lib/utils.js
+    algorithm: sha256
+    value: 5ba0ae526d768600bbfb4a4d345c47f6208cb941adbf456de80804a4cf938350
+licensing:
+  declared_license: MIT
+  copyright_holder: Noverdi Ramadhan
+  redistribution: permitted
+  attribution_required: true
+  attribution: >-
+    seclab-projects - IDSECCONF CTF 2024, Noverdi Ramadhan. Imported from
+    https://github.com/noverdy/ctf-challenges.
+  permission_reference: >-
+    The source repository publishes no license file. Redistribution is recorded as permitted under the
+    standing archive maintainer instruction of 2026-12-05 that treats a source with no license file as MIT.
+environment:
+  type: docker-compose
+  services:
+  - web
+  - postgres
+  requirements:
+  - docker
+  - docker-compose
+references:
+- title: noverdy/ctf-challenges - IDSECCONF 2024 seclab-projects
+  url: https://github.com/noverdy/ctf-challenges/tree/main/idsecconf-2024/seclab-projects
+  type: official_repository
+  accessed: '2026-12-05'
+- title: IDSECCONF 2024 CTF
+  url: https://2024.idsecconf.org/p/ctf.html
+  type: organizer_announcement
+  accessed: '2026-12-05'
+verification: needs_scope_review
+notes: >-
+  The author repository labels the challenge only as IDSECCONF 2024, Web, and Medium; the README states
+  no round. The archive models it as a final-round challenge because the challenge commit is dated
+  2024-10-25, the evening before the 26-27 October offline final, while the organizer describes the
+  online qualification as a gate to select ten teams. This placement is an archival inference, not an
+  author statement, hence needs_scope_review. Difficulty is taken from the author's README. The source
+  repository has no license file. The challenge ships no solver material. Its .env.example leaves FLAG
+  empty, so no flag is archived. The directory was added in commit 4e51b2e4c340bc3e3afb83bd960ae7fd287a99a0
+  and is unchanged at the recorded clone tip e4f75b2998169648425002cbff583056a249e44b, which only adds
+  the repository README.
