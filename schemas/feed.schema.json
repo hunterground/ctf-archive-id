@@ -154,6 +154,10 @@
           "minimum": 0,
           "description": "Number of archived challenge.yaml files under this round."
         },
+        "delivery": {
+          "enum": ["online", "onsite", "hybrid"],
+          "description": "How the round was held, when round.yaml records online, onsite, or hybrid. Null and unknown are omitted."
+        },
         "division_id": {
           "type": "string",
           "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"

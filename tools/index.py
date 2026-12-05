@@ -310,11 +310,12 @@ def edition_rounds(edition_dir: Path) -> list[dict]:
 
     Mirrors category_counts(): walks both the undivided rounds/ tree and the
     rounds/ tree under each real division. Each entry carries id, name, type
-    (when round.yaml states one), the number of archived challenge.yaml files
-    under that round, and a division_id only for divided editions. Entries are
-    ordered by each round's sequence, falling back to a known stage rank (and
-    finally the round directory name) when round.yaml is absent, so stage order
-    stays stable even for rounds without a sequence.
+    (when round.yaml states one), delivery when it is online, onsite, or hybrid,
+    the number of archived challenge.yaml files under that round, and a
+    division_id only for divided editions. Entries are ordered by each round's
+    sequence, falling back to a known stage rank (and finally the round directory
+    name) when round.yaml is absent, so stage order stays stable even for rounds
+    without a sequence.
     """
     # Rank for common stage ids so qualification sorts before final even when
     # no sequence is recorded for the round.
@@ -335,6 +336,7 @@ def edition_rounds(edition_dir: Path) -> list[dict]:
         round_id   = string((round_yaml or {}).get("id") or round_dir.name)
         round_name = string((round_yaml or {}).get("name") or round_id)
         round_type = text((round_yaml or {}).get("type")) if round_yaml else None
+        delivery   = text((round_yaml or {}).get("delivery")) if round_yaml else None
         sequence   = whole_number((round_yaml or {}).get("sequence")) if round_yaml else None
         rank       = STAGE_RANK.get(round_type or round_id, 99)
 
@@ -349,6 +351,8 @@ def edition_rounds(edition_dir: Path) -> list[dict]:
         entry: dict = {"id": round_id, "name": round_name}
         if round_type is not None:
             entry["type"] = round_type
+        if delivery in ("online", "onsite", "hybrid"):
+            entry["delivery"] = delivery
         if count:
             entry["challenge_count"] = count
         if division_id is not None:
