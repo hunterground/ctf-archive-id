@@ -15,7 +15,17 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - name: Download feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p index
+          gh api --method GET \
+            -H "Accept: application/vnd.github.raw" \
+            "/repos/${GITHUB_REPOSITORY}/contents/index/feed.json" \
+            -f "ref=${GITHUB_SHA}" \
+            > index/feed.json
 
       - name: Generate app installation token for tracker
         id: app-token
