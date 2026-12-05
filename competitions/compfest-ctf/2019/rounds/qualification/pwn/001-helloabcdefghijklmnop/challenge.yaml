@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: compfest-2019-qualification-pwn-001
+name: helloabcdefghijklmnop
+slug: 001-helloabcdefghijklmnop
+original_name: helloabcdefghijklmnop
+competition_id: compfest-ctf
+edition_year: 2019
+division_id: null
+round_id: qualification
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Zafir Rasyidi Taufik
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-11-qualification
+  source_type: git
+  repository: https://github.com/FwP-IDN/CTF-Compfest-11-Problem
+  commit: 7709ee1aab427d7fa066e61e20b6698c72166265
+  original_path: qualification/helloabcdefghijklmnop
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: Heartbleed-style memory over-read in a Go TCP server. The server appends the flag to the input and
+  returns a length-controlled slice, allowing the client to leak the flag. Problem setter named in the
+  README. Category assigned by the archive curator; difficulty not stated by the source.

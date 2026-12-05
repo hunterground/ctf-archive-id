@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: compfest-2019-qualification-pwn-002
+name: Let's Jump
+slug: 002-lets-jump
+original_name: lets-jump
+competition_id: compfest-ctf
+edition_year: 2019
+division_id: null
+round_id: qualification
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Febriananda Wida Pramudita
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-11-qualification
+  source_type: git
+  repository: https://github.com/FwP-IDN/CTF-Compfest-11-Problem
+  commit: 7709ee1aab427d7fa066e61e20b6698c72166265
+  original_path: qualification/lets-jump
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: Buffer overflow challenge. A one-byte buffer overflows into the stack; the solver must overwrite
+  the return address to reach the hmm() function with the right arguments to print the flag. Problem
+  setter named in the README and description.txt. Category assigned by the archive curator; difficulty
+  not stated by the source.

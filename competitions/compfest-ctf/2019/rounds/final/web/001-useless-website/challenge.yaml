@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: compfest-2019-final-web-001
+name: Useless Website
+slug: 001-useless-website
+original_name: useless-website
+competition_id: compfest-ctf
+edition_year: 2019
+division_id: null
+round_id: final
+category: web
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Faisal Hanif
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-11-final
+  source_type: git
+  repository: https://github.com/FwP-IDN/CTF-Compfest-11-Problem
+  commit: 7709ee1aab427d7fa066e61e20b6698c72166265
+  original_path: final/useless-website
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: Web command-injection challenge. A libmicrohttpd server exposes /admin, /debug, /internal, and
+  /service endpoints that run user-supplied commands via system(), with a weak filter and a leaked
+  base64 value. The source also embeds a hardcoded admin password. Problem setter named in the README.
+  Category assigned by the archive curator; difficulty not stated by the source.

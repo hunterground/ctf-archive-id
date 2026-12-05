@@ -1,0 +1,50 @@
+schema_version: '1.0'
+id: compfest-2019-final-programming-001
+name: Sort yang Sangat Cepat
+slug: 001-sort-yang-sangat-cepat
+original_name: sort-yang-sangat-cepat
+competition_id: compfest-ctf
+edition_year: 2019
+division_id: null
+round_id: final
+category: programming
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Muhammad Aulia Akbar
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-11-final
+  source_type: git
+  repository: https://github.com/FwP-IDN/CTF-Compfest-11-Problem
+  commit: 7709ee1aab427d7fa066e61e20b6698c72166265
+  original_path: final/sort-yang-sangat-cepat
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: Algorithmic challenge. The program sorts input with a quicksort and enters command mode when the
+  recursion call counter exceeds 150000, allowing the solver to run system commands and read the flag.
+  Problem setter named in the README. Category assigned by the archive curator; difficulty not stated.

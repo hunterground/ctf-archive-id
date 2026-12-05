@@ -1,0 +1,51 @@
+schema_version: '1.0'
+id: compfest-2019-final-pwn-001
+name: Fruity Goodness
+slug: 001-fruity-goodness
+original_name: fruity-goodness
+competition_id: compfest-ctf
+edition_year: 2019
+division_id: null
+round_id: final
+category: pwn
+original_category: null
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors:
+- name: Zafir Rasyidi Taufik
+  team: null
+organization: null
+provenance:
+  archive_id: compfest-11-final
+  source_type: git
+  repository: https://github.com/FwP-IDN/CTF-Compfest-11-Problem
+  commit: 7709ee1aab427d7fa066e61e20b6698c72166265
+  original_path: final/fruity-goodness
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums: []
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: null
+  attribution: null
+  permission_reference: null
+environment:
+  type: null
+  services: []
+  requirements: []
+references: []
+verification: corroborated
+notes: Heap pwn challenge. The program manages up to five Fruit structs with malloc, a variable-length
+  name buffer copied with strncpy, and an unchecked __read_chk name overwrite during evolution, enabling
+  a heap-based attack. Problem setter named in the README. Category assigned by the archive curator;
+  difficulty not stated by the source.
