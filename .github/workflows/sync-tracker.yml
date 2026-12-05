@@ -15,15 +15,17 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Generate app installation token for tracker
         id: app-token
         uses: actions/create-github-app-token@v3
         with:
-          app-id: ${{ secrets.TRACKER_APP_ID }}
+          client-id: ${{ secrets.TRACKER_APP_ID }}
           private-key: ${{ secrets.TRACKER_APP_PEM }}
-          installation-id: ${{ secrets.TRACKER_INSTALLATION_ID }}
+          owner: hunterground
+          repositories: ctf-archive-tracker
+          permission-contents: write
 
       - name: Push feed to tracker repo (sources/id.json)
         env:
