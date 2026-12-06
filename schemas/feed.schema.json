@@ -17,6 +17,7 @@
     },
     "country": {
       "type": "string",
+      "description": "Uppercase ISO 3166-1 alpha-2 code. The feed id and sources/<id>.json filename are this code in lowercase.",
       "pattern": "^[A-Z]{2}$"
     },
     "events": {

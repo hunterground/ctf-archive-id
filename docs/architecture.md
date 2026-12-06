@@ -17,7 +17,7 @@ Both files are regenerated locally by the git hooks in `.githooks/` (`pre-commit
 
 ## Feed distribution to the tracker
 
-The Public CTF Tracker is a separate repository (`hunterground/ctf-archive-tracker`) that renders the archive's public feed. When a push to `master` updates `index/feed.json`, the archive's GitHub Action (`sync-tracker.yml`) pushes it into the tracker as `sources/id.json` using a short-lived GitHub App installation token. The tracker's own deploy workflow reacts to the `sources/**` change and redeploys, so the feed reaches the dashboard with no manual copy step.
+The Public CTF Tracker is a separate repository (`hunterground/ctf-archive-tracker`) that renders the archive's public feed. When a push to `master` updates `index/feed.json`, the archive's GitHub Action (`sync-tracker.yml`) pushes it into the tracker as `sources/id.json` using a short-lived GitHub App installation token. The filename and the feed `id` are the lowercase country code; `country` in the feed stays `ID`, which is what the tracker uses for the flag. The tracker's own deploy workflow reacts to the `sources/**` change and redeploys, so the feed reaches the dashboard with no manual copy step.
 
 To enable this, configure these repository secrets: `TRACKER_APP_ID` and `TRACKER_APP_PEM` (a GitHub App installed on `hunterground/ctf-archive-tracker` with Contents read/write). `TRACKER_APP_ID` is the app's Client ID, passed to `actions/create-github-app-token` as `client-id`. The workflow requests a token for that repository. The archive workflow never modifies tracker files other than its own `sources/id.json`.
 

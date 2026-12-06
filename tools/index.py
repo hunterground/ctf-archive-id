@@ -34,7 +34,9 @@ SCHEMA_VERSION = "1.0"
 
 YEAR_MIN, YEAR_MAX = 1900, 2100
 
-SOURCE_ID      = "id"
+# Feed id and sources/<id>.json use the lowercase ISO code. competition.yaml
+# country and feed country stay the uppercase code, which the tracker uses for flags.
+SOURCE_ID      = "ID".lower()
 SOURCE_NAME    = "Indonesia"
 SOURCE_COUNTRY = "ID"
 
