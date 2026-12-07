@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-pwn-001
+name: "Library"
+slug: 001-baby-heap
+original_name: "baby-heap"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "pwn"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "pwn/baby-heap"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 242974b3c1691b6ca32d2f00cfa06aeac6afec67cf6d1aafc23cefbafb0445d3
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: 4024466bf589bd6ef31be9d2228cbbdbba91fda72dee4968be3e0b9efd80b23c
+  - path: "build/src/vuln.c"
+    algorithm: sha256
+    value: 686dfcd43a10f2109f8a2aee591583806b82e8b2205411c82d03cba4085460f4
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: b1aa8a99744cb4add58c5571eec4396d9b136a59bf809a71751cda04fd991180
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 5c01e2a2f5401f374a801071486d422eef7f5ac97f44c6f206f20bb6480f9092
+  - path: "deployment/flag.txt"
+    algorithm: sha256
+    value: 5d94b0a69f7f4065a993bf614de0d37422d6e579f582383e19c502f643b90144
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 9f094e3231ee82713fd49a92f0d408c1424780d7e3ad0990cabd25f0d1cf8178
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: 8fd615af5dc01eb438c145a8fdbe7ba71e762629c9f972e477055e8abec2f533
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: "The directory was renamed from library to baby-heap in commit d2297ba. public/README.md was not edited; its heading is Library."

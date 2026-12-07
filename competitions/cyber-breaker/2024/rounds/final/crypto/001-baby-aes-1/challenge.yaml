@@ -1,0 +1,77 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-crypto-001
+name: "Baby AES"
+slug: 001-baby-aes-1
+original_name: "baby-aes-1"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: crypto
+original_category: "crypto"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/crypto/baby-aes-1"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/challenge.py"
+    algorithm: sha256
+    value: 1b70c6f079b35f7f010d2a888e850c717d0b0b8d299ff7eb791065941e9d6e12
+  - path: "build/challenge.zip"
+    algorithm: sha256
+    value: 2eb5b1bb2e768c7874b89eba77539981c3ccc1fca07a71bd66bc539f1b62cc43
+  - path: "build/flag.txt"
+    algorithm: sha256
+    value: 4cd03aec4935b3ceda696e966910979571bafcd37fd1781aba3b1cecca059b18
+  - path: "build/output"
+    algorithm: sha256
+    value: e0848844d4a5f7b7e73b9c7a9cb178162260b119e1494811ef1a58527b6e6a8a
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 07429e3cbc6c7b93e3da92978ac05c34e14fbf33f89d84c67b3025c7b4f7c4f1
+  - path: "public/challenges.zip"
+    algorithm: sha256
+    value: 44542b88556b2b9cbc8f1a5fc0105ae21978720eae02d2a2732096dff17e1d51
+  - path: "public/password"
+    algorithm: sha256
+    value: 5a743d3f3fb4761afbc22646604879dbdf2ad7da9dac37976d76e7a106351c10
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

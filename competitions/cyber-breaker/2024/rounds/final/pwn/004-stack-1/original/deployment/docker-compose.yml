@@ -1,0 +1,7 @@
+version: '3'
+services:
+  pwn-stack-1:
+    build: .
+    ports:
+      - 5013:5000
+    privileged: true

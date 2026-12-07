@@ -1,0 +1,98 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-web-005
+name: "sqli-2"
+slug: 005-sqli-2
+original_name: "sqli-2"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: web
+original_category: "web"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/web/sqli-2"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 7d7c4902a12773e4671e67b2d30d95a406557a00fffcc28d27138cc0dd462461
+  - path: "build/Gemfile"
+    algorithm: sha256
+    value: 8b436508afe5056f4318ec107417785c80457e7392199302ec529c6fab4fb3d3
+  - path: "build/Gemfile.lock"
+    algorithm: sha256
+    value: 2dfc4f92d3c2fdd4cc2ab93c329aadd9b39b3d6ebc643a49df4f734cfbcce5d8
+  - path: "build/app.rb"
+    algorithm: sha256
+    value: cbf50b94216d0a88902cfe7ad4f044a3b54143f4c8a0aa83cc68dfaac2a560db
+  - path: "build/books.db"
+    algorithm: sha256
+    value: 44415062d5b438627c2c06436e57a618fdb91d6e06076c81f73aa9558df508a1
+  - path: "build/flag.txt"
+    algorithm: sha256
+    value: 10e1cacbde856cde773e4637e7d4c315075a989e14d030252e0a211fbf5c7996
+  - path: "build/views/book.erb"
+    algorithm: sha256
+    value: 870f4ea22dee57bd3948938cc03be0d1e7ecdcf64db84f018cefe8e5cd87104e
+  - path: "build/views/error404.erb"
+    algorithm: sha256
+    value: 13d3b31508102eec7bbdb29b5a51eecb9926e4f7a78f70b06350f6501692a845
+  - path: "build/views/error500.erb"
+    algorithm: sha256
+    value: 3ce1d6e9b5adcb9715bf8d39f8e4f3807094b75b0833b18e64a4f84db9fc5be3
+  - path: "build/views/index.erb"
+    algorithm: sha256
+    value: ceeed881555b6643898128357aecc9f4bab35d2cab72b5272a26f5c81db3398c
+  - path: "build/wkhtmltopdf"
+    algorithm: sha256
+    value: 840e3b30668af203dc685986db7ace92a5495d70d0c76ba13045b2aad24e201b
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 4ba51d0cf72a211e220653503ba504c4de2b6c80eb4ad8ecbd4c98b29d49a1d4
+  - path: "public/password.txt"
+    algorithm: sha256
+    value: 68731e1ffa7680d995671055b1a064f731a917ed73e6c40bb02dc87ff6ce215a
+  - path: "public/src.zip"
+    algorithm: sha256
+    value: f0a88d13b18df8d1de6ac84b1e8164c8e634e4fa12ce9c2b7cacbfc31bfedf83
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

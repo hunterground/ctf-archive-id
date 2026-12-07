@@ -1,0 +1,7 @@
+version: '3'
+services:
+  pwn-lz77:
+    build: .
+    ports:
+      - 5001:5000
+    privileged: true

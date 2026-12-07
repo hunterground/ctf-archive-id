@@ -1,0 +1,89 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-rev-001
+name: "Hades Gate"
+slug: 001-hades-gate
+original_name: "hades-gate"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: rev
+original_category: "rev"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "rev/hades-gate"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 0daae1446dfa2fa92f77838d9492b8c4bd9a7886bf7312f8278ab832e5ac048b
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: ce050cc646905f655e4a52c164eadf6819ff0adf2acc249736a1a753a0890d0e
+  - path: "build/src/go.mod"
+    algorithm: sha256
+    value: ab05dbe4795906d6077c9866a99a826564441b64830d8868400b0ba0db4a40ac
+  - path: "build/src/go.sum"
+    algorithm: sha256
+    value: 9752376accd5b10966894e65874fa57e35a3876ae7190cc1647572af1c872cd6
+  - path: "build/src/main.go"
+    algorithm: sha256
+    value: 24673ed918f2d23a96e399f72741c2dd41e36a4998fb83d4c3d0ac522e3f2125
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: 51fae97780ae16f1ee875d9131f1a26e583cc9bcecc722ec3f1a2aab1a930f32
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: a54e114f133581ddeaae1cd9f0e8d6474b0d98fece7e128590055de5655c6a08
+  - path: "deployment/flag.txt"
+    algorithm: sha256
+    value: 0db278d930a059ae3bc7c7b169d97c958beece5375018d768c9039b9c5af0060
+  - path: "deployment/run.sh"
+    algorithm: sha256
+    value: fa2364a11c22228efd64022feca3086ed8e75b7c821abf8f0e0a48bb189b6cc6
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 9abdaa640e507c69b44cfac63e71a858cf23aa1dfbc6e1d7dd79f3792a49cb92
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: 74e5d9b6b4910a0d56f4830f5e11822cab68e3747e6306c04935b9bce99b0355
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

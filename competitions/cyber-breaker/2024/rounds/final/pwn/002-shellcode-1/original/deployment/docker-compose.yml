@@ -1,0 +1,8 @@
+version: "3"
+services:
+  pwn-shellcode-1:
+    build: .
+    ports:
+      - 5011:5000
+    privileged: true
+

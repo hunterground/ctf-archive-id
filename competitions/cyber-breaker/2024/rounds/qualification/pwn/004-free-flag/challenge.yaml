@@ -1,0 +1,92 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-pwn-004
+name: "free-flag"
+slug: 004-free-flag
+original_name: "free-flag"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "pwn"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "pwn/free-flag"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: ".gitignore"
+    algorithm: sha256
+    value: b53ee26e6ff1da219b0563333a76d2c9ec19eec713d6ee54e11a1edacb0e9f3d
+  - path: "build/.cargo/config.toml"
+    algorithm: sha256
+    value: ef6952760fca0ccdb3155421c84dc7b52200d48b21d2852ad7c2dee7ae75c7b8
+  - path: "build/Cargo.lock"
+    algorithm: sha256
+    value: 8570ed006704e71d9bb1dec08ba65f83adf4f3e06863ce2d611440b7291573e6
+  - path: "build/Cargo.toml"
+    algorithm: sha256
+    value: daa67db8819f95ef617cdb549937696fa1ee9dfc8034f56f8479db2b6924ef06
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 39f14107b72b41368a1bbe885618681ae9d94e48cc715b00299c8a7f4e6c1994
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: fab70fe8ca91c57ccadf87c072e92d5f5f1e74c51425afeded87dd66f339af35
+  - path: "build/src/main.rs"
+    algorithm: sha256
+    value: bb7f0065cde3cba5c1cd864b536fd1dd9cda1b543b5fe56cbbd3b5363a83be6b
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: 5bd5073843532408ce5038fd503eaef5e113b18109de9bd6176274714ed4ff65
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 470d240cbba3158ee4df4d1da03e04ab6ade4dacc7babb91ae58f361c24567bd
+  - path: "deployment/flag.txt"
+    algorithm: sha256
+    value: ea9a9ff4140e7eccf10d43ff9fe5c51ca3b406d8dfdf21d072e533a61e5f3cb1
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 593491fdd452985c1393b7bb4f4cc93beafa8f6efa293a9c773190fbc25cd880
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: 2672022b490d0f80fa9b6ff60906f04674ebeadb98171e279f237bb776a95159
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: "public/README.md heading is Hades Gate, added in commit 4fe195d. That heading duplicates rev/hades-gate. The directory name and commit subjects call this challenge free-flag, which is the name recorded here."

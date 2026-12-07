@@ -1,0 +1,8 @@
+version: '3'
+
+services:
+  rev-httpserver:
+    build: .
+    ports:
+      - "6001:8080"
+    privileged: true

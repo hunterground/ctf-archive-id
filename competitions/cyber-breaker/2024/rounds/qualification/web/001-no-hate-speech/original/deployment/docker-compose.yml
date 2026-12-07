@@ -1,0 +1,27 @@
+services:
+  web_app:
+    build:
+      context: ../build/web_app
+    container_name: no-hate-speech_web
+    environment:
+      - SECRET_KEY=${SECRET_KEY}
+    ports:
+      - 8081:5001
+    depends_on:
+      - ml_app
+    networks:
+      - internal_network
+
+  ml_app:
+    build:
+      context: ../build/ml_app
+    container_name: no-hate-speech_ml
+    environment:
+      - HF_HOME=/tmp/.cache/
+      - SECRET_KEY=${SECRET_KEY}
+    networks:
+      - internal_network
+
+networks:
+  internal_network:
+    driver: bridge

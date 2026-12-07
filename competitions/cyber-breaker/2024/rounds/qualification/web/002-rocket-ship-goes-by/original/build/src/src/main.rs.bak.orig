@@ -1,0 +1,80 @@
+#[macro_use]
+extern crate rocket;
+
+use rocket::form::Form;
+use rocket::http::{Cookie, CookieJar};
+use rocket::response::Redirect;
+use rocket_dyn_templates::{context, Template};
+// use rocket::request::Query;
+// use mime_guess::from_path;
+use tokio::fs::File;
+use tokio::io::{self, AsyncReadExt};
+
+#[derive(FromForm)]
+struct LoginData {
+    username: String,
+    password: String,
+}
+
+#[post("/login", data = "<login_data>")]
+fn login(cookies: &CookieJar<'_>, login_data: Form<LoginData>) -> Redirect {
+    let correct_username = "guest";
+    let correct_password = "guest";
+
+    if login_data.username == correct_username && login_data.password == correct_password {
+        cookies.add_private(Cookie::new("user_id", "guest"));
+        Redirect::to(uri!(index))
+    } else {
+        Redirect::to(uri!(login_page))
+    }
+}
+
+#[get("/")]
+fn index(cookies: &CookieJar<'_>) -> Template {
+    if let Some(_) = cookies.get_private("user_id") {
+        Template::render("welcome", context! {})
+    } else {
+        Template::render("index", context! {})
+    }
+}
+
+#[get("/login")]
+fn login_page() -> Template {
+    Template::render("login", context! {})
+}
+
+#[get("/logout")]
+fn logout(cookies: &CookieJar<'_>) -> Redirect {
+    cookies.remove_private(Cookie::named("user_id"));
+    Redirect::to(uri!(index))
+}
+
+#[get("/view?<file>")]
+async fn view_file(cookies: &CookieJar<'_>, file: &str) -> Result<Template, Redirect> {
+    if cookies.get_private("user_id").is_some() {
+        let file_path = format!("content/{}", file);
+        match read_file_content(&file_path).await {
+            Ok(content) => Ok(Template::render("view_file", context! { content })),
+            Err(_) => Ok(Template::render(
+                "error",
+                context! { message: "Failed to read file." },
+            )),
+        }
+    } else {
+        Err(Redirect::to(uri!(login_page)))
+    }
+}
+
+async fn read_file_content(path: &str) -> io::Result<String> {
+    let mut file = File::open(path).await?;
+    let mut content = String::new();
+    file.read_to_string(&mut content).await?;
+    Ok(content)
+}
+
+#[launch]
+fn rocket() -> _ {
+    rocket::build()
+        .mount("/", routes![index, login, login_page, logout, view_file])
+        .attach(Template::fairing())
+}

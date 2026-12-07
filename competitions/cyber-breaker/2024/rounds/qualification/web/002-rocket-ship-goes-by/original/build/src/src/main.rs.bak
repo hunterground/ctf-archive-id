@@ -1,0 +1,41 @@
+#[macro_use]
+extern crate rocket;
+
+// use rocket::fairing::AdHoc;
+use rocket::figment::Figment;
+use rocket::get;
+use rocket::http::{Cookie, CookieJar};
+// use rocket::response::Redirect;
+use rocket::Config;
+
+const SECRET_KEY: &str = "3OoLKFSloZrwtfXeWnOQmR+lOcfmOA6f9Kj3e3HOHYc="; // Replace with your actual secret key
+
+#[get("/")]
+fn index(cookies: &CookieJar<'_>) -> &'static str {
+    if let Some(cookie) = cookies.get_private("user_id") {
+        println!("Private cookie found: {:?}", cookie.value());
+        "Private cookie exists"
+    } else {
+        "Private cookie not found"
+    }
+}
+
+#[get("/set_cookie/<value>")]
+fn set_cookie(cookies: &CookieJar<'_>, value: String) -> &'static str {
+    cookies.add_private(Cookie::new("user_id", value));
+    "Private cookie has been set"
+}
+
+#[post("/backdoor")]
+fn backdoor(cookies: &CookieJar<'_>) -> &'static str {
+    cookies.add_private(Cookie::new("user_id", "admin"));
+    "Private cookie has been set"
+}
+
+#[launch]
+fn rocket() -> _ {
+    // Use the embedded secret key to configure Rocket
+    let figment = Figment::from(Config::default()).merge(("secret_key", SECRET_KEY));
+
+    rocket::custom(figment).mount("/", routes![index, set_cookie])
+}

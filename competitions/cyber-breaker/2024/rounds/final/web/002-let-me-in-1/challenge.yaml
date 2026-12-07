@@ -1,0 +1,77 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-web-002
+name: "let-me-in-1"
+slug: 002-let-me-in-1
+original_name: "let-me-in-1"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: web
+original_category: "web"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/web/let-me-in-1"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 06731e2a19f43e03bc5ce0f5a50ec4415283ab001d89704dafb3767a5295e2b7
+  - path: "build/src/flag.php"
+    algorithm: sha256
+    value: 675b2371e2757d8e061dac36b962c7b3d6a697f28ce990d6dceeaaea1a96db73
+  - path: "build/src/index.php"
+    algorithm: sha256
+    value: d41198de4d1ab4b4e2db23cecc1572a4f44bbf6e14b5a1a4ebd9f4edbf9a70a8
+  - path: "build/src/login.php"
+    algorithm: sha256
+    value: d410b16357a1d5d0525acee02a669cc3d518fab34d54678de06b300146533b04
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 882ce0bf586fb8dc0f1edd267ac9021e4966518549d69b48f76eb242c95ef7c6
+  - path: "public/password.txt"
+    algorithm: sha256
+    value: 4b4763b2520af06655608b3d0f1090c13a6e6fc66aafdf03f662e8eae5a8766c
+  - path: "public/src.zip"
+    algorithm: sha256
+    value: 5de972a018c177b4289baf6e6d0cff3aaea73d431e57724a24fe953a964259ba
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

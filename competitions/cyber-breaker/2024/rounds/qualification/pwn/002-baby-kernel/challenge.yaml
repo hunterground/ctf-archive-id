@@ -1,0 +1,92 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-pwn-002
+name: "Backdoor"
+slug: 002-baby-kernel
+original_name: "baby-kernel"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "pwn"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "pwn/baby-kernel"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: 06528a8302185fec97700d3a4d9b499662a167507bddb226f2f7bb0343a41a70
+  - path: "build/perisai-gate.c"
+    algorithm: sha256
+    value: beca13989e11c889e997b39e40bc4de3aa8d30d9a72af09a28fd6cf458c05344
+  - path: "build/perisai-gate.h"
+    algorithm: sha256
+    value: 7ed91d5aa90b234127e3bc25c85e8903cc4ebc7afdfdb19b27c89a2d0860c358
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: 55a74a31a922bff2c9d792b1a76f35987e9af313baa835e2f694a7749d3e4ac3
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: c9f7ac8280c20576e5dd909b1d968f82d07bd30db5474079d04d0652defb64e3
+  - path: "deployment/release/bzImage"
+    algorithm: sha256
+    value: 2e70a1cb191b4d060bd5e320a1aa84f68049fd0629c893829808c67ea1991eb8
+  - path: "deployment/release/flag.txt"
+    algorithm: sha256
+    value: d40dde77aae1621a58ab279b6925f78d8b5f6e913b31b953fe2f9989c8b0e2cf
+  - path: "deployment/release/pack.sh"
+    algorithm: sha256
+    value: c0b8020723621c35771b218905c1c1c7244aa1738a47331bc4dd154519ebd403
+  - path: "deployment/release/rootfs.cpio.gz"
+    algorithm: sha256
+    value: a34494492b37531148abf3d8f43a634cf6b08f2d3bf1e6ee08fa75dec2ec332b
+  - path: "deployment/release/run.sh"
+    algorithm: sha256
+    value: 0db449a7d18cb548e9b761d0262610e2c251c819e954a9fdb62f27ebbc2da349
+  - path: "public/README.md"
+    algorithm: sha256
+    value: f34e2e61642d26c052a66d2c4a7705d8426771efa001c89e96c1b654a70125ea
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: e3cad1889a55bb5a96fed513af384235e73108b4de93c1a5adc04b747202348c
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: "The directory was renamed from backdoor to baby-kernel in commit d2297ba. public/README.md was not edited; its heading is Backdoor."

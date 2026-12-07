@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-crypto-001
+name: "Bit but not Wise"
+slug: 001-bit-but-not-wise
+original_name: "bit-but-not-wise"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: crypto
+original_category: "crypto"
+description: "I had my co-pilot write this encryption for me, not sure if that's a wise move though :/"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "crypto/bit-but-not-wise"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/challenge.py"
+    algorithm: sha256
+    value: 2112cc43bf15ae3ecf2b535051eef31473c992a3e707cd1ecce32df54c388b4a
+  - path: "build/flag.txt"
+    algorithm: sha256
+    value: 498c23af1bc9d8feddb86738e8a436fe5fb3f87d2546f15892f3f05cd3dce620
+  - path: "build/output"
+    algorithm: sha256
+    value: 0f696c9dbd2c968de4f1cfb72f7b268f5055ba616fe9cb0d63462681eda65912
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 93e5eaac755b0dbc3fcd14aea94644805cc9a4558f0c0f01b155e3ee1d76c360
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: 7c7049b37ebdf083625699e9e7352d9aa63a5b07da36e2a8ad0d59af188a18ff
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-crypto-003
+name: "Safe RSA"
+slug: 003-safe-rsa
+original_name: "safe-rsa"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: crypto
+original_category: "crypto"
+description: "I used a safe prime, so now my RSA should be safe, right?\n\n... right?"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "crypto/safe-rsa"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/challenge.py"
+    algorithm: sha256
+    value: 619c0c906bb3bf6aba0e23f1b6d6f5787a118f7faf28dfd918c82f27c1d241e2
+  - path: "build/flag.txt"
+    algorithm: sha256
+    value: ce03aaf4d11e1b3229ccb4953b503349e65dde8fb2aa0cc9532a587a1d7f1db4
+  - path: "build/output"
+    algorithm: sha256
+    value: ad5c6d6c6cff24d4a93eb824b4dfff8dd86874a8bc08d6b3542d376f898827e0
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 9f9a36f0f2358dd954b82d95a965386ceea959a7533286d4b91da913be3a3213
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: 8e66ad976bd98b88d2ba09f677dc04e5963aa8130744afbd51d4876ce86763aa
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

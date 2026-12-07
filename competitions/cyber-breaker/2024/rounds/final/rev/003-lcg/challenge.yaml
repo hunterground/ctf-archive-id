@@ -1,0 +1,77 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-rev-003
+name: "lcg"
+slug: 003-lcg
+original_name: "lcg"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: rev
+original_category: "rev"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/rev/lcg"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: bb22c04745fe9b09eb056558c16f92e107536d71ef00582d723147291667e9da
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: 733270393e8e56d12efa99938e678c636b55fdff0fae00d8b87a53f432fe4739
+  - path: "build/src/flag.txt"
+    algorithm: sha256
+    value: b66c733629bd25567baf8ee635dde80190975b4db9cbdac25197c6942fccb8a7
+  - path: "build/src/main.c"
+    algorithm: sha256
+    value: 44c7d2e0f59766df57e8f4360f2530a57a224e60d587a9bcff520d3468ad162a
+  - path: "public.zip"
+    algorithm: sha256
+    value: e3936bc21b89bcfbb0c5ed5a39a3df4ee49d6a68f46026cd56ace00e5404c9b7
+  - path: "public/encrypt"
+    algorithm: sha256
+    value: f5711ac3b833dc83d52c32e66aa478c054f4a245a99e8c10ca9184f8a5c6e03e
+  - path: "public/flag.txt.enc"
+    algorithm: sha256
+    value: c1d4aebf20e858bd325c69dccefdbdea020e52e589de940cfb85d8ed4079ec51
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

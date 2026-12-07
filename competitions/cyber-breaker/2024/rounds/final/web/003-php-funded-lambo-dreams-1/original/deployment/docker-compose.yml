@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  php-funded-lambo-dreams:
+    image: php:8.3-apache
+    environment:
+      - FLAG="CBC2024{d8867094b82343c986c5a5a2bfdbe53b}"
+    ports:
+      - 5002:80
+    volumes:
+      - ./src:/var/www/html/:ro

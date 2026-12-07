@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  baby-sandbox:
+    build: .
+    ports:
+      - 5001:80
+    volumes:
+      - ./src:/var/www/html/:ro

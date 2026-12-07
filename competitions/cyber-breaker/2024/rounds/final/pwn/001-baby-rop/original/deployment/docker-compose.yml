@@ -1,0 +1,7 @@
+version: '3'
+services:
+  pwn-baby-rop:
+    build: .
+    ports:
+      - 5015:5000
+    privileged: true

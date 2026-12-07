@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-web-001
+name: "baby-sandbox-2"
+slug: 001-baby-sandbox-2
+original_name: "baby-sandbox-2"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: web
+original_category: "web"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/web/baby-sandbox-2"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: 112380f0b7b10450f3ef8d31f50db9b78381e1720d4eb5a3ac6e1b64db01e8c2
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 7d3905e7eb7a22eee0826ebf933045f8a1715c7e31aa9199b5da9cfeb3ff2ac3
+  - path: "deployment/src/index.php"
+    algorithm: sha256
+    value: 7c2cc51d2dc7435f43643e56d72b8cf882db11bddea48abf9de19d55bff9ed9b
+  - path: "public/challenges.zip"
+    algorithm: sha256
+    value: 84f48a0e876249729f829d2a3197c644e28990c9e4ec4ca21d19200df8a847be
+  - path: "public/password"
+    algorithm: sha256
+    value: 3d94b14a0220f5e4659b289837ef78fcc03659633a4e20e21c37876edfe13db8
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

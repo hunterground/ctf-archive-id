@@ -1,0 +1,68 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-crypto-008
+name: "two-round-RSA-2"
+slug: 008-two-round-rsa-2
+original_name: "two-round-RSA-2"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: crypto
+original_category: "crypto"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/crypto/two-round-RSA-2"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/challenge.py"
+    algorithm: sha256
+    value: 11e45e5c4d07772275cc4126f1db6e4201e681882ebf6759980e15000a7fa202
+  - path: "build/flag.txt"
+    algorithm: sha256
+    value: 5bf9531189f38d13bf07dfaf9f9af5734e30bb351f0c2996efdb128e4e681c5f
+  - path: "build/output"
+    algorithm: sha256
+    value: 68967201299b7c989c057d48b30309a4badd4d42a2067be1d49b54882c965787
+  - path: "public/challenges.zip"
+    algorithm: sha256
+    value: 07a442d33b59f5b17be131317abc30159a4ffcd9b59e5ad6eca42b0bf5ab2095
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

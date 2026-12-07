@@ -1,0 +1,107 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-web-001
+name: "No Hate Speech"
+slug: 001-no-hate-speech
+original_name: "no-hate-speech"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: web
+original_category: "web"
+description: "Mr. Dengklek is learning to make sentiment analysis AI, and he has created a website for everyone to try out the AI. However, in his haste, he doesn't have time to check whether the website is secure or not. Help Mr. Dengklek secure his website."
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "web/no-hate-speech"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/ml_app/Dockerfile"
+    algorithm: sha256
+    value: 0301c9a905067fff655e5f8ddd102d6d0c6116497dacfcb9daffe803976e358c
+  - path: "build/ml_app/src/.gitignore"
+    algorithm: sha256
+    value: 7a24fef16e868614199e09d5e78f19782b615e4b965814a49f6b229823b8ba28
+  - path: "build/ml_app/src/app.py"
+    algorithm: sha256
+    value: 1b879572955c7272b627a2b8e7fc31dbf66d0446075454ff77a0d589af8ef040
+  - path: "build/ml_app/src/flag.txt"
+    algorithm: sha256
+    value: f2e7660819c83b93cde0073427d108dfe40cace4b49367b70b34ef4a447cd8f1
+  - path: "build/ml_app/src/model_downloader.py"
+    algorithm: sha256
+    value: 7b0368474e436c97ee64c818a3bbef1ecf7d00614c2e5b583b74a96a85cbcdbd
+  - path: "build/ml_app/src/requirements.txt"
+    algorithm: sha256
+    value: 8b26fccbafad49ac8fbf503612a1052d431f8beb3ee541b1ce77615ba7569ad7
+  - path: "build/web_app/Dockerfile"
+    algorithm: sha256
+    value: 794151fa6e014f21dbfb1813e8f4dcf57758c98dbabda10f96eca60cf22c9669
+  - path: "build/web_app/src/app.py"
+    algorithm: sha256
+    value: b3a3a9dcdb98ed2202d645fc5109ce8631437c294a0f87f0db2a516804eadd08
+  - path: "build/web_app/src/requirements.txt"
+    algorithm: sha256
+    value: 09721ecb6d0151460f7f4fa6356620d4f69b186aeb4daedad2bf6d41023eb722
+  - path: "build/web_app/src/templates/evil.html"
+    algorithm: sha256
+    value: 902b9c8201c6169015cc22bda34ffe4d8674ab1e8dd606d6dfc02b639210a9ae
+  - path: "build/web_app/src/templates/index.html"
+    algorithm: sha256
+    value: db3cfa8b67987ac78545e25b34b1e7c4cb50547e83b40b529bf6efa929cd0131
+  - path: "build/web_app/src/templates/layout.html"
+    algorithm: sha256
+    value: 42862bd73394f97c1c0cc9447866778a648420b83edf5aa32340baebd413a067
+  - path: "build/web_app/src/templates/result.html"
+    algorithm: sha256
+    value: 1df2ee91e231f1fa8ccb148a0dfa1d76b5ed53a4af7911c208685c09737db529
+  - path: "deployment/.env"
+    algorithm: sha256
+    value: 5a31170f629b156d99c4b20722044c4c9d84849aaf4e5cdec34c00d52d2b5901
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: be8c4553772936bc817e19d1ec8799c6579c7347606a58477ae35d4e00c1b156
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 5cb1e6fa550c479c59852e7e04abb03f300ec6692563aa1d648f4ef1c8402780
+  - path: "public/no-hate-speech.zip"
+    algorithm: sha256
+    value: 97fea713ef79699eb69c85c911c87a3991e08e4a6c14890347d81d9f6eb797fb
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

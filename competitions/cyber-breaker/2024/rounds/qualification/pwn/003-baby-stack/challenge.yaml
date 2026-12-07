@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-pwn-003
+name: "LZ77"
+slug: 003-baby-stack
+original_name: "baby-stack"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: pwn
+original_category: "pwn"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "pwn/baby-stack"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 6fea138435cb0152e55e496d47ca61837286a13388f58ca05baf0597689c5348
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: 878acb6c6bd7d40c18b709546c2f68e7082cce21d4dbb59992c450e1abc0c743
+  - path: "build/src/vuln.c"
+    algorithm: sha256
+    value: 35f74ebc915c0621260967eb18b9a8f60988d75f2112741519867b41aa463908
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: b1aa8a99744cb4add58c5571eec4396d9b136a59bf809a71751cda04fd991180
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 555af641715e30e7d1598c374ed786479e4558cc0f544f1d88c2e23be3e76312
+  - path: "deployment/flag.txt"
+    algorithm: sha256
+    value: 6be4ae7d29969c59fde6dceaead9c4d2e012ec76b6373b886d59570e8385c4c8
+  - path: "public/README.md"
+    algorithm: sha256
+    value: f70ab5a0713f8746b122a5a0b37516ad81d24b6667035ff7439f10f1c745598d
+  - path: "public/challenge.zip"
+    algorithm: sha256
+    value: 14beec08ea97beefd804f6c915e714c4d716bd8421a06ff668ddef78ee006c7a
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: "The directory was renamed from lz77 to baby-stack in commit d2297ba. public/README.md was not edited; its heading is LZ77."

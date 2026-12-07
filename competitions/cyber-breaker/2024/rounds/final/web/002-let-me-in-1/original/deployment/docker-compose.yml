@@ -1,0 +1,7 @@
+services:
+  let-me-in:
+    build:
+      context: ../build
+      dockerfile: Dockerfile
+    ports:
+      - "5009:80"

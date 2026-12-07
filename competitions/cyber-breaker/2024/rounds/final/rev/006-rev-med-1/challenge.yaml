@@ -1,0 +1,74 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-rev-006
+name: "rev-med-1"
+slug: 006-rev-med-1
+original_name: "rev-med-1"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: rev
+original_category: "rev"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/rev/rev-med-1"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: bb22c04745fe9b09eb056558c16f92e107536d71ef00582d723147291667e9da
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: 733270393e8e56d12efa99938e678c636b55fdff0fae00d8b87a53f432fe4739
+  - path: "build/src/gen.py"
+    algorithm: sha256
+    value: 72cd434a3cf5d7353a386acfe53eeb1c5aa9285eb79df640540133037e0414ea
+  - path: "build/src/main.c"
+    algorithm: sha256
+    value: d3b14020d1aff75fb9269dea0619fbf7449e5c43a6e8c2493570b19a24ddfb4c
+  - path: "public.zip"
+    algorithm: sha256
+    value: 787846165d2602dabd1acdd1538de4bb0b9ddd7587d1208cbc83e343bdcfd7d4
+  - path: "public/crackme"
+    algorithm: sha256
+    value: a26fd79d7158eeea1c31d191097a9eb47512ca72db12cf374c72428fd557e1ed
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

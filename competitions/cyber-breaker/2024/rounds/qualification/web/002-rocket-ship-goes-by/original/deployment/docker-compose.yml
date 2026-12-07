@@ -1,0 +1,7 @@
+services:
+  rocket_ship:
+    build:
+      context: ../build
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8000"

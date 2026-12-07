@@ -1,0 +1,71 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-rev-001
+name: "baby-lua"
+slug: 001-baby-lua
+original_name: "baby-lua"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: rev
+original_category: "rev"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/rev/baby-lua"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 86d21d70174a07603e63ad16c7e87e1383b6c2a1df553049f323c279d00861ff
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: d639f98c3474930ab3a956007f48a8260ac1557865704b5f3ff3753b8983d94f
+  - path: "build/src/flag.txt"
+    algorithm: sha256
+    value: 166f233efce27d70fe834a799002085a6fff895ec43109a46b7ecf0bdade6cab
+  - path: "build/src/main.lua"
+    algorithm: sha256
+    value: 45c13e5f00f470e09fe5046cfc122ee1a146b45ed1b006c984ce30470090a6ce
+  - path: "public/main.luac"
+    algorithm: sha256
+    value: cd18e7c0341f65df51bb7fbf9df9f3773b17682d677fe140fbc6598b01e70d4b
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

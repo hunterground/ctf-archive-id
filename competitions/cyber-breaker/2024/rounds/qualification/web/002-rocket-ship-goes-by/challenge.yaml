@@ -1,0 +1,98 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-qualification-web-002
+name: "Rocket Ship Goes By"
+slug: 002-rocket-ship-goes-by
+original_name: "rocket-ship-goes-by"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: qualification
+category: web
+original_category: "web"
+description: "Mr. Dengklek's son wants to become an astronaut, so Mr. Dengklek created a website containing files that can be used to learn how to become an astronaut. Are you also interested in becoming an astronaut?"
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "web/rocket-ship-goes-by"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: da73831da5ffa65a6cfc1c00f05de0caefa1de5b6793df29e58667bdfbaa57a2
+  - path: "build/src/Cargo.toml"
+    algorithm: sha256
+    value: 8a40d8b39ee222814a1473da246a2b8b62f0dcae05be8fbb007eb455e7ec68ae
+  - path: "build/src/content/astronaut.pdf"
+    algorithm: sha256
+    value: 2a5a2f0568cb38a78ce312480da8dd72f8bd058ab806c9737d9ccae517f469f3
+  - path: "build/src/content/training.pdf"
+    algorithm: sha256
+    value: dcf2571e772c1d75abc0b45726307debd930e0005f1c6261b727a67ebd22c771
+  - path: "build/src/flag.txt"
+    algorithm: sha256
+    value: e0ae2e06423d828761a5e33ef37fd8bb15b5cd4da44d7eec5ec04838eed2f2aa
+  - path: "build/src/src/main.rs"
+    algorithm: sha256
+    value: 7976416c9c946ef13f6ceaa63aa7ca0206ee8bbacd34447c6a2fa61d4617e965
+  - path: "build/src/src/main.rs.bak"
+    algorithm: sha256
+    value: b9c0f5520b66eb2a4cd45616122233c0ca7793f9971b619097a1582502f7b777
+  - path: "build/src/src/main.rs.bak.orig"
+    algorithm: sha256
+    value: f2c7da7a92a0eaea09d2b5c445dec0f86d060a231e1a39d4c4a8c567e39004ac
+  - path: "build/src/templates/flag.html.tera"
+    algorithm: sha256
+    value: 70ba7c01ca1bb6017ff488ee26c334d62e285561b62fcf1891b5d333cc040e66
+  - path: "build/src/templates/index.html.tera"
+    algorithm: sha256
+    value: 3baf9f635d27c70c2ac9cb764a2c5b02a70fc9335cd0817ec0e42b1ce813ef38
+  - path: "build/src/templates/login.html.tera"
+    algorithm: sha256
+    value: a9e965a335765730a9be1e1e41f38e14f3ad3dc0c9f25e2516b70567fc1c7b0b
+  - path: "build/src/templates/welcome.html.tera"
+    algorithm: sha256
+    value: 5751c3565e2ffec8b931f014dea542a610c1d312352afba278844d319b7e3858
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: 4c65532b32f34c7b42886f9db751bc4b06e54276449ca033bc777573be2fbf80
+  - path: "public/README.md"
+    algorithm: sha256
+    value: 1809b082bf3b891372db95a9e279841a52b5559e6ce900315307aa4edfaf039e
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null

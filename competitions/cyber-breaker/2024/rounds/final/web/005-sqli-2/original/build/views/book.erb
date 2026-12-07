@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= book[1] %> - Book Detail</title>
+  <!-- Include Materialize CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+  <style>
+    html {
+      height: 100%;
+    }
+    body {
+      background: linear-gradient(to bottom, #001F3F, #0074D9, #00A8FF);
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 800px;
+      margin: 50px auto 20px auto; /* Add margin-top to push content down */
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+    h1 {
+      color: #333;
+      font-size: 28px;
+      margin-bottom: 10px;
+      margin-top: 5px;
+    }
+    p {
+      color: #555;
+      margin-bottom: 10px;
+    }
+    a {
+      color: #2196F3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1><%= book[1] %></h1>
+    <p>Author: <%= book[5] %></p>
+    <p>Description: <%= book[3] %></p>
+    <p><a href="/print?book_id=<%= book[0] %>">Print PDF</a></p>
+  </div>
+
+  <!-- Include Materialize JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+</body>
+</html>

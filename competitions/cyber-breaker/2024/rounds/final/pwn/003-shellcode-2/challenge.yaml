@@ -1,0 +1,80 @@
+schema_version: '1.0'
+id: cyber-breaker-2024-final-pwn-003
+name: "shellcode-2"
+slug: 003-shellcode-2
+original_name: "shellcode-2"
+competition_id: cyber-breaker
+edition_year: 2024
+division_id: null
+round_id: final
+category: pwn
+original_category: "pwn"
+description: null
+difficulty:
+  value: null
+  source: unknown
+tags: []
+authors: []
+organization: null
+provenance:
+  archive_id: cyber-breaker-2024-challenges
+  source_type: git
+  repository: "https://github.com/perisai-labs/cyber-breaker-2024"
+  commit: "a543ef0f77558de112d30f28079c49a407ff82a2"
+  original_path: "speedrun/pwn/shellcode-2"
+preservation:
+  path: original/
+  original_structure: true
+  modified: false
+  modifications: []
+  omissions: []
+  checksum_verified: false
+  checksums:
+  - path: "build/Dockerfile"
+    algorithm: sha256
+    value: 7c82d5ca6492902fe93fc4b31718d70d714abe033c0d7901812fa1afd71a8968
+  - path: "build/Makefile"
+    algorithm: sha256
+    value: b321ce162803c2b2e30a8575897ec2a2ad2339ad640f4b22f56df0a8107654e3
+  - path: "build/src/vuln.c"
+    algorithm: sha256
+    value: 887e5aacdbb31f9e6f7c7a84652f5dc2f54192c20e25e4a3c74060d8c5578d54
+  - path: "deployment/Dockerfile"
+    algorithm: sha256
+    value: 19488509a9005cac45cf2ec44f236432e26fda5b1246644a45b5fd13a786ef11
+  - path: "deployment/docker-compose.yml"
+    algorithm: sha256
+    value: f31436cd9666c44434db4a4e3ef52e83bbf9cee2ac80c7bfe4c02895d71e292e
+  - path: "deployment/flag.txt"
+    algorithm: sha256
+    value: 2fbd46f0ded8fdad78207f7b932b69028a95ddafae17ece98c30880a28ea520e
+  - path: "deployment/vuln"
+    algorithm: sha256
+    value: f52ddab34814e13496e2075278f1b311605911a874fd8007b39a2cf9ed29d137
+  - path: "public/vuln"
+    algorithm: sha256
+    value: f52ddab34814e13496e2075278f1b311605911a874fd8007b39a2cf9ed29d137
+licensing:
+  declared_license: MIT
+  copyright_holder: null
+  redistribution: permitted
+  attribution_required: true
+  attribution: null
+  permission_reference: >-
+    Archive maintainer instruction on 2026-12-07 to record this private
+    unlicensed source as MIT.
+environment:
+  type: null
+  services: []
+  requirements: []
+references:
+  - title: Cyber Breaker Competition 2024 challenges (private)
+    url: "https://github.com/perisai-labs/cyber-breaker-2024"
+    type: official_repository
+    accessed: '2026-12-07'
+  - title: CTFtime — Cyber Breaker Competition
+    url: https://ctftime.org/ctf/1398/
+    type: third_party_archive
+    accessed: '2026-11-29'
+verification: corroborated
+notes: null
