@@ -2,9 +2,9 @@
 
 ## Fetch challenges
 
-`fetch.py` searches and downloads challenges stored in a HunterGround country archive. It does not clone the archive. The bytes come from that archive repository, for example `https://github.com/hunterground/ctf-archive-id`, not from the upstream URLs recorded in `archives/repositories.yaml` or challenge provenance.
+`fetch.py` searches and downloads challenges stored in a ctf-vault country archive. It does not clone the archive. The bytes come from that archive repository, for example `https://github.com/ctf-vault/id-indonesia`, not from the upstream URLs recorded in `archives/repositories.yaml` or challenge provenance.
 
-`--archive` accepts only a two-letter country code or the repository name `ctf-archive-<code>`. `ID`, `id`, and `ctf-archive-id` all mean `hunterground/ctf-archive-id`. An `owner/repo` value, a GitHub URL, and a local path are rejected.
+`--archive` accepts a two-letter country code, `ctf-archive-<code>`, or the repository name `<code>-<country>`. `ID`, `id`, `ctf-archive-id`, and `id-indonesia` all mean `ctf-vault/id-indonesia`. An `owner/repo` value, a GitHub URL, and a local path are rejected.
 
 ```bash
 pip install pyyaml certifi

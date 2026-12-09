@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
-Search and download challenges from a HunterGround public CTF archive.
+Search and download challenges from a ctf-vault public CTF archive.
 
-The archive argument is a two-letter country code or ctf-archive-<code>.
-Files are read from https://github.com/hunterground/ctf-archive-<code>.
+The archive argument is a two-letter country code, ctf-archive-<code>, or the
+repository name <code>-<country>. Archives are read from the ctf-vault
+organization, for example https://github.com/ctf-vault/id-indonesia.
 Upstream URLs recorded in challenge provenance are not used.
 """
 
@@ -26,15 +27,17 @@ import sys
 
 USER_AGENT     = "hg-ctf-archive-fetch"
 CODE_RE        = re.compile(r"^[A-Za-z]{2}$")
-NAME_RE        = re.compile(r"^ctf-archive-([a-z]{2})$")
+NAME_RE        = re.compile(r"^(?:ctf-archive-([a-z]{2})|([a-z]{2})-[a-z0-9]+(?:-[a-z0-9]+)*)$")
+ARCHIVE_OWNER  = "ctf-vault"
 LFS_POINTER_RE = re.compile(
     rb"\Aversion https://git-lfs\.github\.com/spec/v1\n"
     rb"oid sha256:([0-9a-f]{64})\n"
     rb"size ([0-9]+)\n\Z"
 )
 USAGE = (
-    "--archive must be a two-letter country code (for example ID) "
-    "or ctf-archive-<code> (for example ctf-archive-id)"
+    "--archive must be a two-letter country code (for example ID), "
+    "ctf-archive-<code> (for example ctf-archive-id), or the repository name "
+    "<code>-<country> (for example id-indonesia)"
 )
 EXAMPLES = {
     "search": """\
@@ -111,16 +114,17 @@ class Challenge:
 
 
 def resolve_archive(value: str) -> Archive:
-    """Map a country code or repository name to hunterground/ctf-archive-<code>."""
+    """Map a country code or repository name to ctf-vault/<code>-<country>."""
     if CODE_RE.fullmatch(value or ""):
         code = value.lower()
+        name = f"ctf-archive-{code}"
     else:
         match = NAME_RE.fullmatch(value or "")
         if match is None:
             raise UsageError(USAGE)
-        code = match.group(1)
-    name = f"ctf-archive-{code}"
-    return Archive(code=code, name=name, owner="hunterground", repo=name)
+        code = match.group(1) or match.group(2)
+        name = value.lower()
+    return Archive(code=code, name=name, owner=ARCHIVE_OWNER, repo=name)
 
 
 def output_path(root: Path, commit: str, archive_path: str) -> Path:
@@ -665,17 +669,17 @@ def build_parser() -> argparse.ArgumentParser:
     common.add_argument(
         "--archive",
         required=True,
-        help="country code or ctf-archive-<code>; ID and ctf-archive-id both mean hunterground/ctf-archive-id",
+        help="country code or <code>-<country> repository name; ID, ctf-archive-id, and id-indonesia all work",
     )
     common.add_argument("--archive-ref", help="branch, tag, or commit; default is the default branch")
-    common.add_argument("--dest", help="staging directory; default is ./downloads/ctf-archive-<code>")
+    common.add_argument("--dest", help="staging directory; default is ./downloads/<code>-<country>")
     common.add_argument("--force", action="store_true", help="replace files already in the staging directory")
 
     parser = argparse.ArgumentParser(
         prog="fetch.py",
         formatter_class=formatter,
         description=(
-            "Search and download challenges stored in a HunterGround country archive. "
+            "Search and download challenges stored in a ctf-vault country archive. "
             "Search reads index/index.json. Download writes challenge.yaml and original/."
         ),
         epilog="""\
