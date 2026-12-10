@@ -2,31 +2,31 @@
 
 ## Fetch challenges
 
-`fetch.py` searches and downloads challenges stored in a HunterGround country archive. It does not clone the archive. The bytes come from that archive repository, for example `https://github.com/hunterground/ctf-archive-id`, not from the upstream URLs recorded in `archives/repositories.yaml` or challenge provenance.
+`fetch.py` searches and downloads challenges stored in a ctf-vault archive. It does not clone the archive. The bytes come from that archive repository, for example `https://github.com/ctf-vault/id-indonesia`, not from the upstream URLs recorded in `archives/repositories.yaml` or challenge provenance.
 
-`--archive` accepts only a two-letter country code or the repository name `ctf-archive-<code>`. `ID`, `id`, and `ctf-archive-id` all mean `hunterground/ctf-archive-id`. An `owner/repo` value, a GitHub URL, and a local path are rejected.
+`--archive` accepts an archive code or the repository name from `tools/archive-sources.json`. `ID`, `id`, and `id-indonesia` all mean `ctf-vault/id-indonesia`. `global` means `ctf-vault/global`. An `owner/repo` value, a GitHub URL, a local path, and the old `ctf-archive-<code>` name are rejected.
 
 ```bash
 pip install pyyaml certifi
 
 python3 tools/fetch.py search --archive ID cars
-python3 tools/fetch.py download challenge --archive ctf-archive-id CHALLENGE_ID
+python3 tools/fetch.py download challenge --archive id-indonesia CHALLENGE_ID
 python3 tools/fetch.py download competition --archive ID tcp1p-ctf --year 2024
 ```
 
-`--archive-ref` selects a branch, tag, or commit. The default is the repository's default branch. Files are written to `./downloads/ctf-archive-<code>/<commit>/`, keeping their archive paths. `--dest` replaces `./downloads/ctf-archive-<code>`. A challenge with no `original/` directory is skipped. If a competition has more than one edition, pass `--year`. Solver scripts under `solvers/` are not downloaded with the challenge distribution.
+`--archive-ref` selects a branch, tag, or commit. The default is the repository's default branch. Files are written to `./downloads/<repo>/<commit>/`, keeping their archive paths. `--dest` replaces `./downloads/<repo>`. For Indonesia that directory is `./downloads/id-indonesia`. A challenge with no `original/` directory is skipped. If a competition has more than one edition, pass `--year`. Solver scripts under `solvers/` are not downloaded with the challenge distribution.
 
 File contents are read with the Git blobs API. `GITHUB_TOKEN` or `GH_TOKEN` is sent when set, is not printed, and raises the API limit from 60 requests an hour to 5000. Existing files are left in place unless `--force` is passed.
 
 The script can be run from any working directory:
 
 ```bash
-python3 /path/to/fetch.py search --archive ctf-archive-id
+python3 /path/to/fetch.py search --archive id-indonesia
 ```
 
 ## Read upstream source material
 
-`source.py` reads files from an upstream repository **without cloning it**. It opens a blobless, single-commit partial clone (`--filter=blob:none --depth=1`) and reads only the paths you ask for, so a one-directory import from a 40 GB archive transfers only the files in that directory. It is the inverse of `fetch.py`: `fetch.py` pulls archived challenges out of `hunterground/ctf-archive-*`, `source.py` pulls original material in.
+`source.py` reads files from an upstream repository **without cloning it**. It opens a blobless, single-commit partial clone (`--filter=blob:none --depth=1`) and reads only the paths you ask for, so a one-directory import from a 40 GB archive transfers only the files in that directory. It is the inverse of `fetch.py`: `fetch.py` pulls archived challenges out of `ctf-vault`, `source.py` pulls original material in.
 
 `--source` takes an id from `archives/repositories.yaml` and reuses its recorded `url`, `commit`, and `path`, which keeps the import reproducible. `--repo` takes a URL instead. A recorded commit is preferred over `branch`, because a branch name is not an immutable reference.
 
@@ -123,7 +123,7 @@ python3 tools/index.py --check    # exit non-zero if either file is stale
 
 The index and feed are regenerated automatically by the git hooks in `.githooks/` (`pre-commit` stages them on metadata changes; `pre-push` verifies they are current before any push). Enable the hooks once per clone with `git config core.hooksPath .githooks`. There is no CI job that regenerates or validates them; the only GitHub Action (`.github/workflows/sync-tracker.yml`) pushes `index/feed.json` to the tracker.
 
-The feed `id` is the lowercase country code (`id`) and `country` is the uppercase ISO code (`ID`). The tracker stores this file as `sources/id.json` and uses `country` for the flag. Each feed edition includes `slug`, the archive path `competitions/<directory>/<year>`, and `archived`, which is true when that directory contains a `challenge.yaml`. Edition references of type `writeup` are stored on that edition as `writeups` and are left out of `refs`. The feed does not include winners. Each edition also carries a tree-derived challenge count: `challenge_count` (the number of `challenge.yaml` files actually archived in the tree) and `category_counts` (`{ "web": 5, "pwn": 3 }`), the per-category spread whose sum equals `challenge_count`. Each edition may also carry `rounds`; a round includes `delivery` when `round.yaml` records `online`, `onsite`, or `hybrid`.
+The feed `id` is the lowercase country code (`id`) and `country` is the uppercase ISO code (`ID`). A global archive uses `id` `global` and `country` `GLOBAL`; the tracker draws no flag for that value. The tracker stores this file as `sources/id.json` and uses `country` for the flag. Each feed edition includes `slug`, the archive path `competitions/<directory>/<year>`, and `archived`, which is true when that directory contains a `challenge.yaml`. Edition references of type `writeup` are stored on that edition as `writeups` and are left out of `refs`. The feed does not include winners. Each edition also carries a tree-derived challenge count: `challenge_count` (the number of `challenge.yaml` files actually archived in the tree) and `category_counts` (`{ "web": 5, "pwn": 3 }`), the per-category spread whose sum equals `challenge_count`. Each edition may also carry `rounds`; a round includes `delivery` when `round.yaml` records `online`, `onsite`, or `hybrid`.
 
 `extract_attachments.py` is a one-shot bootstrap that built `archives/attachments.yaml` from the
 personal `missing.txt` notes. That YAML is now the canonical attachment record and is edited
