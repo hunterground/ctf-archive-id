@@ -33,14 +33,14 @@ jobs:
         with:
           client-id: ${{ secrets.TRACKER_APP_ID }}
           private-key: ${{ secrets.TRACKER_APP_PEM }}
-          owner: hunterground
+          owner: ctf-vault
           repositories: ctf-archive-tracker
           permission-contents: write
 
       - name: Push feed to tracker repo
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          TRACKER_REPO: hunterground/ctf-archive-tracker
+          TRACKER_REPO: ctf-vault/ctf-archive-tracker
           TRACKER_BRANCH: main
           COUNTRY_CODE: ID
         run: |
