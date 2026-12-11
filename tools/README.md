@@ -1,32 +1,8 @@
 # Tools
 
-## Fetch challenges
-
-`fetch.py` searches and downloads challenges stored in a ctf-vault archive. It does not clone the archive. The bytes come from that archive repository, for example `https://github.com/ctf-vault/id-indonesia`, not from the upstream URLs recorded in `archives/repositories.yaml` or challenge provenance.
-
-`--archive` accepts an archive code or the repository name from `tools/archive-sources.json`. `ID`, `id`, and `id-indonesia` all mean `ctf-vault/id-indonesia`. `global` means `ctf-vault/global`. An `owner/repo` value, a GitHub URL, a local path, and the old `ctf-archive-<code>` name are rejected.
-
-```bash
-pip install pyyaml certifi
-
-python3 tools/fetch.py search --archive ID cars
-python3 tools/fetch.py download challenge --archive id-indonesia CHALLENGE_ID
-python3 tools/fetch.py download competition --archive ID tcp1p-ctf --year 2024
-```
-
-`--archive-ref` selects a branch, tag, or commit. The default is the repository's default branch. Files are written to `./downloads/<repo>/<commit>/`, keeping their archive paths. `--dest` replaces `./downloads/<repo>`. For Indonesia that directory is `./downloads/id-indonesia`. A challenge with no `original/` directory is skipped. If a competition has more than one edition, pass `--year`. Solver scripts under `solvers/` are not downloaded with the challenge distribution.
-
-File contents are read with the Git blobs API. `GITHUB_TOKEN` or `GH_TOKEN` is sent when set, is not printed, and raises the API limit from 60 requests an hour to 5000. Existing files are left in place unless `--force` is passed.
-
-The script can be run from any working directory:
-
-```bash
-python3 /path/to/fetch.py search --archive id-indonesia
-```
-
 ## Read upstream source material
 
-`source.py` reads files from an upstream repository **without cloning it**. It opens a blobless, single-commit partial clone (`--filter=blob:none --depth=1`) and reads only the paths you ask for, so a one-directory import from a 40 GB archive transfers only the files in that directory. It is the inverse of `fetch.py`: `fetch.py` pulls archived challenges out of `ctf-vault`, `source.py` pulls original material in.
+`source.py` reads files from an upstream repository **without cloning it**. It opens a blobless, single-commit partial clone (`--filter=blob:none --depth=1`) and reads only the paths you ask for, so a one-directory import from a 40 GB archive transfers only the files in that directory. It complements the separate challenge fetch tool: that tool pulls archived challenges out of `ctf-vault`, while `source.py` pulls original material in.
 
 `--source` takes an id from `archives/repositories.yaml` and reuses its recorded `url`, `commit`, and `path`, which keeps the import reproducible. `--repo` takes a URL instead. A recorded commit is preferred over `branch`, because a branch name is not an immutable reference.
 
@@ -114,7 +90,7 @@ overwrite an existing solver file. Empty directories left behind under `original
 
 ## Archive index
 
-`index.py` generates both machine-readable summaries in `index/`: `index/index.json` (the navigation-only summary of the archive tree that `fetch.py` reads instead of walking the tree) and `index/feed.json` (the archive's public competition feed). Run it after changing competition, edition, round, or challenge metadata:
+`index.py` generates both machine-readable summaries in `index/`: `index/index.json` (the navigation-only summary of the archive tree that consumers read instead of walking the tree) and `index/feed.json` (the archive's public competition feed). Run it after changing competition, edition, round, or challenge metadata:
 
 ```bash
 python3 tools/index.py            # write index/index.json and index/feed.json

@@ -36,7 +36,7 @@ Enable the hooks with `git config core.hooksPath .githooks` (see `CONTRIBUTING.m
 
 ## Consumers
 
-`tools/fetch.py` reads `index/index.json` to discover competitions and challenges, instead of walking the tree.
+Consumers read `index/index.json` to discover competitions and challenges instead of walking the tree.
 
 ## Public feed
 
